@@ -1,0 +1,358 @@
+playback_id,subscriber_id,device_id,artwork_id,playback_timestamp,duration_minutes,country,state,city,duration_z_score,anomaly_reason,anomaly_severity
+PLY000034,SUB0031,DEV0163,5a80778fedc2c9e73099cbe7,2026-01-09 12:07:00,51.12,Australia,Queensland,Brisbane,3.1709451174526255,Unusually long or short playback,High
+PLY000072,SUB0030,DEV1411,5c41b4fbedc2c91f90c99e1c,2026-11-01 16:14:00,59.38,UK,England,London,3.874754212351826,Unusually long or short playback,High
+PLY000081,SUB0078,DEV1208,5fa12c71edc2c9a494e1d85f,2026-01-04 08:24:00,64.4,Canada,Quebec,Montreal,4.302492911673132,Unusually long or short playback,High
+PLY000104,SUB0017,DEV1374,57727911edc2cb3880d9f8ca,2026-05-17 18:28:00,56.55,Canada,Ontario,Toronto,3.6336186507822443,Unusually long or short playback,High
+PLY000159,SUB0696,DEV1331,57727365edc2cb3880c89195,2026-08-20 16:16:00,64.22,Canada,Ontario,Toronto,4.287155667474359,Unusually long or short playback,High
+PLY000217,SUB0916,DEV0126,57728aaaedc2cb388011b9f8,2026-09-11 20:41:00,63.19,India,Tamil Nadu,Chennai,4.199392547892497,Unusually long or short playback,High
+PLY000264,SUB0846,DEV0334,5bab6c42edc2cc1b5caca463,2026-01-15 19:53:00,52.09,USA,New York,New York City,3.253595822301563,Unusually long or short playback,High
+PLY000416,SUB0080,DEV0302,577277d1edc2cb3880d5a9bb,2026-09-02 22:23:00,57.6,UK,England,Manchester,3.723085908608415,Unusually long or short playback,High
+PLY000503,SUB0941,DEV0534,57727480edc2cb3880cc3295,2026-02-25 21:32:00,67.07,Canada,British Columbia,Vancouver,4.529995367288247,Unusually long or short playback,High
+PLY000511,SUB0722,DEV0092,57727785edc2cb3880d4e6f1,2026-06-13 08:48:00,50.36,Australia,Victoria,Melbourne,3.1061878641689216,Unusually long or short playback,High
+PLY000528,SUB0480,DEV0836,57727ec6edc2cb3880ec1f90,2026-02-15 08:02:00,49.78,USA,California,Los Angeles,3.05676785508399,Unusually long or short playback,High
+PLY000635,SUB0426,DEV1066,598d71f8edc2c955f8a93be0,2026-08-11 20:15:00,49.49,UK,Scotland,Edinburgh,3.0320578505415248,Unusually long or short playback,High
+PLY000652,SUB0402,DEV0745,5e819f2cedc2c9051cad235d,2026-02-13 20:50:00,59.75,UK,England,Manchester,3.906280769871523,Unusually long or short playback,High
+PLY000727,SUB0272,DEV0957,5f7605eaedc2c948908c05cd,2026-07-10 23:10:00,60.26,Australia,Queensland,Brisbane,3.9497362951013772,Unusually long or short playback,High
+PLY000761,SUB0158,DEV0243,5fda1552edc2c994d8bd7386,2026-12-11 20:40:00,51.16,UK,England,London,3.174353393941241,Unusually long or short playback,High
+PLY000782,SUB0347,DEV0408,57726e82edc2cb3880b751cc,2026-09-16 21:16:00,57.9,India,Tamil Nadu,Chennai,3.7486479822730345,Unusually long or short playback,High
+PLY000807,SUB0814,DEV1444,5772850bedc2cb3880ffc419,2026-09-17 16:53:00,58.51,Australia,New South Wales,Sydney,3.8006241987244285,Unusually long or short playback,High
+PLY000936,SUB0396,DEV0743,577271b2edc2cb3880c25d57,2026-06-30 08:37:00,52.04,UK,Scotland,Edinburgh,3.2493354766907934,Unusually long or short playback,High
+PLY000958,SUB0747,DEV1121,5de1131fedc2c9ac20c6196e,2026-04-24 19:25:00,50.26,Australia,New South Wales,Sydney,3.097667172947382,Unusually long or short playback,High
+PLY001056,SUB0828,DEV0482,58820984edc2cc3f1c7c05ec,2026-02-17 18:36:00,53.53,USA,New York,New York City,3.3762937758917384,Unusually long or short playback,High
+PLY001060,SUB0327,DEV0596,57727756edc2cb3880d45f2d,2026-01-27 21:59:00,51.62,India,Tamil Nadu,Chennai,3.2135485735603253,Unusually long or short playback,High
+PLY001081,SUB0800,DEV0377,57728020edc2cb3880f00fea,2026-07-28 21:30:00,50.34,USA,Illinois,Chicago,3.104483725924614,Unusually long or short playback,High
+PLY001087,SUB0459,DEV0992,57727c1dedc2cb3880e37be2,2026-03-08 17:07:00,67.97,Australia,Victoria,Melbourne,4.6066815882821075,Unusually long or short playback,High
+PLY001129,SUB0402,DEV0745,5772787aedc2cb3880d80a3c,2026-02-08 00:31:00,59.3,UK,England,Manchester,3.867937659374593,Unusually long or short playback,High
+PLY001144,SUB0696,DEV1488,57727c93edc2cb3880e4ce5c,2026-06-14 07:57:00,58.65,Canada,Ontario,Toronto,3.812553166434584,Unusually long or short playback,High
+PLY001226,SUB0691,DEV1361,57727c87edc2cb3880e4bce0,2026-05-31 20:46:00,52.94,USA,Texas,Houston,3.326021697684652,Unusually long or short playback,High
+PLY001228,SUB0958,DEV1124,577282d2edc2cb3880f8cfde,2026-02-12 19:41:00,52.79,UK,England,Manchester,3.313240660852343,Unusually long or short playback,High
+PLY001245,SUB0490,DEV0684,577276e8edc2cb3880d31877,2026-06-12 18:29:00,75.74,UK,England,Manchester,5.268739296195761,Unusually long or short playback,High
+PLY001310,SUB0611,DEV1194,59f9f8daedc2c90ac430de8c,2026-12-03 08:29:00,62.73,USA,Texas,Houston,4.160197368273415,Unusually long or short playback,High
+PLY001451,SUB0515,DEV0388,57728239edc2cb3880f6e287,2026-10-04 08:02:00,52.13,India,Delhi,New Delhi,3.25700409879018,Unusually long or short playback,High
+PLY001489,SUB0896,DEV1442,57727da4edc2cb3880e866b3,2026-03-24 20:52:00,49.9,India,Karnataka,Bengaluru,3.0669926845498385,Unusually long or short playback,High
+PLY001514,SUB0581,DEV0047,57726f0bedc2cb3880b94427,2026-10-10 18:38:00,63.46,UK,England,Manchester,4.222398414190656,Unusually long or short playback,High
+PLY001522,SUB0948,DEV1296,577284ddedc2cb3880ff2816,2026-09-04 22:06:00,55.86,UK,England,London,3.574825881353619,Unusually long or short playback,High
+PLY001532,SUB0631,DEV0895,57726ef8edc2cb3880b926fb,2026-11-29 16:05:00,56.39,UK,England,London,3.619985544827781,Unusually long or short playback,High
+PLY001625,SUB0856,DEV0275,577286a4edc2cb388004db2e,2026-01-02 07:50:00,66.92,Australia,Victoria,Melbourne,4.517214330455938,Unusually long or short playback,High
+PLY001636,SUB0451,DEV0234,5df0feb6edc2cff26423f6ba,2026-04-22 14:35:00,74.57,UK,Scotland,Edinburgh,5.169047208903744,Unusually long or short playback,High
+PLY001649,SUB0413,DEV0060,57727317edc2cb3880c76080,2026-08-30 21:26:00,52.93,USA,New York,New York City,3.325169628562499,Unusually long or short playback,High
+PLY001703,SUB0965,DEV0542,57727f45edc2cb3880ed8142,2026-07-31 17:37:00,74.73,Australia,Queensland,Brisbane,5.182680314858208,Unusually long or short playback,High
+PLY001752,SUB0127,DEV1335,5fec3240edc2c96b80fb05dd,2026-07-31 19:19:00,67.67,UK,England,London,4.5811195146174875,Unusually long or short playback,High
+PLY001767,SUB0012,DEV0407,57726f5cedc2cb3880ba7b15,2026-06-17 17:19:00,80.96,Australia,Victoria,Melbourne,5.7135193779601465,Unusually long or short playback,High
+PLY001771,SUB0704,DEV0406,57728984edc2cb38800de742,2026-08-22 12:25:00,58.6,USA,California,Los Angeles,3.8082928208238145,Unusually long or short playback,High
+PLY001884,SUB0616,DEV1171,5a0a59a2edc2c959ec2e7f62,2026-08-15 10:07:00,56.33,India,Maharashtra,Mumbai,3.614873130094857,Unusually long or short playback,High
+PLY002013,SUB0522,DEV1462,58889b4aedc2cc7d80e51180,2026-09-14 20:06:00,54.16,USA,California,Los Angeles,3.4299741305874396,Unusually long or short playback,High
+PLY002024,SUB0158,DEV0225,5f730867edc2c9092067eeb6,2026-10-14 19:47:00,76.67,UK,England,London,5.3479817245560834,Unusually long or short playback,High
+PLY002026,SUB0170,DEV0662,577271c1edc2cb3880c2cf9d,2026-01-26 23:05:00,57.31,India,Tamil Nadu,Chennai,3.6983759040659487,Unusually long or short playback,High
+PLY002054,SUB0515,DEV0388,5c474213edc2c920947fbcb1,2026-02-13 06:28:00,50.88,India,Delhi,New Delhi,3.1504954585209304,Unusually long or short playback,High
+PLY002079,SUB0713,DEV0958,577277b8edc2cb3880d5840e,2026-07-10 18:39:00,49.46,India,Maharashtra,Mumbai,3.0295016431750628,Unusually long or short playback,High
+PLY002090,SUB0476,DEV0224,5772815bedc2cb3880f4472b,2026-10-10 12:05:00,53.53,Canada,Ontario,Toronto,3.3762937758917384,Unusually long or short playback,High
+PLY002248,SUB0425,DEV1146,57726f04edc2cb3880b93956,2026-06-14 15:33:00,52.92,India,Delhi,New Delhi,3.3243175594403445,Unusually long or short playback,High
+PLY002362,SUB0839,DEV1114,577286b8edc2cb388004f8a2,2026-08-03 15:14:00,52.15,India,Tamil Nadu,Chennai,3.258708237034487,Unusually long or short playback,High
+PLY002384,SUB0291,DEV0647,57728199edc2cb3880f4fcdb,2026-04-02 15:30:00,54.39,India,Delhi,New Delhi,3.449571720396982,Unusually long or short playback,High
+PLY002471,SUB0946,DEV0707,57727d7eedc2cb3880e7d7b6,2026-10-03 20:59:00,54.52,USA,New York,New York City,3.4606486189849845,Unusually long or short playback,High
+PLY002542,SUB0150,DEV0891,57727042edc2cb3880bd8bba,2026-01-30 10:26:00,53.76,Canada,Quebec,Montreal,3.3958913657012806,Unusually long or short playback,High
+PLY002560,SUB0833,DEV0237,5772708aedc2cb3880be5835,2026-10-02 12:31:00,50.29,Canada,Quebec,Montreal,3.100223380313844,Unusually long or short playback,High
+PLY002641,SUB0581,DEV0047,57727572edc2cb3880ce2736,2026-02-19 07:29:00,55.4,UK,England,Manchester,3.5356307017345356,Unusually long or short playback,High
+PLY002743,SUB0142,DEV0123,57727d22edc2cb3880e6a650,2026-07-10 13:46:00,59.21,UK,England,London,3.860269037275208,Unusually long or short playback,High
+PLY002788,SUB0308,DEV1128,5772736bedc2cb3880c89b8c,2026-03-11 16:44:00,50.57,USA,Illinois,Chicago,3.124081315734156,Unusually long or short playback,High
+PLY002798,SUB0171,DEV0173,57727e4fedc2cb3880ea6a34,2026-04-10 11:38:00,54.54,USA,New York,New York City,3.4623527572292923,Unusually long or short playback,High
+PLY002826,SUB0617,DEV0217,5c1968b6edc2c914809ea96d,2026-05-28 21:40:00,51.46,USA,Illinois,Chicago,3.199915467605862,Unusually long or short playback,High
+PLY002960,SUB0658,DEV0899,5f7307daedc2c90920648858,2026-03-28 04:44:00,58.31,UK,Scotland,Edinburgh,3.7835828162813483,Unusually long or short playback,High
+PLY003020,SUB0846,DEV1075,5772730dedc2cb3880c74f20,2026-03-28 19:45:00,71.5,USA,New York,New York City,4.907461988402468,Unusually long or short playback,High
+PLY003081,SUB0801,DEV0858,5a3591f1edc2c90f18183cc6,2026-05-04 17:07:00,49.56,USA,Illinois,Chicago,3.038022334396602,Unusually long or short playback,High
+PLY003124,SUB0451,DEV0578,57728578edc2cb388001166c,2026-02-23 19:01:00,54.25,UK,Scotland,Edinburgh,3.4376427526868256,Unusually long or short playback,High
+PLY003128,SUB0539,DEV0484,577288a9edc2cb38800b3539,2026-01-23 08:46:00,87.09,UK,England,London,6.235837749840547,Unusually long or short playback,High
+PLY003168,SUB0597,DEV1135,577271d3edc2cb3880c2e532,2026-09-06 20:27:00,52.29,USA,Illinois,Chicago,3.2706372047446433,Unusually long or short playback,High
+PLY003230,SUB0067,DEV1175,603d5e70edc2c9712052ac88,2026-02-27 20:00:00,76.97,Canada,Ontario,Toronto,5.3735437982207035,Unusually long or short playback,High
+PLY003237,SUB0083,DEV0017,57727376edc2cb3880c8a4fc,2026-01-10 19:04:00,53.6,India,Delhi,New Delhi,3.3822582597468167,Unusually long or short playback,High
+PLY003296,SUB0096,DEV1480,591936c0edc2c94698e2d2f0,2026-10-12 17:45:00,54.89,Australia,Queensland,Brisbane,3.4921751765046816,Unusually long or short playback,High
+PLY003302,SUB0858,DEV1243,57726e5bedc2cb3880b6b8f8,2026-02-08 17:22:00,49.52,UK,Scotland,Edinburgh,3.0346140579079868,Unusually long or short playback,High
+PLY003444,SUB0488,DEV0604,5f730822edc2c909206648ef,2026-05-12 23:48:00,49.57,UK,Scotland,Edinburgh,3.0388744035187565,Unusually long or short playback,High
+PLY003464,SUB0560,DEV1119,5772731bedc2cb3880c76770,2026-09-09 22:32:00,64.87,India,Delhi,New Delhi,4.342540160414369,Unusually long or short playback,High
+PLY003492,SUB0732,DEV0625,57726f4eedc2cb3880ba0a4d,2026-11-21 15:10:00,56.45,Australia,Victoria,Melbourne,3.625097959560705,Unusually long or short playback,High
+PLY003504,SUB0596,DEV0483,5f9fee93edc2c91b34ec8a6e,2026-02-06 21:28:00,54.32,Canada,Quebec,Montreal,3.4436072365419044,Unusually long or short playback,High
+PLY003699,SUB0671,DEV0427,577285fdedc2cb388002dcc0,2026-05-10 16:04:00,81.07,UK,England,London,5.722892138303841,Unusually long or short playback,High
+PLY003737,SUB0908,DEV1385,57727477edc2cb3880cc23bb,2026-01-26 19:54:00,56.81,Australia,Queensland,Brisbane,3.655772447958249,Unusually long or short playback,High
+PLY003759,SUB0996,DEV0152,57727fa1edc2cb3880eea6fa,2026-11-17 11:27:00,51.82,Canada,Quebec,Montreal,3.2305899560034055,Unusually long or short playback,High
+PLY003836,SUB0649,DEV0982,57e00503edc2ca0d8c0b3732,2026-09-15 14:06:00,60.32,Australia,New South Wales,Sydney,3.9548487098343017,Unusually long or short playback,High
+PLY003873,SUB0656,DEV0378,577272f5edc2cb3880c6d1ad,2026-01-26 19:07:00,58.04,India,Maharashtra,Mumbai,3.7605769499831907,Unusually long or short playback,High
+PLY003928,SUB0588,DEV0585,57727e37edc2cb3880ea4620,2026-11-04 11:48:00,57.65,UK,England,Manchester,3.7273462542191846,Unusually long or short playback,High
+PLY003953,SUB0168,DEV0592,57726ef2edc2cb3880b8c169,2026-01-04 15:06:00,62.16,Canada,Quebec,Montreal,4.111629428310636,Unusually long or short playback,High
+PLY004017,SUB0965,DEV0542,57727accedc2cb3880dfb487,2026-02-25 13:27:00,55.13,Australia,Queensland,Brisbane,3.512624835436378,Unusually long or short playback,High
+PLY004070,SUB0998,DEV0335,57727d06edc2cb3880e67e16,2026-04-07 11:00:00,51.19,Australia,New South Wales,Sydney,3.176909601307703,Unusually long or short playback,High
+PLY004191,SUB0834,DEV0628,57726e81edc2cb3880b74f6a,2026-08-06 18:04:00,64.21,India,Karnataka,Bengaluru,4.286303598352204,Unusually long or short playback,High
+PLY004195,SUB0247,DEV0775,57727857edc2cb3880d78089,2026-12-06 10:45:00,63.77,Australia,Victoria,Melbourne,4.24881255697743,Unusually long or short playback,High
+PLY004216,SUB0764,DEV0192,5772793bedc2cb3880da96b0,2026-02-03 17:14:00,50.78,Canada,Quebec,Montreal,3.1419747672993896,Unusually long or short playback,High
+PLY004276,SUB0290,DEV0979,58cfe95eedc2cf7b405b3a0a,2026-11-17 22:45:00,54.29,USA,Texas,Houston,3.4410510291754424,Unusually long or short playback,High
+PLY004481,SUB0506,DEV0097,5fc0dee0edc2c98f08745cb8,2026-01-29 13:59:00,50.07,UK,England,Manchester,3.0814778596264563,Unusually long or short playback,High
+PLY004563,SUB0439,DEV1022,577275deedc2cb3880cf7e75,2026-06-16 10:59:00,53.29,Canada,Quebec,Montreal,3.355844116960043,Unusually long or short playback,High
+PLY004797,SUB0776,DEV1016,57728a41edc2cb3880106705,2026-10-24 20:17:00,73.54,Australia,Queensland,Brisbane,5.081284089321883,Unusually long or short playback,High
+PLY004839,SUB0926,DEV0589,603cd5cbedc2c97120f0bd83,2026-05-14 08:58:00,80.11,UK,Scotland,Edinburgh,5.641093502577058,Unusually long or short playback,High
+PLY004888,SUB0633,DEV0844,57727fa9edc2cb3880eeb504,2026-07-18 21:13:00,52.02,Australia,New South Wales,Sydney,3.2476313384464857,Unusually long or short playback,High
+PLY004906,SUB0426,DEV1066,5772704fedc2cb3880bda0ac,2026-03-02 12:37:00,62.85,UK,Scotland,Edinburgh,4.170422197739263,Unusually long or short playback,High
+PLY005102,SUB0318,DEV0360,577281a6edc2cb3880f51071,2026-02-09 17:49:00,70.57,India,Maharashtra,Mumbai,4.828219560042146,Unusually long or short playback,High
+PLY005188,SUB0116,DEV0665,57727aa1edc2cb3880df22dd,2026-02-12 11:42:00,62.35,USA,New York,New York City,4.127818741631563,Unusually long or short playback,High
+PLY005268,SUB0540,DEV0259,5772733eedc2cb3880c7fa6a,2026-03-13 19:44:00,53.59,Australia,Victoria,Melbourne,3.3814061906246624,Unusually long or short playback,High
+PLY005281,SUB0126,DEV0101,59e5b533edc2c9a094f0736f,2026-11-25 18:13:00,60.68,USA,California,Los Angeles,3.9855231982318453,Unusually long or short playback,High
+PLY005614,SUB0295,DEV0405,57726f11edc2cb3880b94d06,2026-03-16 09:09:00,59.94,Canada,Quebec,Montreal,3.922470083192449,Unusually long or short playback,High
+PLY005659,SUB0751,DEV1050,57727cbfedc2cb3880e56977,2026-02-04 15:48:00,60.86,Canada,British Columbia,Vancouver,4.000860442430617,Unusually long or short playback,High
+PLY005690,SUB0377,DEV1204,577289a5edc2cb38800e7362,2026-06-26 16:21:00,55.52,USA,New York,New York City,3.545855531200384,Unusually long or short playback,High
+PLY005691,SUB0746,DEV0308,57727c17edc2cb3880e37337,2026-08-30 20:47:00,54.49,Australia,Victoria,Melbourne,3.4580924116185225,Unusually long or short playback,High
+PLY005768,SUB0397,DEV0916,5da54effedc2c9f2e4aa9e5e,2026-03-13 08:22:00,49.85,USA,New York,New York City,3.0627323389390684,Unusually long or short playback,High
+PLY005779,SUB0828,DEV0648,57727654edc2cb3880d13ca0,2026-07-18 18:43:00,59.84,USA,New York,New York City,3.9139493919709096,Unusually long or short playback,High
+PLY005815,SUB0690,DEV0391,5772735bedc2cb3880c88337,2026-09-19 07:42:00,77.62,Canada,Quebec,Montreal,5.428928291160713,Unusually long or short playback,High
+PLY005823,SUB0927,DEV0505,577274a0edc2cb3880cc5b3b,2026-11-29 16:44:00,55.62,Canada,Quebec,Montreal,3.5543762224219235,Unusually long or short playback,High
+PLY005881,SUB0425,DEV0539,5e8e1c54edc2c96becf20718,2026-11-20 22:33:00,54.05,India,Delhi,New Delhi,3.4206013702437454,Unusually long or short playback,High
+PLY005890,SUB0770,DEV0623,59346531edc2c9b408b5e98e,2026-10-01 04:16:00,57.31,Canada,British Columbia,Vancouver,3.6983759040659487,Unusually long or short playback,High
+PLY005933,SUB0982,DEV0711,577281afedc2cb3880f51c66,2026-11-19 13:20:00,52.46,USA,New York,New York City,3.2851223798212614,Unusually long or short playback,High
+PLY005960,SUB0714,DEV0018,577275e4edc2cb3880cf87f7,2026-03-27 10:32:00,60.44,USA,Illinois,Chicago,3.965073539300149,Unusually long or short playback,High
+PLY005964,SUB0590,DEV1196,577287f4edc2cb388008c357,2026-04-17 09:51:00,77.01,India,Karnataka,Bengaluru,5.37695207470932,Unusually long or short playback,High
+PLY005978,SUB0173,DEV0100,5772751eedc2cb3880cd9084,2026-12-04 08:37:00,49.15,USA,Illinois,Chicago,3.003087500388289,Unusually long or short playback,High
+PLY006044,SUB0355,DEV1494,5772732fedc2cb3880c7e21a,2026-07-30 16:05:00,50.78,UK,England,London,3.1419747672993896,Unusually long or short playback,High
+PLY006057,SUB0794,DEV0247,57727a4bedc2cb3880ddec9f,2026-03-23 19:05:00,61.68,Australia,Queensland,Brisbane,4.070730110447245,Unusually long or short playback,High
+PLY006348,SUB0425,DEV1146,577275f9edc2cb3880d00176,2026-08-12 10:51:00,49.6,India,Delhi,New Delhi,3.0414306108852185,Unusually long or short playback,High
+PLY006386,SUB0539,DEV1052,57727857edc2cb3880d78089,2026-09-22 11:59:00,50.78,UK,England,London,3.1419747672993896,Unusually long or short playback,High
+PLY006434,SUB0738,DEV1253,57728a18edc2cb38800fd665,2026-09-29 20:17:00,69.36,Australia,Victoria,Melbourne,4.725119196261513,Unusually long or short playback,High
+PLY006504,SUB0445,DEV1238,57727580edc2cb3880ce3ce6,2026-09-30 14:27:00,55.38,Canada,Ontario,Toronto,3.533926563490228,Unusually long or short playback,High
+PLY006617,SUB0138,DEV0777,57728aacedc2cb388011bd66,2026-08-27 17:35:00,56.01,India,Maharashtra,Mumbai,3.5876069181859296,Unusually long or short playback,High
+PLY006659,SUB0951,DEV0132,57727bb2edc2cb3880e23a63,2026-03-26 19:20:00,52.3,UK,Scotland,Edinburgh,3.2714892738667967,Unusually long or short playback,High
+PLY006684,SUB0291,DEV0004,577274f0edc2cb3880ccf3b0,2026-04-30 17:10:00,50.78,India,Delhi,New Delhi,3.1419747672993896,Unusually long or short playback,High
+PLY006975,SUB0306,DEV0696,577284abedc2cb3880fe8761,2026-06-17 14:52:00,61.22,USA,California,Los Angeles,4.03153493082816,Unusually long or short playback,High
+PLY007006,SUB0219,DEV0509,5772815eedc2cb3880f44c17,2026-08-29 22:14:00,54.34,Canada,Quebec,Montreal,3.445311374786212,Unusually long or short playback,High
+PLY007021,SUB0083,DEV0860,57727cf6edc2cb3880e60f3a,2026-04-26 09:59:00,90.39,India,Delhi,New Delhi,6.517020560151365,Unusually long or short playback,High
+PLY007025,SUB0740,DEV1220,57727d55edc2cb3880e74804,2026-01-07 06:51:00,51.33,Australia,Queensland,Brisbane,3.188838569017859,Unusually long or short playback,High
+PLY007044,SUB0684,DEV0817,577272fdedc2cb3880c73853,2026-01-03 18:34:00,51.1,India,Maharashtra,Mumbai,3.169240979208318,Unusually long or short playback,High
+PLY007104,SUB0118,DEV0009,577271b2edc2cb3880c25d57,2026-12-06 09:02:00,80.02,USA,California,Los Angeles,5.633424880477672,Unusually long or short playback,High
+PLY007243,SUB0327,DEV0443,57726eb1edc2cb3880b7fa12,2026-09-06 22:55:00,73.74,India,Tamil Nadu,Chennai,5.098325471764962,Unusually long or short playback,High
+PLY007253,SUB0097,DEV0267,5772710fedc2cb3880c03c89,2026-08-09 17:07:00,54.17,India,Delhi,New Delhi,3.430826199709594,Unusually long or short playback,High
+PLY007290,SUB0515,DEV1337,5772865fedc2cb3880041ccb,2026-01-26 19:57:00,50.59,India,Delhi,New Delhi,3.1257854539784637,Unusually long or short playback,High
+PLY007301,SUB0825,DEV1120,5d616bd1edc2c929d0815db4,2026-12-03 13:23:00,59.85,Australia,Victoria,Melbourne,3.914801461093064,Unusually long or short playback,High
+PLY007368,SUB0450,DEV0251,57727029edc2cb3880bd08ec,2026-01-05 08:03:00,58.77,Canada,Quebec,Montreal,3.8227779959004327,Unusually long or short playback,High
+PLY007414,SUB0948,DEV0626,5772790dedc2cb3880d9f220,2026-06-21 19:36:00,64.01,UK,England,London,4.269262215909126,Unusually long or short playback,High
+PLY007748,SUB0186,DEV0724,577278b2edc2cb3880d8b85c,2026-05-21 14:31:00,55.47,India,Karnataka,Bengaluru,3.541595185589613,Unusually long or short playback,High
+PLY007807,SUB0858,DEV1243,5c1968c2edc2c914809eeda1,2026-05-14 19:22:00,52.85,UK,Scotland,Edinburgh,3.318353075585267,Unusually long or short playback,High
+PLY007809,SUB0316,DEV0650,5c739f84edc2c94d10fc0041,2026-10-08 10:40:00,52.77,USA,Illinois,Chicago,3.3115365226080353,Unusually long or short playback,High
+PLY007868,SUB0251,DEV1350,57727c86edc2cb3880e4bb0c,2026-11-28 23:35:00,54.38,UK,Scotland,Edinburgh,3.4487196512748284,Unusually long or short playback,High
+PLY007898,SUB0899,DEV1435,5faa7643edc2c9888ce51f92,2026-04-07 19:24:00,53.75,Canada,Quebec,Montreal,3.395039296579126,Unusually long or short playback,High
+PLY007968,SUB0793,DEV0974,57727c4dedc2cb3880e416b7,2026-02-13 14:41:00,62.01,Australia,Victoria,Melbourne,4.0988483914783265,Unusually long or short playback,High
+PLY008000,SUB0925,DEV0248,5772815dedc2cb3880f44ad3,2026-02-03 17:28:00,59.59,Canada,British Columbia,Vancouver,3.8926476639170597,Unusually long or short playback,High
+PLY008020,SUB0510,DEV0507,577278c0edc2cb3880d8cc54,2026-06-02 11:41:00,63.27,UK,England,London,4.206209100869731,Unusually long or short playback,High
+PLY008170,SUB0714,DEV0272,57727505edc2cb3880cd67ad,2026-04-22 16:57:00,51.31,USA,Illinois,Chicago,3.1871344307735514,Unusually long or short playback,High
+PLY008198,SUB0665,DEV1061,57726e57edc2cb3880b6b312,2026-04-23 09:34:00,54.24,Australia,Victoria,Melbourne,3.4367906835646727,Unusually long or short playback,High
+PLY008289,SUB0874,DEV0693,57727a58edc2cb3880de58f5,2026-12-01 20:09:00,49.46,Canada,Ontario,Toronto,3.0295016431750628,Unusually long or short playback,High
+PLY008291,SUB0583,DEV0535,5d033feeedc2c93d247d49ed,2026-03-17 12:58:00,51.94,USA,Illinois,Chicago,3.2408147854692526,Unusually long or short playback,High
+PLY008466,SUB0600,DEV0709,577279c5edc2cb3880dc71ab,2026-04-05 22:25:00,61.03,India,Karnataka,Bengaluru,4.015345617507235,Unusually long or short playback,High
+PLY008515,SUB0516,DEV0150,577272a7edc2cb3880c5f791,2026-02-03 09:32:00,76.21,USA,California,Los Angeles,5.308786544936999,Unusually long or short playback,High
+PLY008558,SUB0755,DEV0285,5f74492eedc2c9ddc88c1586,2026-02-16 15:46:00,53.27,Australia,Queensland,Brisbane,3.354139978715735,Unusually long or short playback,High
+PLY008607,SUB0734,DEV0011,5e84f2bcedc2c9cc24a65fed,2026-03-04 20:23:00,51.18,Australia,Queensland,Brisbane,3.17605753218555,Unusually long or short playback,High
+PLY008621,SUB0422,DEV0229,57727463edc2cb3880cbab81,2026-08-24 12:16:00,67.67,India,Delhi,New Delhi,4.5811195146174875,Unusually long or short playback,High
+PLY008625,SUB0763,DEV0646,57727791edc2cb3880d4f0b1,2026-07-21 08:03:00,51.88,India,Telangana,Hyderabad,3.23570237073633,Unusually long or short playback,High
+PLY008671,SUB0829,DEV1089,5772700eedc2cb3880bc830e,2026-05-01 19:24:00,71.32,India,Maharashtra,Mumbai,4.892124744203695,Unusually long or short playback,High
+PLY008683,SUB0648,DEV0716,57727505edc2cb3880cd67ad,2026-05-25 22:16:00,55.87,Australia,Queensland,Brisbane,3.5756779504757734,Unusually long or short playback,High
+PLY008699,SUB0116,DEV0904,5772819aedc2cb3880f4ff4d,2026-02-11 18:51:00,52.9,USA,New York,New York City,3.3226134211960368,Unusually long or short playback,High
+PLY008749,SUB0905,DEV0658,577288e2edc2cb38800be45e,2026-04-29 18:14:00,66.59,UK,England,London,4.489096049424856,Unusually long or short playback,High
+PLY008828,SUB0786,DEV1304,588cc3f8edc2c997d8d97d4b,2026-04-22 12:07:00,54.68,Canada,British Columbia,Vancouver,3.474281724939448,Unusually long or short playback,High
+PLY008919,SUB0678,DEV0645,5772768eedc2cb3880d1e62a,2026-02-09 16:48:00,50.87,USA,New York,New York City,3.1496433893987756,Unusually long or short playback,High
+PLY008931,SUB0864,DEV0611,5772821aedc2cb3880f6b1e2,2026-03-26 19:12:00,55.97,Canada,Quebec,Montreal,3.584198641697313,Unusually long or short playback,High
+PLY008962,SUB0471,DEV0681,577272c2edc2cb3880c62063,2026-07-11 16:09:00,58.06,Australia,Victoria,Melbourne,3.7622810882274984,Unusually long or short playback,High
+PLY009165,SUB0216,DEV0452,57728021edc2cb3880f0115a,2026-05-18 20:20:00,68.64,UK,England,London,4.663770219466425,Unusually long or short playback,High
+PLY009205,SUB0794,DEV1098,57727f92edc2cb3880ee379a,2026-05-16 22:05:00,55.79,Australia,Queensland,Brisbane,3.5688613974985417,Unusually long or short playback,High
+PLY009220,SUB0024,DEV0486,57727cd2edc2cb3880e5df29,2026-01-06 15:09:00,64.56,UK,Scotland,Edinburgh,4.316126017627595,Unusually long or short playback,High
+PLY009235,SUB0032,DEV1190,57727bb4edc2cb3880e23cd9,2026-06-17 20:11:00,66.42,India,Karnataka,Bengaluru,4.4746108743482385,Unusually long or short playback,High
+PLY009253,SUB0583,DEV0784,57727d69edc2cb3880e7bc50,2026-05-19 09:30:00,52.02,USA,Illinois,Chicago,3.2476313384464857,Unusually long or short playback,High
+PLY009298,SUB0780,DEV0981,577282e8edc2cb3880f942fe,2026-07-24 16:05:00,66.33,Australia,New South Wales,Sydney,4.466942252248852,Unusually long or short playback,High
+PLY009316,SUB0370,DEV0927,5772790dedc2cb3880d9f230,2026-03-10 22:32:00,58.62,Canada,Ontario,Toronto,3.809996959068122,Unusually long or short playback,High
+PLY009349,SUB0539,DEV1052,57727a34edc2cb3880ddc890,2026-01-05 19:36:00,66.06,UK,England,London,4.443936385950694,Unusually long or short playback,High
+PLY009397,SUB0747,DEV0040,5d0b4572edc2c9118cd473c7,2026-06-14 20:09:00,64.2,Australia,New South Wales,Sydney,4.285451529230051,Unusually long or short playback,High
+PLY009405,SUB0164,DEV0363,577286aaedc2cb388004e55c,2026-02-18 20:27:00,57.73,Canada,Quebec,Montreal,3.7341628071964164,Unusually long or short playback,High
+PLY009426,SUB0556,DEV0283,577287eaedc2cb388008b179,2026-07-08 21:30:00,54.33,Australia,Queensland,Brisbane,3.444459305664058,Unusually long or short playback,High
+PLY009463,SUB0739,DEV0970,577272a1edc2cb3880c5ee36,2026-10-28 20:29:00,55.67,Canada,Quebec,Montreal,3.5586365680326932,Unusually long or short playback,High
+PLY009496,SUB0179,DEV1188,577276a5edc2cb3880d2068d,2026-07-16 22:36:00,58.54,Canada,Quebec,Montreal,3.8031804060908905,Unusually long or short playback,High
+PLY009498,SUB0150,DEV0343,60a686989e4363268c3cf943,2026-05-20 20:42:00,78.76,Canada,Quebec,Montreal,5.526064171086269,Unusually long or short playback,High
+PLY009597,SUB0590,DEV1196,5772732fedc2cb3880c7e21a,2026-07-21 17:55:00,56.99,India,Karnataka,Bengaluru,3.6711096921570214,Unusually long or short playback,High
+PLY009627,SUB0528,DEV0793,57727224edc2cb3880c41f4a,2026-01-04 17:47:00,56.14,India,Maharashtra,Mumbai,3.598683816773931,Unusually long or short playback,High
+PLY009921,SUB0581,DEV0047,57727108edc2cb3880c032cf,2026-01-29 21:41:00,78.1,UK,England,Manchester,5.4698276090241045,Unusually long or short playback,High
+PLY010001,SUB0091,DEV0846,5e789d3eedc2c90ffc282143,2026-10-15 18:36:00,49.56,UK,England,London,3.038022334396602,Unusually long or short playback,High
+PLY010052,SUB0993,DEV0033,57727a11edc2cb3880dd3d3b,2026-11-04 21:54:00,54.87,Australia,New South Wales,Sydney,3.490471038260374,Unusually long or short playback,High
+PLY010073,SUB0850,DEV0820,5772769bedc2cb3880d1fa3e,2026-06-13 15:47:00,52.96,Canada,British Columbia,Vancouver,3.327725835928961,Unusually long or short playback,High
+PLY010097,SUB0616,DEV0949,577289a8edc2cb38800e782e,2026-04-16 15:41:00,74.71,India,Maharashtra,Mumbai,5.1809761766139,Unusually long or short playback,High
+PLY010214,SUB0671,DEV0427,57727563edc2cb3880ce15a4,2026-08-06 18:33:00,49.78,UK,England,London,3.05676785508399,Unusually long or short playback,High
+PLY010283,SUB0127,DEV1335,5b1e5f2dedc2c91ea8c350ab,2026-05-26 20:22:00,54.45,UK,England,London,3.454684135129906,Unusually long or short playback,High
+PLY010295,SUB0717,DEV1439,577275efedc2cb3880cff1f1,2026-08-30 17:11:00,54.5,USA,New York,New York City,3.4589444807406755,Unusually long or short playback,High
+PLY010419,SUB0374,DEV0371,577282ebedc2cb3880f94956,2026-02-08 19:58:00,53.83,USA,California,Los Angeles,3.401855849556358,Unusually long or short playback,High
+PLY010427,SUB0232,DEV1421,57727506edc2cb3880cd6a5b,2026-03-19 18:22:00,51.5,USA,California,Los Angeles,3.2033237440944773,Unusually long or short playback,High
+PLY010438,SUB0597,DEV1135,57727d35edc2cb3880e718f4,2026-01-22 19:42:00,53.52,USA,Illinois,Chicago,3.375441706769585,Unusually long or short playback,High
+PLY010481,SUB0416,DEV1280,57728a63edc2cb388010f199,2026-06-26 11:12:00,74.49,Canada,Quebec,Montreal,5.162230655926512,Unusually long or short playback,High
+PLY010500,SUB0497,DEV1112,5772887cedc2cb38800a9c2f,2026-01-02 19:49:00,103.7,UK,England,London,7.651124561738333,Unusually long or short playback,High
+PLY010511,SUB0756,DEV0106,577277e8edc2cb3880d62611,2026-10-08 21:20:00,88.56,India,Delhi,New Delhi,6.361091910797184,Unusually long or short playback,High
+PLY010517,SUB0495,DEV1215,577277c3edc2cb3880d59311,2026-07-08 14:10:00,52.55,USA,Texas,Houston,3.2927910019206466,Unusually long or short playback,High
+PLY010592,SUB0154,DEV0479,57727fbdedc2cb3880eed2cd,2026-06-03 21:55:00,82.93,Canada,Quebec,Montreal,5.881376995024485,Unusually long or short playback,High
+PLY010831,SUB0973,DEV0021,5fc10e5eedc2c98f08d03bd4,2026-09-10 20:36:00,67.71,USA,Illinois,Chicago,4.584527791106103,Unusually long or short playback,High
+PLY010872,SUB0464,DEV0271,5f75d059edc2c948906de754,2026-03-06 22:11:00,51.84,USA,California,Los Angeles,3.232294094247713,Unusually long or short playback,High
+PLY010893,SUB0346,DEV1427,5772864fedc2cb388003b02b,2026-05-18 21:42:00,49.16,UK,Scotland,Edinburgh,3.003939569510442,Unusually long or short playback,High
+PLY011066,SUB0842,DEV1133,57727749edc2cb3880d44fa1,2026-03-06 16:24:00,53.35,USA,Texas,Houston,3.360956531692967,Unusually long or short playback,High
+PLY011128,SUB0146,DEV1373,57727652edc2cb3880d1393e,2026-06-23 22:51:00,55.4,India,Karnataka,Bengaluru,3.5356307017345356,Unusually long or short playback,High
+PLY011190,SUB0314,DEV1203,57727c3fedc2cb3880e403c9,2026-02-04 23:44:00,64.4,USA,Texas,Houston,4.302492911673132,Unusually long or short playback,High
+PLY011194,SUB0651,DEV0066,5772736dedc2cb3880c89d0c,2026-04-26 08:48:00,57.74,Australia,Queensland,Brisbane,3.735014876318571,Unusually long or short playback,High
+PLY011203,SUB0601,DEV1045,57728913edc2cb38800c8ac5,2026-09-10 21:02:00,56.86,USA,California,Los Angeles,3.6600327935690187,Unusually long or short playback,High
+PLY011224,SUB0709,DEV1161,608bb3beedc2c9e7e8a0b71c,2026-10-28 10:16:00,57.2,Canada,Ontario,Toronto,3.6890031437222546,Unusually long or short playback,High
+PLY011280,SUB0819,DEV0669,57727713edc2cb3880d3b27f,2026-01-28 19:37:00,58.1,Australia,Victoria,Melbourne,3.7656893647161147,Unusually long or short playback,High
+PLY011289,SUB0603,DEV1305,57727c52edc2cb3880e41e4a,2026-01-08 19:00:00,53.01,UK,England,Manchester,3.331986181539731,Unusually long or short playback,High
+PLY011336,SUB0043,DEV0764,57728639edc2cb3880038dd6,2026-12-10 21:15:00,56.42,USA,New York,New York City,3.622541752194243,Unusually long or short playback,High
+PLY011338,SUB0621,DEV1497,5772780bedc2cb3880d6b5d5,2026-08-24 09:41:00,51.34,Australia,Victoria,Melbourne,3.1896906381400134,Unusually long or short playback,High
+PLY011458,SUB0347,DEV0220,577271c1edc2cb3880c2cf9d,2026-01-30 18:45:00,49.19,India,Tamil Nadu,Chennai,3.006495776876904,Unusually long or short playback,High
+PLY011603,SUB0914,DEV1013,603cd5cbedc2c97120f0bd61,2026-10-03 19:29:00,49.91,UK,Scotland,Edinburgh,3.0678447536719915,Unusually long or short playback,High
+PLY011692,SUB0563,DEV1027,57987d14edc2c905e0276b57,2026-07-17 20:48:00,81.2,Canada,Quebec,Montreal,5.7339690368918435,Unusually long or short playback,High
+PLY011722,SUB0691,DEV1276,577289b5edc2cb38800e8eac,2026-07-25 03:05:00,54.41,USA,Texas,Houston,3.4512758586412895,Unusually long or short playback,High
+PLY011728,SUB0676,DEV0252,577276eeedc2cb3880d32223,2026-02-14 18:28:00,59.47,UK,England,London,3.8824228344512113,Unusually long or short playback,High
+PLY011741,SUB0140,DEV1079,57727f1cedc2cb3880ecf013,2026-04-09 19:33:00,49.88,UK,England,Manchester,3.065288546305531,Unusually long or short playback,High
+PLY011811,SUB0726,DEV1086,57727dc2edc2cb3880e89437,2026-03-05 08:43:00,51.06,USA,New York,New York City,3.1658327027197015,Unusually long or short playback,High
+PLY011812,SUB0442,DEV1244,57728923edc2cb38800ca625,2026-05-05 09:45:00,53.77,USA,New York,New York City,3.396743434823435,Unusually long or short playback,High
+PLY011860,SUB0678,DEV0645,57727879edc2cb3880d8095c,2026-08-07 21:29:00,54.16,USA,New York,New York City,3.4299741305874396,Unusually long or short playback,High
+PLY011884,SUB0328,DEV0270,57726e37edc2cb3880b6291e,2026-04-17 17:29:00,55.03,UK,Scotland,Edinburgh,3.5041041442148377,Unusually long or short playback,High
+PLY011904,SUB0398,DEV0416,61746b3c9e4363428cfa5952,2026-09-27 16:19:00,54.34,Canada,Ontario,Toronto,3.445311374786212,Unusually long or short playback,High
+PLY011922,SUB0251,DEV1350,57727702edc2cb3880d34027,2026-08-25 20:58:00,56.54,UK,Scotland,Edinburgh,3.6327665816600914,Unusually long or short playback,High
+PLY011925,SUB0196,DEV0045,5e023e8dedc2c937d08b8c81,2026-01-06 14:26:00,57.6,Canada,Ontario,Toronto,3.723085908608415,Unusually long or short playback,High
+PLY011957,SUB0414,DEV0915,57728a00edc2cb38800faf8d,2026-01-16 15:37:00,54.6,India,Delhi,New Delhi,3.4674651719622163,Unusually long or short playback,High
+PLY011971,SUB0240,DEV1377,5772883bedc2cb388009e007,2026-02-06 07:47:00,63.52,USA,Texas,Houston,4.22751082892358,Unusually long or short playback,High
+PLY011998,SUB0987,DEV0636,577275fbedc2cb3880d00514,2026-11-12 21:53:00,59.67,UK,England,London,3.8994642168942915,Unusually long or short playback,High
+PLY012077,SUB0755,DEV0920,5772703aedc2cb3880bd23b4,2026-07-18 14:56:00,59.14,Australia,Queensland,Brisbane,3.8543045534201297,Unusually long or short playback,High
+PLY012117,SUB0874,DEV0787,577276c9edc2cb3880d292e9,2026-08-12 10:13:00,51.72,Canada,Ontario,Toronto,3.2220692647818647,Unusually long or short playback,High
+PLY012197,SUB0455,DEV0083,57727de3edc2cb3880e9192b,2026-11-10 10:09:00,60.76,UK,England,Manchester,3.992339751209077,Unusually long or short playback,High
+PLY012202,SUB0480,DEV1258,57727d3fedc2cb3880e72497,2026-02-26 18:53:00,52.4,USA,California,Los Angeles,3.280009965088337,Unusually long or short playback,High
+PLY012205,SUB0889,DEV1111,57727855edc2cb3880d77ccf,2026-11-24 10:34:00,50.24,Canada,British Columbia,Vancouver,3.0959630347030744,Unusually long or short playback,High
+PLY012246,SUB0259,DEV0932,57727360edc2cb3880c88a57,2026-01-06 23:38:00,51.39,Australia,New South Wales,Sydney,3.193950983750783,Unusually long or short playback,High
+PLY012259,SUB0748,DEV0614,57726f47edc2cb3880b9ff4f,2026-01-18 16:26:00,55.65,Canada,Ontario,Toronto,3.5569324297883855,Unusually long or short playback,High
+PLY012286,SUB0613,DEV0541,57727278edc2cb3880c55375,2026-05-17 21:55:00,52.07,Canada,Quebec,Montreal,3.2518916840572554,Unusually long or short playback,High
+PLY012349,SUB0230,DEV1266,57727524edc2cb3880cd9958,2026-07-26 12:43:00,65.26,India,Telangana,Hyderabad,4.3757708561783755,Unusually long or short playback,High
+PLY012393,SUB0092,DEV0370,57727fa9edc2cb3880eeb584,2026-03-04 21:26:00,57.88,Australia,Queensland,Brisbane,3.746943844028727,Unusually long or short playback,High
+PLY012503,SUB0043,DEV0764,577274b0edc2cb3880ccc0a1,2026-12-03 06:30:00,72.02,USA,New York,New York City,4.951769582754475,Unusually long or short playback,High
+PLY012528,SUB0328,DEV0231,5d9e9d89edc2c9f964917054,2026-06-10 19:39:00,84.18,UK,Scotland,Edinburgh,5.987885635293734,Unusually long or short playback,High
+PLY012552,SUB0276,DEV0451,57727bebedc2cb3880e2e62e,2026-09-02 09:57:00,55.96,USA,Texas,Houston,3.58334657257516,Unusually long or short playback,High
+PLY012660,SUB0929,DEV0395,57726eb4edc2cb3880b80072,2026-03-16 14:49:00,51.79,India,Telangana,Hyderabad,3.2280337486369435,Unusually long or short playback,High
+PLY012705,SUB0737,DEV0196,577277a4edc2cb3880d50b9a,2026-04-14 14:16:00,73.42,USA,New York,New York City,5.071059259856035,Unusually long or short playback,High
+PLY012713,SUB0451,DEV0578,5772789eedc2cb3880d89880,2026-01-14 20:18:00,53.49,UK,Scotland,Edinburgh,3.372885499403123,Unusually long or short playback,High
+PLY012736,SUB0312,DEV0145,577278a7edc2cb3880d8a5b6,2026-10-10 09:47:00,65.26,UK,England,London,4.3757708561783755,Unusually long or short playback,High
+PLY012783,SUB0256,DEV1136,57728aceedc2cb38801248fd,2026-02-24 16:41:00,57.84,UK,England,London,3.7435355675401105,Unusually long or short playback,High
+PLY012855,SUB0646,DEV0453,5b6d3c11edc2c91e7c589a5f,2026-11-14 14:01:00,81.91,Australia,Victoria,Melbourne,5.794465944564776,Unusually long or short playback,High
+PLY012936,SUB0930,DEV0053,58d13a10edc2c94f90aaa287,2026-08-09 23:08:00,54.23,Australia,Queensland,Brisbane,3.4359386144425184,Unusually long or short playback,High
+PLY012981,SUB0967,DEV1184,577279d1edc2cb3880dc85e2,2026-06-28 17:15:00,65.78,India,Telangana,Hyderabad,4.420078450530383,Unusually long or short playback,High
+PLY013144,SUB0200,DEV0972,57728466edc2cb3880fdcc13,2026-09-09 10:07:00,50.5,Canada,Quebec,Montreal,3.1181168318790777,Unusually long or short playback,High
+PLY013270,SUB0004,DEV0718,57727d10edc2cb3880e68c6a,2026-12-06 21:14:00,55.48,India,Delhi,New Delhi,3.542447254711768,Unusually long or short playback,High
+PLY013274,SUB0039,DEV0552,5772842fedc2cb3880fd214d,2026-12-05 17:30:00,61.46,USA,Texas,Houston,4.051984589759857,Unusually long or short playback,High
+PLY013315,SUB0410,DEV0241,59f38595edc2c9ac90bb0ecb,2026-03-06 19:41:00,56.74,Australia,Queensland,Brisbane,3.6498079641031715,Unusually long or short playback,High
+PLY013539,SUB0810,DEV0034,615a02cc9e436319a8d057ba,2026-09-18 22:45:00,56.36,Canada,Ontario,Toronto,3.617429337461319,Unusually long or short playback,High
+PLY013561,SUB0411,DEV1267,57727873edc2cb3880d80307,2026-04-19 15:33:00,52.75,India,Telangana,Hyderabad,3.3098323843637263,Unusually long or short playback,High
+PLY013582,SUB0080,DEV0302,57727817edc2cb3880d6c927,2026-01-20 17:50:00,70.31,UK,England,Manchester,4.806065762866143,Unusually long or short playback,High
+PLY013599,SUB0648,DEV0716,57728071edc2cb3880f139da,2026-06-10 09:36:00,53.25,Australia,Queensland,Brisbane,3.352435840471426,Unusually long or short playback,High
+PLY013732,SUB0613,DEV0602,5c41b140edc2c91f90af713b,2026-08-19 19:55:00,59.97,Canada,Quebec,Montreal,3.925026290558911,Unusually long or short playback,High
+PLY013776,SUB0008,DEV0300,5c41b73cedc2c91f90d8f976,2026-12-06 21:12:00,72.02,Canada,Quebec,Montreal,4.951769582754475,Unusually long or short playback,High
+PLY013873,SUB0403,DEV1179,57727561edc2cb3880ce1374,2026-09-15 20:21:00,60.67,USA,Texas,Houston,3.984671129109691,Unusually long or short playback,High
+PLY013909,SUB0723,DEV0866,57727038edc2cb3880bd1fea,2026-10-28 15:00:00,54.65,USA,Texas,Houston,3.471725517572986,Unusually long or short playback,High
+PLY013952,SUB0995,DEV0172,57727aceedc2cb3880dfb753,2026-05-15 12:14:00,86.92,USA,California,Los Angeles,6.2213525747639284,Unusually long or short playback,High
+PLY013973,SUB0092,DEV0448,577289cfedc2cb38800f0c20,2026-10-15 09:26:00,55.4,Australia,Queensland,Brisbane,3.5356307017345356,Unusually long or short playback,High
+PLY013994,SUB0308,DEV0573,577277e6edc2cb3880d62291,2026-11-15 21:12:00,62.04,USA,Illinois,Chicago,4.1014045988447885,Unusually long or short playback,High
+PLY014308,SUB0270,DEV1206,57727f8fedc2cb3880ee33b4,2026-01-03 22:17:00,78.29,Canada,Ontario,Toronto,5.486016922345031,Unusually long or short playback,High
+PLY014377,SUB0053,DEV0746,57727d5eedc2cb3880e755d8,2026-12-10 18:26:00,54.66,UK,Scotland,Edinburgh,3.4725775866951394,Unusually long or short playback,High
+PLY014393,SUB0578,DEV0977,577284d9edc2cb3880ff215e,2026-12-03 12:19:00,67.48,Canada,British Columbia,Vancouver,4.564930201296562,Unusually long or short playback,High
+PLY014485,SUB0251,DEV0410,577278c0edc2cb3880d8cc64,2026-10-30 18:31:00,59.88,UK,Scotland,Edinburgh,3.917357668459526,Unusually long or short playback,High
+PLY014522,SUB0496,DEV1457,5772794bedc2cb3880daada6,2026-02-28 20:57:00,63.03,India,Maharashtra,Mumbai,4.185759441938034,Unusually long or short playback,High
+PLY014560,SUB0346,DEV0612,577276e8edc2cb3880d3192d,2026-11-18 13:09:00,62.44,UK,Scotland,Edinburgh,4.135487363730948,Unusually long or short playback,High
+PLY014606,SUB0751,DEV0165,577276f6edc2cb3880d32e63,2026-06-20 20:53:00,63.74,Canada,British Columbia,Vancouver,4.246256349610968,Unusually long or short playback,High
+PLY014612,SUB0965,DEV1227,5c949401edc2c9f55c05c4fc,2026-11-16 15:05:00,50.31,Australia,Queensland,Brisbane,3.101927518558152,Unusually long or short playback,High
+PLY014636,SUB0495,DEV1215,57728937edc2cb38800d18d5,2026-10-15 17:27:00,54.44,USA,Texas,Houston,3.4538320660077515,Unusually long or short playback,High
+PLY014748,SUB0346,DEV1427,577278a7edc2cb3880d8a5b6,2026-06-03 21:23:00,57.81,UK,Scotland,Edinburgh,3.7409793601736485,Unusually long or short playback,High
+PLY014751,SUB0437,DEV0310,577275f8edc2cb3880cfff94,2026-04-13 09:50:00,56.1,UK,Scotland,Edinburgh,3.5952755402853156,Unusually long or short playback,High
+PLY014757,SUB0007,DEV0842,577289a1edc2cb38800e6bee,2026-07-03 17:23:00,56.79,USA,Texas,Houston,3.6540683097139413,Unusually long or short playback,High
+PLY014790,SUB0607,DEV0429,57727234edc2cb3880c43724,2026-02-08 13:05:00,52.45,USA,New York,New York City,3.2842703106991067,Unusually long or short playback,High
+PLY014874,SUB0565,DEV0387,57726e8eedc2cb3880b765dc,2026-05-13 20:07:00,56.68,Australia,Victoria,Melbourne,3.644695549370247,Unusually long or short playback,High
+PLY014885,SUB0202,DEV0953,57727319edc2cb3880c76400,2026-03-23 09:08:00,50.39,UK,Scotland,Edinburgh,3.1087440715353836,Unusually long or short playback,High
+PLY014886,SUB0735,DEV0151,57726e8cedc2cb3880b76320,2026-04-18 19:56:00,60.61,UK,England,Manchester,3.979558714376767,Unusually long or short playback,High
+PLY014926,SUB0639,DEV0026,577286d7edc2cb38800577f5,2026-03-28 15:53:00,71.28,USA,Texas,Houston,4.88871646771508,Unusually long or short playback,High
+PLY014986,SUB0389,DEV1250,57727230edc2cb3880c43164,2026-08-27 21:10:00,65.5,Australia,New South Wales,Sydney,4.396220515110071,Unusually long or short playback,High
+PLY014992,SUB0007,DEV0219,57726e80edc2cb3880b74dda,2026-06-18 15:36:00,54.87,USA,Texas,Houston,3.490471038260374,Unusually long or short playback,High
+PLY015005,SUB0205,DEV0124,57727082edc2cb3880be4b25,2026-10-04 17:37:00,52.97,India,Telangana,Hyderabad,3.328577905051114,Unusually long or short playback,High
+PLY015032,SUB0177,DEV0323,577271e8edc2cb3880c36150,2026-02-18 15:35:00,49.25,UK,England,London,3.0116081916098283,Unusually long or short playback,High
+PLY015104,SUB0842,DEV1152,57727910edc2cb3880d9f796,2026-11-08 15:26:00,52.45,USA,Texas,Houston,3.2842703106991067,Unusually long or short playback,High
+PLY015165,SUB0241,DEV0245,577284aaedc2cb3880fe86a1,2026-08-10 22:41:00,73.41,UK,England,London,5.070207190733881,Unusually long or short playback,High
+PLY015168,SUB0843,DEV0719,577271bbedc2cb3880c2c6dd,2026-07-18 07:20:00,55.8,India,Karnataka,Bengaluru,3.5697134666206947,Unusually long or short playback,High
+PLY015171,SUB0199,DEV1122,57726e82edc2cb3880b750f4,2026-07-05 13:51:00,58.28,India,Tamil Nadu,Chennai,3.781026608914886,Unusually long or short playback,High
+PLY015230,SUB0845,DEV0061,5e0e229bedc2c961b4649191,2026-11-05 21:08:00,54.19,UK,Scotland,Edinburgh,3.4325303379539016,Unusually long or short playback,High
+PLY015280,SUB0060,DEV1329,57727decedc2cb3880e9269d,2026-10-02 22:47:00,62.03,Canada,British Columbia,Vancouver,4.100552529722634,Unusually long or short playback,High
+PLY015286,SUB0764,DEV0987,57727222edc2cb3880c41aba,2026-09-22 06:45:00,51.72,Canada,Quebec,Montreal,3.2220692647818647,Unusually long or short playback,High
+PLY015413,SUB0142,DEV0342,57727910edc2cb3880d9f736,2026-04-02 10:45:00,69.92,UK,England,London,4.772835067102137,Unusually long or short playback,High
+PLY015419,SUB0540,DEV0259,577285f6edc2cb388002d226,2026-09-26 13:41:00,51.46,Australia,Victoria,Melbourne,3.199915467605862,Unusually long or short playback,High
+PLY015432,SUB0692,DEV0193,5df0bbadedc2cff264ac8984,2026-11-07 19:26:00,76.98,Australia,Queensland,Brisbane,5.374395867342858,Unusually long or short playback,High
+PLY015469,SUB0918,DEV0398,57727e05edc2cb3880e9a317,2026-02-07 07:15:00,55.24,UK,Scotland,Edinburgh,3.521997595780072,Unusually long or short playback,High
+PLY015611,SUB0794,DEV1284,57727dceedc2cb3880e8ff11,2026-04-04 20:09:00,58.67,Australia,Queensland,Brisbane,3.814257304678892,Unusually long or short playback,High
+PLY015617,SUB0747,DEV1057,577282eaedc2cb3880f94706,2026-10-02 18:40:00,56.2,Australia,New South Wales,Sydney,3.603796231506855,Unusually long or short playback,High
+PLY015664,SUB0965,DEV1227,57727a56edc2cb3880de5597,2026-12-05 20:24:00,49.74,Australia,Queensland,Brisbane,3.0533595785953747,Unusually long or short playback,High
+PLY015718,SUB0834,DEV0572,57727dd1edc2cb3880e90279,2026-06-20 14:12:00,55.01,India,Karnataka,Bengaluru,3.50240000597053,Unusually long or short playback,High
+PLY015762,SUB0545,DEV1340,57726f6bedc2cb3880ba9469,2026-05-04 18:56:00,103.55,USA,California,Los Angeles,7.6383435249060225,Unusually long or short playback,High
+PLY015808,SUB0984,DEV0122,5b1e5f15edc2c91ea8c2d03a,2026-06-13 14:11:00,72.85,UK,England,London,5.022491319893256,Unusually long or short playback,High
+PLY015889,SUB0083,DEV0232,57727cc1edc2cb3880e56c14,2026-01-03 15:32:00,57.16,India,Delhi,New Delhi,3.6855948672336383,Unusually long or short playback,High
+PLY015932,SUB0970,DEV0369,57727469edc2cb3880cbb543,2026-06-14 20:46:00,49.79,Canada,Ontario,Toronto,3.0576199242061444,Unusually long or short playback,High
+PLY015982,SUB0698,DEV1019,577271c1edc2cb3880c2d04d,2026-04-23 19:35:00,57.22,Australia,Queensland,Brisbane,3.6907072819665623,Unusually long or short playback,High
+PLY015983,SUB0583,DEV0197,577277bbedc2cb3880d58863,2026-06-15 17:57:00,103.18,USA,Illinois,Chicago,7.606816967386326,Unusually long or short playback,High
+PLY016072,SUB0398,DEV0416,57727bb2edc2cb3880e239d3,2026-11-02 16:37:00,54.46,Canada,Ontario,Toronto,3.4555362042520605,Unusually long or short playback,High
+PLY016244,SUB0742,DEV0181,57727454edc2cb3880cb954d,2026-12-12 17:43:00,49.13,India,Telangana,Hyderabad,3.001383362143981,Unusually long or short playback,High
+PLY016251,SUB0841,DEV0030,577282e7edc2cb3880f942ee,2026-02-01 15:00:00,52.03,UK,England,London,3.248483407568639,Unusually long or short playback,High
+PLY016287,SUB0929,DEV0395,57727298edc2cb3880c5861d,2026-05-30 19:26:00,59.48,India,Telangana,Hyderabad,3.8832749035733656,Unusually long or short playback,High
+PLY016302,SUB0172,DEV0528,5772856aedc2cb3880010282,2026-05-15 19:23:00,50.48,USA,New York,New York City,3.11641269363477,Unusually long or short playback,High
+PLY016322,SUB0959,DEV1040,577278e3edc2cb3880d956e2,2026-03-17 13:00:00,53.97,India,Maharashtra,Mumbai,3.4137848172665137,Unusually long or short playback,High
+PLY016476,SUB0601,DEV0411,5772789fedc2cb3880d89970,2026-11-02 18:40:00,50.9,USA,California,Los Angeles,3.1521995967652376,Unusually long or short playback,High
+PLY016486,SUB0475,DEV0682,577288ecedc2cb38800bf671,2026-10-21 13:03:00,50.46,Australia,New South Wales,Sydney,3.1147085553904623,Unusually long or short playback,High
+PLY016551,SUB0125,DEV0800,577271c0edc2cb3880c2cefd,2026-06-03 22:49:00,56.06,Canada,British Columbia,Vancouver,3.5918672637966993,Unusually long or short playback,High
+PLY016630,SUB0402,DEV0884,57727c3eedc2cb3880e40269,2026-11-13 21:25:00,86.37,UK,England,Manchester,6.174488773045459,Unusually long or short playback,High
+PLY016645,SUB0995,DEV0172,57727582edc2cb3880ce4006,2026-09-17 21:27:00,67.17,USA,California,Los Angeles,4.538516058509788,Unusually long or short playback,High
+PLY016678,SUB0565,DEV0387,57726eeeedc2cb3880b8bb96,2026-04-15 23:47:00,49.63,Australia,Victoria,Melbourne,3.043986818251681,Unusually long or short playback,High
+PLY016694,SUB0893,DEV1115,577277e7edc2cb3880d624d1,2026-11-22 08:48:00,78.81,Canada,Ontario,Toronto,5.530324516697038,Unusually long or short playback,High
+PLY016699,SUB0812,DEV0869,57727105edc2cb3880c02d8f,2026-09-10 18:11:00,58.19,India,Telangana,Hyderabad,3.7733579868155,Unusually long or short playback,High
+PLY016853,SUB0767,DEV1498,57727320edc2cb3880c76ef4,2026-08-22 00:23:00,62.08,UK,England,Manchester,4.104812875333404,Unusually long or short playback,High
+PLY016943,SUB0165,DEV1166,5ca701e9edc2c91820a72c45,2026-08-26 20:41:00,61.37,Australia,Queensland,Brisbane,4.044315967660471,Unusually long or short playback,High
+PLY017002,SUB0308,DEV1128,57727092edc2cb3880be64d5,2026-11-28 09:37:00,50.42,USA,Illinois,Chicago,3.1113002789018456,Unusually long or short playback,High
+PLY017076,SUB0011,DEV1134,5b8599ecedc2c928cc3def2f,2026-12-11 15:07:00,53.4,USA,Texas,Houston,3.3652168773037365,Unusually long or short playback,High
+PLY017146,SUB0103,DEV0679,57727109edc2cb3880c03409,2026-03-06 20:51:00,70.81,UK,England,London,4.848669218973843,Unusually long or short playback,High
+PLY017186,SUB0404,DEV0570,577275e4edc2cb3880cf87a7,2026-01-18 20:26:00,50.39,UK,Scotland,Edinburgh,3.1087440715353836,Unusually long or short playback,High
+PLY017195,SUB0989,DEV1251,57727052edc2cb3880bda66c,2026-11-13 08:54:00,49.64,Australia,New South Wales,Sydney,3.044838887373834,Unusually long or short playback,High
+PLY017254,SUB0297,DEV1101,57726f8cedc2cb3880bb19e9,2026-10-31 18:58:00,80.32,USA,New York,New York City,5.658986954142291,Unusually long or short playback,High
+PLY017298,SUB0694,DEV1418,5772786dedc2cb3880d7fa59,2026-10-11 10:55:00,50.35,India,Karnataka,Bengaluru,3.105335795046768,Unusually long or short playback,High
+PLY017303,SUB0970,DEV0130,577276e4edc2cb3880d312f5,2026-10-25 20:13:00,52.31,Canada,Ontario,Toronto,3.272341342988951,Unusually long or short playback,High
+PLY017325,SUB0172,DEV0528,5772824cedc2cb3880f75553,2026-11-17 21:03:00,58.01,USA,New York,New York City,3.7580207426167287,Unusually long or short playback,High
+PLY017398,SUB0012,DEV0502,57727c4fedc2cb3880e4191a,2026-03-11 18:38:00,54.83,Australia,Victoria,Melbourne,3.4870627617717576,Unusually long or short playback,High
+PLY017399,SUB0794,DEV0247,57727a0fedc2cb3880dd3a6d,2026-03-01 13:07:00,58.69,Australia,Queensland,Brisbane,3.8159614429231996,Unusually long or short playback,High
+PLY017431,SUB0504,DEV0680,57727c11edc2cb3880e36987,2026-09-19 21:49:00,49.29,Canada,British Columbia,Vancouver,3.0150164680984446,Unusually long or short playback,High
+PLY017437,SUB0748,DEV1396,57727690edc2cb3880d1e980,2026-03-12 22:56:00,68.92,Canada,Ontario,Toronto,4.687628154886737,Unusually long or short playback,High
+PLY017512,SUB0209,DEV1481,5772781bedc2cb3880d6cee7,2026-04-28 08:02:00,56.97,USA,Texas,Houston,3.6694055539127124,Unusually long or short playback,High
+PLY017521,SUB0681,DEV0183,57728778edc2cb388007526b,2026-07-06 11:41:00,54.85,Australia,Victoria,Melbourne,3.488766900016066,Unusually long or short playback,High
+PLY017576,SUB0599,DEV1038,57726e76edc2cb3880b73f03,2026-05-15 09:09:00,50.82,USA,Texas,Houston,3.145383043788006,Unusually long or short playback,High
+PLY017590,SUB0662,DEV0607,6154295d9e436338389665f8,2026-04-15 22:22:00,57.47,USA,California,Los Angeles,3.712009010020412,Unusually long or short playback,High
+PLY017785,SUB0685,DEV0993,57728193edc2cb3880f4f399,2026-07-05 21:07:00,52.96,Canada,British Columbia,Vancouver,3.327725835928961,Unusually long or short playback,High
+PLY017905,SUB0434,DEV0227,57726f85edc2cb3880bb124d,2026-10-07 20:37:00,49.99,India,Maharashtra,Mumbai,3.0746613066492245,Unusually long or short playback,High
+PLY018151,SUB0983,DEV0660,5772784dedc2cb3880d7703b,2026-10-09 22:36:00,54.38,Australia,Victoria,Melbourne,3.4487196512748284,Unusually long or short playback,High
+PLY018243,SUB0951,DEV0132,577277eaedc2cb3880d62901,2026-03-15 08:02:00,52.11,UK,Scotland,Edinburgh,3.255299960545871,Unusually long or short playback,High
+PLY018278,SUB0088,DEV1044,57727746edc2cb3880d44a87,2026-05-09 01:29:00,59.09,USA,Illinois,Chicago,3.85004420780936,Unusually long or short playback,High
+PLY018393,SUB0498,DEV0067,5fe22561edc2d3366c01720a,2026-04-13 06:24:00,49.59,India,Telangana,Hyderabad,3.040578541763064,Unusually long or short playback,High
+PLY018504,SUB0604,DEV0519,5772708dedc2cb3880be5c85,2026-08-03 14:38:00,49.49,India,Telangana,Hyderabad,3.0320578505415248,Unusually long or short playback,High
+PLY018600,SUB0732,DEV0625,5e34178fedc2c91220d7aa60,2026-10-27 19:14:00,50.55,Australia,Victoria,Melbourne,3.1223771774898474,Unusually long or short playback,High
+PLY018622,SUB0373,DEV0779,57726f11edc2cb3880b94ca6,2026-04-29 21:42:00,69.6,Canada,British Columbia,Vancouver,4.745568855193208,Unusually long or short playback,High
+PLY018698,SUB0448,DEV1370,577285b1edc2cb388001c299,2026-05-19 12:45:00,62.48,UK,England,London,4.138895640219564,Unusually long or short playback,High
+PLY018734,SUB0868,DEV0544,57727a49edc2cb3880dde9c7,2026-05-04 21:53:00,55.54,Australia,New South Wales,Sydney,3.547559669444692,Unusually long or short playback,High
+PLY018764,SUB0232,DEV1421,57728639edc2cb3880038d66,2026-09-21 18:49:00,53.99,USA,California,Los Angeles,3.4154889555108228,Unusually long or short playback,High
+PLY018820,SUB0611,DEV0376,57727effedc2cb3880ecc7b4,2026-10-04 22:33:00,69.17,USA,Texas,Houston,4.708929882940587,Unusually long or short playback,High
+PLY018905,SUB0220,DEV1395,57728799edc2cb388007872b,2026-08-13 21:03:00,75.6,Australia,New South Wales,Sydney,5.256810328485606,Unusually long or short playback,High
+PLY018919,SUB0106,DEV1142,57727fbbedc2cb3880eed0c5,2026-04-23 18:25:00,50.75,Canada,British Columbia,Vancouver,3.1394185599329276,Unusually long or short playback,High
+PLY018992,SUB0480,DEV0481,57727221edc2cb3880c4195a,2026-11-14 11:38:00,64.76,USA,California,Los Angeles,4.333167400070676,Unusually long or short playback,High
+PLY019173,SUB0825,DEV1120,5fbe3270edc2c95e54f94252,2026-03-05 16:53:00,50.95,Australia,Victoria,Melbourne,3.156459942376008,Unusually long or short playback,High
+PLY019188,SUB0082,DEV0276,57727f06edc2cb3880ecd24d,2026-07-31 21:57:00,50.75,India,Maharashtra,Mumbai,3.1394185599329276,Unusually long or short playback,High
+PLY019315,SUB0552,DEV0468,57726ef1edc2cb3880b8c016,2026-04-14 21:21:00,104.71,UK,Scotland,Edinburgh,7.7371835430758855,Unusually long or short playback,High
+PLY019343,SUB0648,DEV0716,57728a07edc2cb38800fb9e8,2026-03-30 19:46:00,60.95,Australia,Queensland,Brisbane,4.008529064530003,Unusually long or short playback,High
+PLY019347,SUB0794,DEV0247,57728125edc2cb3880f3a0ad,2026-03-07 19:54:00,55.38,Australia,Queensland,Brisbane,3.533926563490228,Unusually long or short playback,High
+PLY019386,SUB0220,DEV0434,577276eaedc2cb3880d31ba3,2026-10-27 22:51:00,51.71,Australia,New South Wales,Sydney,3.2212171956597118,Unusually long or short playback,High
+PLY019396,SUB0265,DEV0119,57728a68edc2cb388010f9be,2026-09-27 21:15:00,50.6,USA,Illinois,Chicago,3.126637523100618,Unusually long or short playback,High
+PLY019420,SUB0794,DEV1098,57728879edc2cb38800a97c3,2026-03-21 10:19:00,75.06,Australia,Queensland,Brisbane,5.21079859588929,Unusually long or short playback,High
+PLY019562,SUB0261,DEV0914,5772787fedc2cb3880d81110,2026-09-03 22:04:00,73.68,Australia,Queensland,Brisbane,5.093213057032039,Unusually long or short playback,High
+PLY019656,SUB0644,DEV0474,5f760600edc2c948908cb6ab,2026-02-23 15:51:00,71.21,Australia,Queensland,Brisbane,4.882751983860001,Unusually long or short playback,High
+PLY019810,SUB0841,DEV0851,57728412edc2cb3880fca056,2026-04-13 17:23:00,61.2,UK,England,London,4.029830792583853,Unusually long or short playback,High
+PLY019998,SUB0982,DEV1447,577277e8edc2cb3880d62671,2026-04-08 21:44:00,63.23,USA,New York,New York City,4.202800824381114,Unusually long or short playback,High

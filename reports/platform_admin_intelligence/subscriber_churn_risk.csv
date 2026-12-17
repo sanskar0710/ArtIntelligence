@@ -1,0 +1,1001 @@
+subscriber_id,age,subscription_type_x,preferred_category,country,state,city,signup_date,total_playbacks,total_watch_minutes,average_watch_minutes,last_playback,unique_artworks,engagement_segment,subscription_status,subscription_type_y,churn_risk_score,churn_risk_level,risk_reason
+SUB0001,20,Basic,Figurative & Genre,USA,Texas,Houston,2026-10-08,16.0,177.60999999999999,11.100624999999999,2026-12-03 17:53:00,16.0,Moderately Active,Active,Basic,15,Low,Healthy engagement
+SUB0002,22,Basic,Architecture & Urban,Canada,Ontario,Toronto,2026-08-05,0.0,0.0,0.0,,0.0,Inactive,Active,Basic,90,High,No recorded playback activity
+SUB0003,55,Basic,Nature & Landscape,Australia,Victoria,Melbourne,2026-11-30,0.0,0.0,0.0,,0.0,Inactive,Active,Basic,90,High,No recorded playback activity
+SUB0004,31,Family,Portrait,India,Delhi,New Delhi,2026-09-16,26.0,294.52,11.327692307692306,2026-12-06 21:14:00,26.0,Moderately Active,Active,Family,15,Low,Healthy engagement
+SUB0005,62,Basic,Architecture & Urban,UK,England,Manchester,2025-02-21,22.0,297.09000000000003,13.50409090909091,2026-12-09 08:03:00,22.0,Moderately Active,Active,Basic,15,Low,Healthy engagement
+SUB0006,49,Family,Figurative & Genre,USA,California,Los Angeles,2025-06-18,12.0,118.72,9.893333333333333,2026-11-23 19:37:00,12.0,Low Activity,Active,Family,45,Medium,Below-average playback activity
+SUB0007,18,Basic,Portrait,USA,Texas,Houston,2025-04-13,24.0,498.68,20.778333333333332,2026-12-10 19:29:00,24.0,Moderately Active,Active,Basic,15,Low,Healthy engagement
+SUB0008,37,Basic,Figurative & Genre,Canada,Quebec,Montreal,2025-10-23,23.0,321.04,13.958260869565219,2026-12-06 21:12:00,23.0,Moderately Active,Active,Basic,15,Low,Healthy engagement
+SUB0009,64,Basic,Nature & Landscape,India,Delhi,New Delhi,2026-09-23,31.0,282.38,9.109032258064516,2026-12-09 09:51:00,31.0,Moderately Active,Active,Basic,15,Low,Healthy engagement
+SUB0010,62,Premium,Historical & Religious,UK,England,London,2025-10-17,14.0,170.63,12.187857142857142,2026-12-10 20:38:00,14.0,Low Activity,Active,Premium,45,Medium,Below-average playback activity
+SUB0011,63,Basic,Other,USA,Texas,Houston,2025-12-03,41.0,602.36,14.69170731707317,2026-12-11 15:07:00,41.0,Highly Active,Active,Basic,15,Low,Healthy engagement
+SUB0012,61,Family,Abstract & Symbolic,Australia,Victoria,Melbourne,2025-05-14,45.0,698.33,15.518444444444444,2026-12-10 08:01:00,45.0,Highly Active,Active,Family,15,Low,Healthy engagement
+SUB0013,36,Premium,Figurative & Genre,India,Maharashtra,Mumbai,2025-12-30,0.0,0.0,0.0,,0.0,Inactive,Active,Premium,90,High,No recorded playback activity
+SUB0014,48,Premium,Nature & Landscape,USA,Texas,Houston,2025-06-19,20.0,305.86,15.293000000000001,2026-12-10 21:54:00,20.0,Moderately Active,Active,Premium,15,Low,Healthy engagement
+SUB0015,22,Premium,Portrait,Australia,New South Wales,Sydney,2025-07-02,16.0,219.55,13.721875,2026-10-19 21:30:00,16.0,Moderately Active,Active,Premium,15,Low,Healthy engagement
+SUB0016,59,Basic,Abstract & Symbolic,India,Delhi,New Delhi,2025-11-20,12.0,139.54,11.628333333333332,2026-11-25 19:04:00,12.0,Low Activity,Active,Basic,45,Medium,Below-average playback activity
+SUB0017,23,Premium,Figurative & Genre,Canada,Ontario,Toronto,2026-05-21,11.0,122.03,11.093636363636364,2026-10-25 09:53:00,11.0,Low Activity,Cancelled,Premium,100,High,Subscription is not active
+SUB0018,46,Premium,Portrait,Australia,New South Wales,Sydney,2026-02-17,37.0,436.19,11.788918918918919,2026-11-25 23:51:00,37.0,Moderately Active,Expired,Premium,100,High,Subscription is not active
+SUB0019,31,Premium,Abstract & Symbolic,UK,Scotland,Edinburgh,2025-02-02,0.0,0.0,0.0,,0.0,Inactive,Active,Premium,90,High,No recorded playback activity
+SUB0020,31,Basic,Nature & Landscape,India,Tamil Nadu,Chennai,2025-12-31,0.0,0.0,0.0,,0.0,Inactive,Active,Basic,90,High,No recorded playback activity
+SUB0021,27,Basic,Nature & Landscape,UK,Scotland,Edinburgh,2026-09-07,0.0,0.0,0.0,,0.0,Inactive,Active,Basic,90,High,No recorded playback activity
+SUB0022,43,Basic,Historical & Religious,Australia,Victoria,Melbourne,2025-08-19,16.0,199.31,12.456875,2026-12-01 17:15:00,16.0,Moderately Active,Active,Basic,15,Low,Healthy engagement
+SUB0023,49,Family,Other,UK,Scotland,Edinburgh,2025-06-30,0.0,0.0,0.0,,0.0,Inactive,Cancelled,Family,100,High,Subscription is not active
+SUB0024,58,Basic,Figurative & Genre,UK,Scotland,Edinburgh,2025-11-06,24.0,343.04,14.293333333333335,2026-11-30 19:18:00,24.0,Moderately Active,Expired,Basic,100,High,Subscription is not active
+SUB0025,31,Premium,Historical & Religious,India,Maharashtra,Mumbai,2026-02-25,17.0,247.35,14.549999999999999,2026-11-23 17:19:00,17.0,Moderately Active,Cancelled,Premium,100,High,Subscription is not active
+SUB0026,45,Premium,Still Life & Objects,Australia,Victoria,Melbourne,2025-01-09,30.0,421.31,14.043666666666667,2026-12-10 19:49:00,30.0,Moderately Active,Cancelled,Premium,100,High,Subscription is not active
+SUB0027,57,Family,Nature & Landscape,Australia,Victoria,Melbourne,2026-04-12,0.0,0.0,0.0,,0.0,Inactive,Active,Family,90,High,No recorded playback activity
+SUB0028,44,Family,Other,UK,England,Manchester,2026-11-17,8.0,116.06,14.5075,2026-11-15 18:16:00,8.0,Low Activity,Active,Family,45,Medium,Below-average playback activity
+SUB0029,32,Premium,Abstract & Symbolic,Canada,British Columbia,Vancouver,2025-10-03,12.0,154.19,12.849166666666667,2026-12-06 22:58:00,12.0,Low Activity,Active,Premium,45,Medium,Below-average playback activity
+SUB0030,59,Premium,Portrait,UK,England,London,2025-03-04,40.0,612.67,15.316749999999999,2026-12-11 19:18:00,40.0,Highly Active,Cancelled,Premium,100,High,Subscription is not active
+SUB0031,19,Family,Other,Australia,Queensland,Brisbane,2025-07-12,43.0,545.67,12.69,2026-12-06 12:55:00,43.0,Highly Active,Active,Family,15,Low,Healthy engagement
+SUB0032,38,Premium,Nature & Landscape,India,Karnataka,Bengaluru,2025-01-25,13.0,254.06,19.543076923076924,2026-11-10 20:47:00,13.0,Low Activity,Active,Premium,45,Medium,Below-average playback activity
+SUB0033,55,Premium,Nature & Landscape,Australia,New South Wales,Sydney,2025-10-11,0.0,0.0,0.0,,0.0,Inactive,Active,Premium,90,High,No recorded playback activity
+SUB0034,25,Premium,Nature & Landscape,Australia,New South Wales,Sydney,2026-04-09,0.0,0.0,0.0,,0.0,Inactive,Active,Premium,90,High,No recorded playback activity
+SUB0035,37,Family,Still Life & Objects,Canada,Ontario,Toronto,2026-03-17,17.0,218.21,12.835882352941177,2026-11-09 15:24:00,17.0,Moderately Active,Active,Family,15,Low,Healthy engagement
+SUB0036,35,Premium,Other,Australia,Victoria,Melbourne,2025-08-15,34.0,427.54,12.574705882352943,2026-11-16 18:49:00,34.0,Moderately Active,Cancelled,Premium,100,High,Subscription is not active
+SUB0037,20,Basic,Nature & Landscape,Canada,Quebec,Montreal,2025-10-14,16.0,231.24,14.4525,2026-12-08 12:21:00,16.0,Moderately Active,Active,Basic,15,Low,Healthy engagement
+SUB0038,57,Premium,Other,India,Karnataka,Bengaluru,2025-01-16,0.0,0.0,0.0,,0.0,Inactive,Active,Premium,90,High,No recorded playback activity
+SUB0039,21,Family,Nature & Landscape,USA,Texas,Houston,2026-02-07,33.0,459.56,13.926060606060606,2026-12-09 14:31:00,33.0,Moderately Active,Active,Family,15,Low,Healthy engagement
+SUB0040,23,Premium,Other,India,Karnataka,Bengaluru,2026-09-04,0.0,0.0,0.0,,0.0,Inactive,Active,Premium,90,High,No recorded playback activity
+SUB0041,42,Family,Nature & Landscape,Canada,Quebec,Montreal,2025-09-24,32.0,353.55,11.0484375,2026-12-10 22:41:00,32.0,Moderately Active,Active,Family,15,Low,Healthy engagement
+SUB0042,41,Family,Nature & Landscape,Australia,Victoria,Melbourne,2025-11-15,19.0,237.49,12.499473684210527,2026-12-08 12:06:00,19.0,Moderately Active,Cancelled,Family,100,High,Subscription is not active
+SUB0043,53,Basic,Portrait,USA,New York,New York City,2025-10-08,54.0,853.69,15.809074074074076,2026-12-10 21:15:00,54.0,Highly Active,Active,Basic,15,Low,Healthy engagement
+SUB0044,54,Family,Nature & Landscape,Australia,Queensland,Brisbane,2025-10-02,0.0,0.0,0.0,,0.0,Inactive,Expired,Family,100,High,Subscription is not active
+SUB0045,29,Basic,Architecture & Urban,India,Karnataka,Bengaluru,2026-01-13,0.0,0.0,0.0,,0.0,Inactive,Active,Basic,90,High,No recorded playback activity
+SUB0046,33,Basic,Nature & Landscape,UK,England,Manchester,2025-02-21,13.0,206.14,15.856923076923076,2026-12-09 11:13:00,13.0,Low Activity,Cancelled,Basic,100,High,Subscription is not active
+SUB0047,48,Premium,Figurative & Genre,UK,England,Manchester,2026-04-07,0.0,0.0,0.0,,0.0,Inactive,Active,Premium,90,High,No recorded playback activity
+SUB0048,41,Family,Figurative & Genre,Australia,New South Wales,Sydney,2025-07-27,43.0,676.7,15.737209302325583,2026-12-07 16:25:00,43.0,Highly Active,Expired,Family,100,High,Subscription is not active
+SUB0049,58,Premium,Figurative & Genre,Australia,New South Wales,Sydney,2026-10-15,0.0,0.0,0.0,,0.0,Inactive,Active,Premium,90,High,No recorded playback activity
+SUB0050,42,Family,Other,India,Telangana,Hyderabad,2026-05-11,15.0,145.25,9.683333333333334,2026-12-08 07:53:00,15.0,Moderately Active,Cancelled,Family,100,High,Subscription is not active
+SUB0051,62,Basic,Other,Canada,Quebec,Montreal,2025-12-18,0.0,0.0,0.0,,0.0,Inactive,Cancelled,Basic,100,High,Subscription is not active
+SUB0052,32,Basic,Portrait,Canada,Quebec,Montreal,2026-08-14,25.0,272.5,10.9,2026-11-17 18:30:00,25.0,Moderately Active,Cancelled,Basic,100,High,Subscription is not active
+SUB0053,25,Family,Nature & Landscape,UK,Scotland,Edinburgh,2025-07-16,55.0,700.54,12.737090909090908,2026-12-11 22:38:00,55.0,Highly Active,Expired,Family,100,High,Subscription is not active
+SUB0054,47,Family,Other,Australia,New South Wales,Sydney,2026-01-17,0.0,0.0,0.0,,0.0,Inactive,Cancelled,Family,100,High,Subscription is not active
+SUB0055,57,Premium,Architecture & Urban,USA,New York,New York City,2026-05-27,29.0,436.06,15.036551724137931,2026-11-21 19:06:00,29.0,Moderately Active,Active,Premium,15,Low,Healthy engagement
+SUB0056,46,Basic,Figurative & Genre,Canada,Quebec,Montreal,2026-03-26,15.0,197.02,13.134666666666668,2026-11-17 13:41:00,15.0,Moderately Active,Active,Basic,15,Low,Healthy engagement
+SUB0057,44,Premium,Portrait,USA,Texas,Houston,2025-09-10,0.0,0.0,0.0,,0.0,Inactive,Expired,Premium,100,High,Subscription is not active
+SUB0058,33,Basic,Portrait,USA,Texas,Houston,2025-02-28,12.0,125.17,10.430833333333334,2026-11-17 23:30:00,12.0,Low Activity,Active,Basic,45,Medium,Below-average playback activity
+SUB0059,26,Family,Abstract & Symbolic,Canada,Quebec,Montreal,2025-07-16,0.0,0.0,0.0,,0.0,Inactive,Active,Family,90,High,No recorded playback activity
+SUB0060,53,Family,Portrait,Canada,British Columbia,Vancouver,2025-05-31,37.0,561.08,15.164324324324326,2026-12-03 13:48:00,37.0,Moderately Active,Active,Family,15,Low,Healthy engagement
+SUB0061,19,Premium,Historical & Religious,Australia,Victoria,Melbourne,2025-04-12,25.0,252.06,10.0824,2026-12-05 13:41:00,25.0,Moderately Active,Active,Premium,15,Low,Healthy engagement
+SUB0062,30,Premium,Nature & Landscape,USA,Texas,Houston,2026-09-12,0.0,0.0,0.0,,0.0,Inactive,Cancelled,Premium,100,High,Subscription is not active
+SUB0063,38,Basic,Portrait,Australia,New South Wales,Sydney,2025-10-13,13.0,200.5,15.423076923076923,2026-11-15 10:01:00,13.0,Low Activity,Active,Basic,45,Medium,Below-average playback activity
+SUB0064,60,Premium,Architecture & Urban,Canada,British Columbia,Vancouver,2025-04-24,0.0,0.0,0.0,,0.0,Inactive,Active,Premium,90,High,No recorded playback activity
+SUB0065,52,Family,Portrait,USA,New York,New York City,2026-02-26,36.0,508.34000000000003,14.120555555555557,2026-12-05 04:39:00,36.0,Moderately Active,Active,Family,15,Low,Healthy engagement
+SUB0066,41,Basic,Other,India,Telangana,Hyderabad,2026-02-14,13.0,194.51999999999998,14.963076923076922,2026-12-08 20:57:00,13.0,Low Activity,Active,Basic,45,Medium,Below-average playback activity
+SUB0067,44,Premium,Nature & Landscape,Canada,Ontario,Toronto,2025-11-07,69.0,965.2,13.98840579710145,2026-12-06 18:35:00,69.0,Highly Active,Active,Premium,15,Low,Healthy engagement
+SUB0068,46,Premium,Historical & Religious,Australia,Victoria,Melbourne,2026-07-18,0.0,0.0,0.0,,0.0,Inactive,Cancelled,Premium,100,High,Subscription is not active
+SUB0069,39,Basic,Figurative & Genre,India,Delhi,New Delhi,2026-01-10,0.0,0.0,0.0,,0.0,Inactive,Active,Basic,90,High,No recorded playback activity
+SUB0070,22,Basic,Nature & Landscape,USA,Texas,Houston,2025-05-13,7.0,93.98,13.425714285714287,2026-11-09 08:06:00,7.0,Low Activity,Active,Basic,45,Medium,Below-average playback activity
+SUB0071,23,Family,Nature & Landscape,India,Telangana,Hyderabad,2025-03-01,28.0,423.02,15.107857142857142,2026-12-04 19:57:00,28.0,Moderately Active,Cancelled,Family,100,High,Subscription is not active
+SUB0072,61,Premium,Nature & Landscape,UK,England,London,2026-08-09,19.0,298.21000000000004,15.695263157894738,2026-11-24 19:42:00,19.0,Moderately Active,Active,Premium,15,Low,Healthy engagement
+SUB0073,21,Basic,Portrait,Canada,Quebec,Montreal,2025-08-22,10.0,125.3,12.53,2026-11-14 17:52:00,10.0,Low Activity,Active,Basic,45,Medium,Below-average playback activity
+SUB0074,26,Basic,Architecture & Urban,UK,England,Manchester,2026-03-24,0.0,0.0,0.0,,0.0,Inactive,Expired,Basic,100,High,Subscription is not active
+SUB0075,56,Basic,Other,Australia,Queensland,Brisbane,2025-04-11,0.0,0.0,0.0,,0.0,Inactive,Expired,Basic,100,High,Subscription is not active
+SUB0076,38,Basic,Nature & Landscape,Australia,New South Wales,Sydney,2026-09-27,10.0,77.4,7.74,2026-11-14 20:39:00,10.0,Low Activity,Active,Basic,45,Medium,Below-average playback activity
+SUB0077,48,Basic,Other,UK,England,London,2025-04-30,0.0,0.0,0.0,,0.0,Inactive,Active,Basic,90,High,No recorded playback activity
+SUB0078,63,Basic,Architecture & Urban,Canada,Quebec,Montreal,2025-04-11,20.0,306.07,15.3035,2026-12-06 12:03:00,20.0,Moderately Active,Cancelled,Basic,100,High,Subscription is not active
+SUB0079,37,Basic,Other,India,Delhi,New Delhi,2025-03-23,43.0,638.14,14.84046511627907,2026-11-21 20:53:00,42.0,Highly Active,Active,Basic,15,Low,Healthy engagement
+SUB0080,47,Basic,Portrait,UK,England,Manchester,2025-01-25,64.0,939.55,14.68046875,2026-12-09 19:02:00,64.0,Highly Active,Active,Basic,15,Low,Healthy engagement
+SUB0081,48,Premium,Abstract & Symbolic,Australia,New South Wales,Sydney,2026-09-15,0.0,0.0,0.0,,0.0,Inactive,Active,Premium,90,High,No recorded playback activity
+SUB0082,55,Basic,Nature & Landscape,India,Maharashtra,Mumbai,2025-01-04,52.0,615.44,11.835384615384616,2026-12-11 10:47:00,52.0,Highly Active,Cancelled,Basic,100,High,Subscription is not active
+SUB0083,25,Basic,Portrait,India,Delhi,New Delhi,2026-10-14,69.0,887.02,12.85536231884058,2026-11-14 20:35:00,69.0,Highly Active,Active,Basic,15,Low,Healthy engagement
+SUB0084,52,Premium,Portrait,USA,New York,New York City,2026-03-21,0.0,0.0,0.0,,0.0,Inactive,Active,Premium,90,High,No recorded playback activity
+SUB0085,61,Premium,Nature & Landscape,India,Telangana,Hyderabad,2025-02-20,16.0,281.51,17.594375,2026-11-23 12:12:00,16.0,Moderately Active,Active,Premium,15,Low,Healthy engagement
+SUB0086,20,Basic,Portrait,UK,England,Manchester,2025-12-18,12.0,125.83,10.485833333333334,2026-11-20 21:18:00,12.0,Low Activity,Cancelled,Basic,100,High,Subscription is not active
+SUB0087,31,Family,Portrait,India,Delhi,New Delhi,2025-11-01,0.0,0.0,0.0,,0.0,Inactive,Active,Family,90,High,No recorded playback activity
+SUB0088,18,Family,Architecture & Urban,USA,Illinois,Chicago,2025-12-13,17.0,348.18,20.481176470588235,2026-11-26 21:12:00,17.0,Moderately Active,Expired,Family,100,High,Subscription is not active
+SUB0089,25,Premium,Nature & Landscape,Australia,Victoria,Melbourne,2026-07-27,9.0,149.85,16.65,2026-11-26 13:16:00,9.0,Low Activity,Active,Premium,45,Medium,Below-average playback activity
+SUB0090,60,Basic,Portrait,UK,England,Manchester,2026-05-04,12.0,156.22,13.018333333333333,2026-11-03 07:42:00,12.0,Low Activity,Expired,Basic,100,High,Subscription is not active
+SUB0091,60,Premium,Abstract & Symbolic,UK,England,London,2025-06-25,23.0,364.83,15.862173913043478,2026-11-12 17:09:00,23.0,Moderately Active,Cancelled,Premium,100,High,Subscription is not active
+SUB0092,42,Premium,Portrait,Australia,Queensland,Brisbane,2025-01-10,26.0,413.15000000000003,15.890384615384617,2026-12-08 08:51:00,26.0,Moderately Active,Active,Premium,15,Low,Healthy engagement
+SUB0093,19,Basic,Architecture & Urban,Canada,Quebec,Montreal,2025-09-09,30.0,362.45,12.081666666666667,2026-12-12 20:41:00,30.0,Moderately Active,Expired,Basic,100,High,Subscription is not active
+SUB0094,33,Premium,Figurative & Genre,USA,New York,New York City,2026-01-15,40.0,492.1,12.3025,2026-12-07 17:08:00,39.0,Highly Active,Cancelled,Premium,100,High,Subscription is not active
+SUB0095,38,Basic,Other,USA,New York,New York City,2026-08-15,0.0,0.0,0.0,,0.0,Inactive,Active,Basic,90,High,No recorded playback activity
+SUB0096,45,Basic,Historical & Religious,Australia,Queensland,Brisbane,2026-06-20,13.0,279.75,21.51923076923077,2026-12-08 12:14:00,13.0,Low Activity,Active,Basic,45,Medium,Below-average playback activity
+SUB0097,59,Premium,Nature & Landscape,India,Delhi,New Delhi,2026-05-22,12.0,184.01,15.334166666666667,2026-11-01 19:45:00,12.0,Low Activity,Cancelled,Premium,100,High,Subscription is not active
+SUB0098,59,Basic,Abstract & Symbolic,India,Delhi,New Delhi,2025-07-27,12.0,187.73,15.644166666666665,2026-11-04 00:13:00,12.0,Low Activity,Active,Basic,45,Medium,Below-average playback activity
+SUB0099,50,Premium,Abstract & Symbolic,Canada,British Columbia,Vancouver,2025-11-21,22.0,322.75,14.670454545454545,2026-11-25 21:17:00,22.0,Moderately Active,Cancelled,Premium,100,High,Subscription is not active
+SUB0100,27,Family,Portrait,India,Karnataka,Bengaluru,2026-10-13,50.0,689.56,13.791199999999998,2026-11-21 20:46:00,50.0,Highly Active,Active,Family,15,Low,Healthy engagement
+SUB0101,50,Premium,Portrait,Canada,Ontario,Toronto,2025-05-26,0.0,0.0,0.0,,0.0,Inactive,Active,Premium,90,High,No recorded playback activity
+SUB0102,54,Basic,Nature & Landscape,UK,England,London,2026-09-01,18.0,261.25,14.51388888888889,2026-12-07 21:13:00,18.0,Moderately Active,Active,Basic,15,Low,Healthy engagement
+SUB0103,27,Basic,Nature & Landscape,UK,England,London,2025-07-01,25.0,357.89,14.3156,2026-12-11 16:39:00,25.0,Moderately Active,Cancelled,Basic,100,High,Subscription is not active
+SUB0104,44,Premium,Portrait,UK,Scotland,Edinburgh,2025-11-19,18.0,258.43,14.357222222222223,2026-11-26 22:48:00,18.0,Moderately Active,Active,Premium,15,Low,Healthy engagement
+SUB0105,20,Premium,Portrait,USA,New York,New York City,2026-07-30,31.0,357.25,11.524193548387096,2026-12-10 21:17:00,31.0,Moderately Active,Cancelled,Premium,100,High,Subscription is not active
+SUB0106,33,Basic,Still Life & Objects,Canada,British Columbia,Vancouver,2026-08-19,22.0,281.32,12.787272727272727,2026-12-09 14:49:00,22.0,Moderately Active,Active,Basic,15,Low,Healthy engagement
+SUB0107,61,Basic,Portrait,UK,England,London,2025-11-29,13.0,129.35,9.95,2026-10-29 12:26:00,13.0,Low Activity,Active,Basic,45,Medium,Below-average playback activity
+SUB0108,32,Basic,Still Life & Objects,USA,New York,New York City,2025-01-20,14.0,145.35,10.382142857142856,2026-12-02 18:02:00,14.0,Low Activity,Cancelled,Basic,100,High,Subscription is not active
+SUB0109,26,Family,Still Life & Objects,USA,New York,New York City,2026-06-16,0.0,0.0,0.0,,0.0,Inactive,Active,Family,90,High,No recorded playback activity
+SUB0110,56,Basic,Figurative & Genre,India,Tamil Nadu,Chennai,2026-06-26,7.0,79.07,11.295714285714284,2026-12-08 22:05:00,7.0,Low Activity,Active,Basic,45,Medium,Below-average playback activity
+SUB0111,18,Basic,Architecture & Urban,Australia,New South Wales,Sydney,2026-07-02,0.0,0.0,0.0,,0.0,Inactive,Active,Basic,90,High,No recorded playback activity
+SUB0112,54,Family,Still Life & Objects,Canada,Quebec,Montreal,2025-11-18,21.0,398.64,18.982857142857142,2026-11-28 16:00:00,21.0,Moderately Active,Active,Family,15,Low,Healthy engagement
+SUB0113,27,Premium,Still Life & Objects,Canada,Quebec,Montreal,2026-08-01,11.0,102.95,9.35909090909091,2026-11-03 20:09:00,11.0,Low Activity,Active,Premium,45,Medium,Below-average playback activity
+SUB0114,53,Basic,Nature & Landscape,Canada,Quebec,Montreal,2025-01-17,0.0,0.0,0.0,,0.0,Inactive,Cancelled,Basic,100,High,Subscription is not active
+SUB0115,36,Basic,Nature & Landscape,Australia,Queensland,Brisbane,2025-07-31,24.0,290.44,12.101666666666667,2026-12-01 18:39:00,24.0,Moderately Active,Active,Basic,15,Low,Healthy engagement
+SUB0116,54,Premium,Architecture & Urban,USA,New York,New York City,2025-02-23,50.0,734.72,14.6944,2026-12-03 03:37:00,50.0,Highly Active,Cancelled,Premium,100,High,Subscription is not active
+SUB0117,50,Basic,Portrait,Canada,Ontario,Toronto,2025-07-11,0.0,0.0,0.0,,0.0,Inactive,Expired,Basic,100,High,Subscription is not active
+SUB0118,55,Basic,Still Life & Objects,USA,California,Los Angeles,2026-04-22,35.0,457.73,13.078000000000001,2026-12-06 09:02:00,35.0,Moderately Active,Expired,Basic,100,High,Subscription is not active
+SUB0119,51,Basic,Historical & Religious,USA,Illinois,Chicago,2025-01-15,16.0,173.72,10.8575,2026-12-06 18:22:00,16.0,Moderately Active,Active,Basic,15,Low,Healthy engagement
+SUB0120,44,Basic,Nature & Landscape,USA,Texas,Houston,2026-09-08,0.0,0.0,0.0,,0.0,Inactive,Active,Basic,90,High,No recorded playback activity
+SUB0121,25,Basic,Historical & Religious,Australia,New South Wales,Sydney,2025-08-24,15.0,196.55,13.103333333333333,2026-12-08 20:43:00,15.0,Moderately Active,Active,Basic,15,Low,Healthy engagement
+SUB0122,45,Family,Portrait,Canada,Quebec,Montreal,2026-02-06,0.0,0.0,0.0,,0.0,Inactive,Active,Family,90,High,No recorded playback activity
+SUB0123,52,Premium,Nature & Landscape,USA,California,Los Angeles,2026-01-12,0.0,0.0,0.0,,0.0,Inactive,Active,Premium,90,High,No recorded playback activity
+SUB0124,56,Basic,Historical & Religious,UK,England,Manchester,2026-07-01,0.0,0.0,0.0,,0.0,Inactive,Active,Basic,90,High,No recorded playback activity
+SUB0125,55,Premium,Nature & Landscape,Canada,British Columbia,Vancouver,2025-09-28,16.0,204.63,12.789375,2026-09-17 17:03:00,16.0,Moderately Active,Active,Premium,15,Low,Healthy engagement
+SUB0126,56,Family,Portrait,USA,California,Los Angeles,2026-01-29,28.0,457.77,16.34892857142857,2026-12-10 08:24:00,28.0,Moderately Active,Active,Family,15,Low,Healthy engagement
+SUB0127,54,Premium,Figurative & Genre,UK,England,London,2025-10-12,27.0,436.33,16.16037037037037,2026-11-23 19:20:00,27.0,Moderately Active,Active,Premium,15,Low,Healthy engagement
+SUB0128,43,Basic,Abstract & Symbolic,Australia,New South Wales,Sydney,2026-06-07,0.0,0.0,0.0,,0.0,Inactive,Cancelled,Basic,100,High,Subscription is not active
+SUB0129,47,Premium,Other,Canada,Quebec,Montreal,2025-06-01,16.0,180.14000000000001,11.258750000000001,2026-11-29 15:21:00,16.0,Moderately Active,Expired,Premium,100,High,Subscription is not active
+SUB0130,29,Basic,Abstract & Symbolic,India,Telangana,Hyderabad,2025-12-26,12.0,220.53,18.3775,2026-11-08 19:17:00,12.0,Low Activity,Active,Basic,45,Medium,Below-average playback activity
+SUB0131,61,Basic,Historical & Religious,Canada,Quebec,Montreal,2026-08-12,8.0,70.46000000000001,8.807500000000001,2026-11-03 19:36:00,8.0,Low Activity,Active,Basic,45,Medium,Below-average playback activity
+SUB0132,56,Basic,Nature & Landscape,India,Telangana,Hyderabad,2025-12-16,21.0,320.5,15.261904761904763,2026-11-20 18:08:00,21.0,Moderately Active,Active,Basic,15,Low,Healthy engagement
+SUB0133,57,Basic,Portrait,USA,Texas,Houston,2025-10-24,10.0,112.73,11.273,2026-10-31 19:28:00,10.0,Low Activity,Cancelled,Basic,100,High,Subscription is not active
+SUB0134,46,Basic,Architecture & Urban,Australia,Victoria,Melbourne,2025-03-29,14.0,201.68,14.405714285714286,2026-11-01 17:00:00,14.0,Low Activity,Active,Basic,45,Medium,Below-average playback activity
+SUB0135,37,Premium,Architecture & Urban,UK,England,London,2025-12-08,33.0,514.91,15.603333333333332,2026-11-18 10:15:00,33.0,Moderately Active,Active,Premium,15,Low,Healthy engagement
+SUB0136,25,Basic,Nature & Landscape,USA,Texas,Houston,2025-04-05,0.0,0.0,0.0,,0.0,Inactive,Active,Basic,90,High,No recorded playback activity
+SUB0137,63,Premium,Nature & Landscape,Canada,Quebec,Montreal,2025-11-24,17.0,258.74,15.22,2026-11-25 22:07:00,17.0,Moderately Active,Active,Premium,15,Low,Healthy engagement
+SUB0138,61,Premium,Figurative & Genre,India,Maharashtra,Mumbai,2025-05-26,49.0,712.75,14.545918367346939,2026-12-08 12:35:00,49.0,Highly Active,Active,Premium,15,Low,Healthy engagement
+SUB0139,37,Premium,Figurative & Genre,Australia,Victoria,Melbourne,2025-05-16,7.0,95.8,13.685714285714285,2026-11-23 12:35:00,7.0,Low Activity,Active,Premium,45,Medium,Below-average playback activity
+SUB0140,64,Premium,Figurative & Genre,UK,England,Manchester,2026-03-09,65.0,955.61,14.701692307692309,2026-12-05 20:19:00,65.0,Highly Active,Cancelled,Premium,100,High,Subscription is not active
+SUB0141,19,Basic,Portrait,Australia,New South Wales,Sydney,2025-02-06,62.0,863.58,13.928709677419356,2026-12-09 19:33:00,62.0,Highly Active,Active,Basic,15,Low,Healthy engagement
+SUB0142,42,Premium,Abstract & Symbolic,UK,England,London,2025-04-29,42.0,653.43,15.557857142857141,2026-12-11 22:26:00,41.0,Highly Active,Active,Premium,15,Low,Healthy engagement
+SUB0143,49,Family,Nature & Landscape,Canada,Quebec,Montreal,2025-11-06,12.0,179.04999999999998,14.920833333333333,2026-12-02 21:21:00,12.0,Low Activity,Active,Family,45,Medium,Below-average playback activity
+SUB0144,19,Premium,Historical & Religious,Australia,New South Wales,Sydney,2025-08-13,6.0,81.93,13.655000000000001,2026-12-10 20:38:00,6.0,Low Activity,Cancelled,Premium,100,High,Subscription is not active
+SUB0145,23,Basic,Abstract & Symbolic,USA,New York,New York City,2025-06-23,29.0,469.15999999999997,16.177931034482757,2026-11-05 08:44:00,29.0,Moderately Active,Active,Basic,15,Low,Healthy engagement
+SUB0146,64,Basic,Historical & Religious,India,Karnataka,Bengaluru,2026-11-24,57.0,724.55,12.711403508771928,2026-12-11 23:57:00,57.0,Highly Active,Active,Basic,15,Low,Healthy engagement
+SUB0147,26,Family,Historical & Religious,UK,Scotland,Edinburgh,2026-02-16,17.0,273.48,16.087058823529414,2026-11-17 15:52:00,17.0,Moderately Active,Cancelled,Family,100,High,Subscription is not active
+SUB0148,57,Premium,Historical & Religious,India,Telangana,Hyderabad,2025-03-28,27.0,449.31,16.641111111111112,2026-11-05 17:23:00,27.0,Moderately Active,Active,Premium,15,Low,Healthy engagement
+SUB0149,45,Premium,Historical & Religious,Australia,New South Wales,Sydney,2025-05-16,13.0,216.91,16.685384615384613,2026-10-15 11:58:00,13.0,Low Activity,Active,Premium,45,Medium,Below-average playback activity
+SUB0150,54,Basic,Architecture & Urban,Canada,Quebec,Montreal,2026-07-26,42.0,634.13,15.098333333333333,2026-11-23 10:51:00,42.0,Highly Active,Active,Basic,15,Low,Healthy engagement
+SUB0151,43,Family,Portrait,Canada,British Columbia,Vancouver,2025-03-04,20.0,176.38,8.818999999999999,2026-12-04 10:43:00,20.0,Moderately Active,Active,Family,15,Low,Healthy engagement
+SUB0152,29,Premium,Other,USA,New York,New York City,2025-09-16,56.0,771.97,13.785178571428572,2026-12-09 07:26:00,55.0,Highly Active,Active,Premium,15,Low,Healthy engagement
+SUB0153,52,Premium,Figurative & Genre,Australia,New South Wales,Sydney,2026-01-02,0.0,0.0,0.0,,0.0,Inactive,Active,Premium,90,High,No recorded playback activity
+SUB0154,48,Family,Other,Canada,Quebec,Montreal,2026-06-12,42.0,575.86,13.710952380952381,2026-12-04 22:24:00,42.0,Highly Active,Cancelled,Family,100,High,Subscription is not active
+SUB0155,19,Family,Still Life & Objects,Australia,New South Wales,Sydney,2026-06-06,12.0,147.16,12.263333333333334,2026-12-05 19:18:00,12.0,Low Activity,Active,Family,45,Medium,Below-average playback activity
+SUB0156,56,Premium,Nature & Landscape,India,Delhi,New Delhi,2026-11-19,13.0,143.65,11.05,2026-11-24 22:19:00,13.0,Low Activity,Active,Premium,45,Medium,Below-average playback activity
+SUB0157,50,Basic,Historical & Religious,UK,Scotland,Edinburgh,2026-05-06,6.0,85.6,14.266666666666666,2026-11-18 13:26:00,6.0,Low Activity,Active,Basic,45,Medium,Below-average playback activity
+SUB0158,25,Family,Nature & Landscape,UK,England,London,2026-09-11,31.0,542.47,17.499032258064517,2026-12-11 20:40:00,31.0,Moderately Active,Active,Family,15,Low,Healthy engagement
+SUB0159,43,Basic,Other,USA,New York,New York City,2026-01-27,11.0,163.20000000000002,14.836363636363638,2026-12-07 20:33:00,11.0,Low Activity,Active,Basic,45,Medium,Below-average playback activity
+SUB0160,50,Basic,Portrait,USA,New York,New York City,2025-06-28,40.0,482.41,12.06025,2026-12-10 10:09:00,40.0,Highly Active,Active,Basic,15,Low,Healthy engagement
+SUB0161,64,Premium,Nature & Landscape,Canada,Ontario,Toronto,2025-01-24,20.0,323.13,16.1565,2026-09-28 18:58:00,20.0,Moderately Active,Active,Premium,15,Low,Healthy engagement
+SUB0162,24,Basic,Figurative & Genre,India,Tamil Nadu,Chennai,2026-03-08,33.0,512.94,15.543636363636365,2026-12-12 21:36:00,33.0,Moderately Active,Active,Basic,15,Low,Healthy engagement
+SUB0163,35,Premium,Abstract & Symbolic,Canada,Ontario,Toronto,2025-01-01,24.0,468.28000000000003,19.511666666666667,2026-12-11 19:44:00,24.0,Moderately Active,Active,Premium,15,Low,Healthy engagement
+SUB0164,54,Premium,Nature & Landscape,Canada,Quebec,Montreal,2026-11-09,27.0,359.56,13.317037037037037,2026-11-07 09:03:00,27.0,Moderately Active,Active,Premium,15,Low,Healthy engagement
+SUB0165,24,Premium,Architecture & Urban,Australia,Queensland,Brisbane,2025-04-02,47.0,771.19,16.408297872340427,2026-12-04 18:14:00,47.0,Highly Active,Cancelled,Premium,100,High,Subscription is not active
+SUB0166,55,Basic,Portrait,India,Delhi,New Delhi,2026-08-29,9.0,85.02,9.446666666666665,2026-11-20 20:05:00,9.0,Low Activity,Active,Basic,45,Medium,Below-average playback activity
+SUB0167,25,Premium,Portrait,USA,New York,New York City,2025-06-26,8.0,123.9,15.4875,2026-11-03 23:17:00,8.0,Low Activity,Active,Premium,45,Medium,Below-average playback activity
+SUB0168,20,Premium,Portrait,Canada,Quebec,Montreal,2026-10-21,38.0,553.15,14.55657894736842,2026-11-27 10:30:00,38.0,Moderately Active,Active,Premium,15,Low,Healthy engagement
+SUB0169,64,Family,Abstract & Symbolic,Australia,Victoria,Melbourne,2026-01-19,47.0,669.76,14.250212765957446,2026-12-01 12:50:00,47.0,Highly Active,Cancelled,Family,100,High,Subscription is not active
+SUB0170,45,Basic,Still Life & Objects,India,Tamil Nadu,Chennai,2026-02-10,30.0,418.4,13.946666666666665,2026-12-07 13:09:00,30.0,Moderately Active,Active,Basic,15,Low,Healthy engagement
+SUB0171,21,Premium,Figurative & Genre,USA,New York,New York City,2025-02-09,24.0,436.43,18.184583333333332,2026-12-04 07:59:00,24.0,Moderately Active,Active,Premium,15,Low,Healthy engagement
+SUB0172,62,Basic,Nature & Landscape,USA,New York,New York City,2025-07-13,41.0,643.72,15.70048780487805,2026-12-04 07:43:00,41.0,Highly Active,Active,Basic,15,Low,Healthy engagement
+SUB0173,59,Family,Nature & Landscape,USA,Illinois,Chicago,2026-06-20,23.0,376.68,16.377391304347828,2026-12-04 08:37:00,23.0,Moderately Active,Expired,Family,100,High,Subscription is not active
+SUB0174,27,Basic,Portrait,Australia,Victoria,Melbourne,2025-06-01,0.0,0.0,0.0,,0.0,Inactive,Active,Basic,90,High,No recorded playback activity
+SUB0175,62,Premium,Portrait,Canada,Ontario,Toronto,2025-11-20,22.0,301.59,13.708636363636362,2026-11-07 14:05:00,22.0,Moderately Active,Expired,Premium,100,High,Subscription is not active
+SUB0176,55,Family,Nature & Landscape,USA,Illinois,Chicago,2025-05-03,0.0,0.0,0.0,,0.0,Inactive,Active,Family,90,High,No recorded playback activity
+SUB0177,43,Premium,Other,UK,England,London,2026-05-01,29.0,341.04,11.760000000000002,2026-12-02 07:14:00,29.0,Moderately Active,Active,Premium,15,Low,Healthy engagement
+SUB0178,37,Premium,Other,USA,Illinois,Chicago,2026-11-19,14.0,156.91,11.207857142857142,2026-12-10 16:16:00,14.0,Low Activity,Active,Premium,45,Medium,Below-average playback activity
+SUB0179,58,Family,Portrait,Canada,Quebec,Montreal,2025-02-28,55.0,821.48,14.936,2026-12-07 20:52:00,55.0,Highly Active,Active,Family,15,Low,Healthy engagement
+SUB0180,59,Premium,Historical & Religious,Australia,Queensland,Brisbane,2026-07-23,0.0,0.0,0.0,,0.0,Inactive,Active,Premium,90,High,No recorded playback activity
+SUB0181,26,Basic,Portrait,India,Delhi,New Delhi,2026-04-21,0.0,0.0,0.0,,0.0,Inactive,Active,Basic,90,High,No recorded playback activity
+SUB0182,40,Family,Abstract & Symbolic,India,Telangana,Hyderabad,2025-07-05,12.0,200.77,16.730833333333333,2026-10-29 20:44:00,12.0,Low Activity,Cancelled,Family,100,High,Subscription is not active
+SUB0183,63,Basic,Nature & Landscape,Australia,Victoria,Melbourne,2025-10-24,0.0,0.0,0.0,,0.0,Inactive,Active,Basic,90,High,No recorded playback activity
+SUB0184,19,Premium,Historical & Religious,Canada,British Columbia,Vancouver,2025-07-11,0.0,0.0,0.0,,0.0,Inactive,Cancelled,Premium,100,High,Subscription is not active
+SUB0185,45,Basic,Still Life & Objects,India,Delhi,New Delhi,2026-08-13,17.0,222.97,13.115882352941176,2026-12-01 21:21:00,17.0,Moderately Active,Expired,Basic,100,High,Subscription is not active
+SUB0186,53,Premium,Nature & Landscape,India,Karnataka,Bengaluru,2026-04-30,25.0,336.05,13.442,2026-12-08 15:09:00,25.0,Moderately Active,Active,Premium,15,Low,Healthy engagement
+SUB0187,30,Basic,Historical & Religious,USA,Texas,Houston,2025-12-23,0.0,0.0,0.0,,0.0,Inactive,Active,Basic,90,High,No recorded playback activity
+SUB0188,24,Premium,Nature & Landscape,UK,England,London,2026-04-16,30.0,316.23,10.541,2026-11-29 19:37:00,29.0,Moderately Active,Cancelled,Premium,100,High,Subscription is not active
+SUB0189,50,Premium,Portrait,USA,Illinois,Chicago,2026-05-04,0.0,0.0,0.0,,0.0,Inactive,Active,Premium,90,High,No recorded playback activity
+SUB0190,23,Basic,Nature & Landscape,India,Tamil Nadu,Chennai,2026-09-28,50.0,796.78,15.935599999999999,2026-12-09 15:24:00,50.0,Highly Active,Active,Basic,15,Low,Healthy engagement
+SUB0191,37,Family,Still Life & Objects,UK,England,London,2026-05-19,0.0,0.0,0.0,,0.0,Inactive,Expired,Family,100,High,Subscription is not active
+SUB0192,64,Premium,Other,Canada,Quebec,Montreal,2026-07-12,11.0,105.21000000000001,9.564545454545454,2026-11-12 07:46:00,11.0,Low Activity,Active,Premium,45,Medium,Below-average playback activity
+SUB0193,60,Basic,Nature & Landscape,Australia,Queensland,Brisbane,2025-03-02,17.0,211.29,12.428823529411764,2026-11-16 22:29:00,17.0,Moderately Active,Active,Basic,15,Low,Healthy engagement
+SUB0194,33,Basic,Still Life & Objects,USA,New York,New York City,2026-09-20,41.0,533.41,13.01,2026-12-09 18:00:00,41.0,Highly Active,Active,Basic,15,Low,Healthy engagement
+SUB0195,30,Premium,Architecture & Urban,Australia,New South Wales,Sydney,2026-03-10,25.0,380.67,15.2268,2026-12-04 16:52:00,24.0,Moderately Active,Cancelled,Premium,100,High,Subscription is not active
+SUB0196,37,Premium,Still Life & Objects,Canada,Ontario,Toronto,2025-05-13,15.0,212.0,14.133333333333333,2026-12-01 20:44:00,15.0,Moderately Active,Expired,Premium,100,High,Subscription is not active
+SUB0197,45,Premium,Architecture & Urban,Canada,Quebec,Montreal,2026-01-14,0.0,0.0,0.0,,0.0,Inactive,Active,Premium,90,High,No recorded playback activity
+SUB0198,27,Premium,Figurative & Genre,Canada,British Columbia,Vancouver,2026-10-23,30.0,453.68,15.122666666666667,2026-11-23 18:19:00,30.0,Moderately Active,Active,Premium,15,Low,Healthy engagement
+SUB0199,29,Premium,Abstract & Symbolic,India,Tamil Nadu,Chennai,2025-03-20,26.0,325.73,12.528076923076924,2026-11-28 17:43:00,26.0,Moderately Active,Active,Premium,15,Low,Healthy engagement
+SUB0200,19,Family,Historical & Religious,Canada,Quebec,Montreal,2025-08-10,51.0,665.67,13.05235294117647,2026-12-11 23:16:00,51.0,Highly Active,Cancelled,Family,100,High,Subscription is not active
+SUB0201,35,Basic,Abstract & Symbolic,India,Karnataka,Bengaluru,2026-07-21,15.0,140.84,9.389333333333333,2026-11-26 17:39:00,15.0,Moderately Active,Cancelled,Basic,100,High,Subscription is not active
+SUB0202,46,Premium,Portrait,UK,Scotland,Edinburgh,2025-07-05,15.0,247.97,16.531333333333333,2026-12-01 12:07:00,15.0,Moderately Active,Expired,Premium,100,High,Subscription is not active
+SUB0203,28,Premium,Nature & Landscape,USA,California,Los Angeles,2025-02-12,19.0,374.06,19.687368421052632,2026-11-22 15:40:00,19.0,Moderately Active,Cancelled,Premium,100,High,Subscription is not active
+SUB0204,58,Basic,Figurative & Genre,India,Telangana,Hyderabad,2025-05-29,0.0,0.0,0.0,,0.0,Inactive,Active,Basic,90,High,No recorded playback activity
+SUB0205,31,Family,Abstract & Symbolic,India,Telangana,Hyderabad,2026-10-22,12.0,159.66,13.305,2026-11-02 21:56:00,12.0,Low Activity,Active,Family,45,Medium,Below-average playback activity
+SUB0206,22,Premium,Portrait,UK,England,Manchester,2026-06-07,0.0,0.0,0.0,,0.0,Inactive,Active,Premium,90,High,No recorded playback activity
+SUB0207,22,Basic,Portrait,UK,England,Manchester,2025-05-23,26.0,364.39,14.014999999999999,2026-11-11 21:58:00,26.0,Moderately Active,Cancelled,Basic,100,High,Subscription is not active
+SUB0208,22,Premium,Still Life & Objects,Canada,British Columbia,Vancouver,2025-05-04,30.0,347.36,11.578666666666667,2026-12-01 15:04:00,30.0,Moderately Active,Expired,Premium,100,High,Subscription is not active
+SUB0209,62,Premium,Still Life & Objects,USA,Texas,Houston,2025-01-26,70.0,907.1800000000001,12.959714285714286,2026-11-27 21:20:00,67.0,Highly Active,Active,Premium,15,Low,Healthy engagement
+SUB0210,33,Basic,Historical & Religious,India,Tamil Nadu,Chennai,2026-03-04,6.0,66.28999999999999,11.048333333333332,2026-12-06 12:55:00,6.0,Low Activity,Active,Basic,45,Medium,Below-average playback activity
+SUB0211,21,Basic,Nature & Landscape,Canada,British Columbia,Vancouver,2026-03-08,0.0,0.0,0.0,,0.0,Inactive,Active,Basic,90,High,No recorded playback activity
+SUB0212,46,Basic,Portrait,Canada,Quebec,Montreal,2025-07-15,0.0,0.0,0.0,,0.0,Inactive,Cancelled,Basic,100,High,Subscription is not active
+SUB0213,60,Family,Portrait,USA,Illinois,Chicago,2025-05-12,10.0,164.57,16.457,2026-11-06 12:44:00,10.0,Low Activity,Expired,Family,100,High,Subscription is not active
+SUB0214,47,Premium,Abstract & Symbolic,Canada,Ontario,Toronto,2026-10-05,38.0,544.45,14.32763157894737,2026-12-06 23:01:00,38.0,Moderately Active,Active,Premium,15,Low,Healthy engagement
+SUB0215,26,Premium,Other,USA,Illinois,Chicago,2025-08-24,62.0,974.9200000000001,15.72451612903226,2026-11-27 18:33:00,61.0,Highly Active,Active,Premium,15,Low,Healthy engagement
+SUB0216,63,Basic,Nature & Landscape,UK,England,London,2025-10-22,16.0,306.72,19.17,2026-12-08 18:06:00,16.0,Moderately Active,Active,Basic,15,Low,Healthy engagement
+SUB0217,57,Basic,Figurative & Genre,Canada,Quebec,Montreal,2025-03-31,10.0,163.28,16.328,2026-11-13 16:31:00,10.0,Low Activity,Active,Basic,45,Medium,Below-average playback activity
+SUB0218,26,Premium,Still Life & Objects,UK,England,Manchester,2025-02-23,0.0,0.0,0.0,,0.0,Inactive,Cancelled,Premium,100,High,Subscription is not active
+SUB0219,36,Family,Abstract & Symbolic,Canada,Quebec,Montreal,2026-06-26,27.0,409.79,15.177407407407408,2026-11-28 23:13:00,27.0,Moderately Active,Active,Family,15,Low,Healthy engagement
+SUB0220,52,Premium,Historical & Religious,Australia,New South Wales,Sydney,2026-05-17,39.0,579.86,14.868205128205128,2026-12-11 22:20:00,39.0,Moderately Active,Active,Premium,15,Low,Healthy engagement
+SUB0221,57,Basic,Nature & Landscape,USA,Illinois,Chicago,2025-08-08,0.0,0.0,0.0,,0.0,Inactive,Cancelled,Basic,100,High,Subscription is not active
+SUB0222,40,Basic,Nature & Landscape,USA,California,Los Angeles,2026-05-13,11.0,122.45,11.131818181818183,2026-12-01 17:44:00,11.0,Low Activity,Active,Basic,45,Medium,Below-average playback activity
+SUB0223,34,Basic,Portrait,Canada,British Columbia,Vancouver,2025-09-21,0.0,0.0,0.0,,0.0,Inactive,Active,Basic,90,High,No recorded playback activity
+SUB0224,51,Family,Architecture & Urban,India,Delhi,New Delhi,2025-12-06,12.0,166.25,13.854166666666666,2026-12-07 19:37:00,12.0,Low Activity,Active,Family,45,Medium,Below-average playback activity
+SUB0225,55,Premium,Figurative & Genre,UK,Scotland,Edinburgh,2025-12-11,13.0,223.75,17.21153846153846,2026-12-11 19:45:00,13.0,Low Activity,Cancelled,Premium,100,High,Subscription is not active
+SUB0226,50,Family,Figurative & Genre,Canada,British Columbia,Vancouver,2025-11-29,18.0,219.82,12.212222222222222,2026-12-08 09:47:00,18.0,Moderately Active,Active,Family,15,Low,Healthy engagement
+SUB0227,44,Premium,Portrait,Australia,Queensland,Brisbane,2025-08-31,11.0,97.33,8.848181818181818,2026-10-28 04:58:00,11.0,Low Activity,Active,Premium,45,Medium,Below-average playback activity
+SUB0228,33,Basic,Architecture & Urban,Canada,British Columbia,Vancouver,2025-07-16,0.0,0.0,0.0,,0.0,Inactive,Active,Basic,90,High,No recorded playback activity
+SUB0229,62,Premium,Portrait,Australia,Queensland,Brisbane,2026-04-25,13.0,151.6,11.661538461538461,2026-12-12 19:09:00,13.0,Low Activity,Expired,Premium,100,High,Subscription is not active
+SUB0230,44,Basic,Other,India,Telangana,Hyderabad,2026-05-26,27.0,453.99,16.814444444444444,2026-12-08 21:06:00,27.0,Moderately Active,Active,Basic,15,Low,Healthy engagement
+SUB0231,24,Premium,Portrait,Australia,New South Wales,Sydney,2026-11-13,24.0,463.65,19.318749999999998,2026-10-28 20:50:00,24.0,Moderately Active,Cancelled,Premium,100,High,Subscription is not active
+SUB0232,56,Family,Figurative & Genre,USA,California,Los Angeles,2026-01-25,17.0,313.83,18.460588235294118,2026-11-11 20:36:00,17.0,Moderately Active,Cancelled,Family,100,High,Subscription is not active
+SUB0233,57,Family,Portrait,India,Telangana,Hyderabad,2026-03-10,23.0,401.31,17.448260869565217,2026-12-03 15:57:00,23.0,Moderately Active,Expired,Family,100,High,Subscription is not active
+SUB0234,60,Basic,Other,UK,England,Manchester,2025-07-16,0.0,0.0,0.0,,0.0,Inactive,Active,Basic,90,High,No recorded playback activity
+SUB0235,26,Premium,Nature & Landscape,Australia,Victoria,Melbourne,2025-05-26,0.0,0.0,0.0,,0.0,Inactive,Cancelled,Premium,100,High,Subscription is not active
+SUB0236,44,Basic,Nature & Landscape,UK,England,London,2025-06-08,15.0,133.98,8.931999999999999,2026-12-06 15:11:00,15.0,Moderately Active,Active,Basic,15,Low,Healthy engagement
+SUB0237,41,Family,Other,Australia,New South Wales,Sydney,2026-01-22,9.0,87.91,9.767777777777777,2026-12-11 07:54:00,9.0,Low Activity,Cancelled,Family,100,High,Subscription is not active
+SUB0238,20,Premium,Nature & Landscape,USA,California,Los Angeles,2025-06-18,0.0,0.0,0.0,,0.0,Inactive,Active,Premium,90,High,No recorded playback activity
+SUB0239,52,Family,Historical & Religious,USA,Illinois,Chicago,2026-05-27,14.0,169.32999999999998,12.094999999999999,2026-11-27 21:59:00,14.0,Low Activity,Cancelled,Family,100,High,Subscription is not active
+SUB0240,38,Premium,Abstract & Symbolic,USA,Texas,Houston,2025-01-12,31.0,459.38,14.818709677419355,2026-12-10 20:25:00,31.0,Moderately Active,Active,Premium,15,Low,Healthy engagement
+SUB0241,39,Premium,Abstract & Symbolic,UK,England,London,2026-06-13,11.0,267.31,24.30090909090909,2026-11-21 17:21:00,11.0,Low Activity,Cancelled,Premium,100,High,Subscription is not active
+SUB0242,23,Premium,Other,Australia,Victoria,Melbourne,2025-11-24,36.0,494.49,13.735833333333334,2026-12-10 07:06:00,36.0,Moderately Active,Active,Premium,15,Low,Healthy engagement
+SUB0243,38,Basic,Other,USA,New York,New York City,2026-04-25,11.0,84.25,7.659090909090909,2026-12-05 18:53:00,11.0,Low Activity,Expired,Basic,100,High,Subscription is not active
+SUB0244,41,Premium,Figurative & Genre,Canada,British Columbia,Vancouver,2025-04-21,16.0,204.43,12.776875,2026-12-11 22:35:00,16.0,Moderately Active,Active,Premium,15,Low,Healthy engagement
+SUB0245,40,Basic,Nature & Landscape,UK,England,Manchester,2026-02-27,9.0,115.92,12.88,2026-11-23 21:09:00,9.0,Low Activity,Active,Basic,45,Medium,Below-average playback activity
+SUB0246,40,Premium,Nature & Landscape,UK,Scotland,Edinburgh,2026-09-10,23.0,432.2,18.791304347826088,2026-12-03 19:25:00,23.0,Moderately Active,Cancelled,Premium,100,High,Subscription is not active
+SUB0247,54,Premium,Nature & Landscape,Australia,Victoria,Melbourne,2025-07-19,49.0,717.52,14.643265306122448,2026-12-10 20:52:00,49.0,Highly Active,Active,Premium,15,Low,Healthy engagement
+SUB0248,34,Premium,Nature & Landscape,UK,Scotland,Edinburgh,2026-04-04,0.0,0.0,0.0,,0.0,Inactive,Expired,Premium,100,High,Subscription is not active
+SUB0249,31,Family,Portrait,USA,Illinois,Chicago,2026-07-24,0.0,0.0,0.0,,0.0,Inactive,Active,Family,90,High,No recorded playback activity
+SUB0250,44,Basic,Architecture & Urban,USA,California,Los Angeles,2025-06-17,0.0,0.0,0.0,,0.0,Inactive,Active,Basic,90,High,No recorded playback activity
+SUB0251,44,Premium,Architecture & Urban,UK,Scotland,Edinburgh,2025-04-06,23.0,486.51,21.152608695652173,2026-12-08 13:41:00,23.0,Moderately Active,Active,Premium,15,Low,Healthy engagement
+SUB0252,19,Premium,Historical & Religious,Canada,Ontario,Toronto,2026-02-13,25.0,249.54000000000002,9.9816,2026-12-11 20:30:00,25.0,Moderately Active,Active,Premium,15,Low,Healthy engagement
+SUB0253,49,Premium,Architecture & Urban,UK,England,London,2025-06-23,0.0,0.0,0.0,,0.0,Inactive,Active,Premium,90,High,No recorded playback activity
+SUB0254,52,Family,Historical & Religious,Australia,New South Wales,Sydney,2026-02-27,13.0,145.48,11.19076923076923,2026-12-03 19:10:00,13.0,Low Activity,Active,Family,45,Medium,Below-average playback activity
+SUB0255,38,Basic,Portrait,Australia,Queensland,Brisbane,2026-02-08,40.0,536.18,13.404499999999999,2026-12-10 14:50:00,40.0,Highly Active,Active,Basic,15,Low,Healthy engagement
+SUB0256,23,Premium,Historical & Religious,UK,England,London,2026-08-06,35.0,509.45,14.555714285714286,2026-12-08 20:54:00,35.0,Moderately Active,Cancelled,Premium,100,High,Subscription is not active
+SUB0257,45,Basic,Abstract & Symbolic,UK,England,Manchester,2025-01-09,0.0,0.0,0.0,,0.0,Inactive,Active,Basic,90,High,No recorded playback activity
+SUB0258,26,Premium,Nature & Landscape,Australia,New South Wales,Sydney,2026-01-21,17.0,253.85,14.93235294117647,2026-11-26 08:53:00,17.0,Moderately Active,Cancelled,Premium,100,High,Subscription is not active
+SUB0259,53,Basic,Portrait,Australia,New South Wales,Sydney,2026-06-10,23.0,425.03,18.479565217391304,2026-11-23 19:10:00,23.0,Moderately Active,Cancelled,Basic,100,High,Subscription is not active
+SUB0260,18,Basic,Historical & Religious,USA,Illinois,Chicago,2026-03-13,0.0,0.0,0.0,,0.0,Inactive,Active,Basic,90,High,No recorded playback activity
+SUB0261,40,Family,Nature & Landscape,Australia,Queensland,Brisbane,2026-05-01,12.0,213.47000000000003,17.78916666666667,2026-10-17 18:51:00,12.0,Low Activity,Expired,Family,100,High,Subscription is not active
+SUB0262,27,Premium,Portrait,USA,Texas,Houston,2025-06-24,0.0,0.0,0.0,,0.0,Inactive,Active,Premium,90,High,No recorded playback activity
+SUB0263,53,Premium,Other,USA,Illinois,Chicago,2025-10-29,11.0,139.69,12.69909090909091,2026-10-30 13:52:00,11.0,Low Activity,Active,Premium,45,Medium,Below-average playback activity
+SUB0264,32,Premium,Figurative & Genre,Australia,Queensland,Brisbane,2025-11-13,34.0,401.55,11.810294117647059,2026-12-01 11:25:00,34.0,Moderately Active,Expired,Premium,100,High,Subscription is not active
+SUB0265,56,Family,Portrait,USA,Illinois,Chicago,2025-07-25,12.0,257.62,21.468333333333334,2026-11-25 21:45:00,12.0,Low Activity,Active,Family,45,Medium,Below-average playback activity
+SUB0266,34,Family,Portrait,Canada,Ontario,Toronto,2025-12-21,16.0,253.32,15.8325,2026-12-02 12:03:00,16.0,Moderately Active,Active,Family,15,Low,Healthy engagement
+SUB0267,26,Basic,Portrait,India,Tamil Nadu,Chennai,2026-07-10,0.0,0.0,0.0,,0.0,Inactive,Expired,Basic,100,High,Subscription is not active
+SUB0268,59,Family,Abstract & Symbolic,UK,England,Manchester,2025-12-17,34.0,422.08,12.414117647058823,2026-12-10 09:10:00,34.0,Moderately Active,Cancelled,Family,100,High,Subscription is not active
+SUB0269,20,Basic,Nature & Landscape,USA,Texas,Houston,2026-11-03,14.0,172.02,12.287142857142857,2026-11-18 05:34:00,14.0,Low Activity,Active,Basic,45,Medium,Below-average playback activity
+SUB0270,21,Family,Portrait,Canada,Ontario,Toronto,2025-09-12,28.0,398.56,14.234285714285715,2026-12-03 11:05:00,28.0,Moderately Active,Cancelled,Family,100,High,Subscription is not active
+SUB0271,59,Premium,Architecture & Urban,USA,California,Los Angeles,2026-10-22,30.0,426.04,14.201333333333334,2026-11-03 20:29:00,30.0,Moderately Active,Active,Premium,15,Low,Healthy engagement
+SUB0272,54,Premium,Historical & Religious,Australia,Queensland,Brisbane,2025-04-23,32.0,502.78999999999996,15.712187499999999,2026-12-10 06:33:00,32.0,Moderately Active,Active,Premium,15,Low,Healthy engagement
+SUB0273,55,Basic,Still Life & Objects,Canada,Quebec,Montreal,2025-11-25,13.0,163.07,12.543846153846154,2026-12-06 10:30:00,13.0,Low Activity,Active,Basic,45,Medium,Below-average playback activity
+SUB0274,30,Basic,Still Life & Objects,Canada,Quebec,Montreal,2026-05-05,42.0,617.52,14.702857142857143,2026-12-06 17:36:00,42.0,Highly Active,Active,Basic,15,Low,Healthy engagement
+SUB0275,64,Premium,Other,Australia,Queensland,Brisbane,2025-06-06,19.0,316.86,16.67684210526316,2026-12-10 20:47:00,19.0,Moderately Active,Cancelled,Premium,100,High,Subscription is not active
+SUB0276,27,Premium,Abstract & Symbolic,USA,Texas,Houston,2026-09-06,31.0,581.92,18.771612903225805,2026-12-04 17:34:00,30.0,Moderately Active,Cancelled,Premium,100,High,Subscription is not active
+SUB0277,49,Premium,Portrait,Canada,British Columbia,Vancouver,2026-09-02,17.0,225.72,13.27764705882353,2026-11-11 07:47:00,17.0,Moderately Active,Active,Premium,15,Low,Healthy engagement
+SUB0278,18,Premium,Nature & Landscape,Australia,Victoria,Melbourne,2026-07-22,0.0,0.0,0.0,,0.0,Inactive,Cancelled,Premium,100,High,Subscription is not active
+SUB0279,23,Family,Figurative & Genre,USA,California,Los Angeles,2026-08-10,49.0,677.73,13.831224489795918,2026-12-10 22:58:00,49.0,Highly Active,Cancelled,Family,100,High,Subscription is not active
+SUB0280,38,Premium,Historical & Religious,USA,California,Los Angeles,2025-11-02,0.0,0.0,0.0,,0.0,Inactive,Active,Premium,90,High,No recorded playback activity
+SUB0281,27,Basic,Still Life & Objects,India,Maharashtra,Mumbai,2025-12-14,24.0,186.8,7.783333333333334,2026-12-12 18:27:00,24.0,Moderately Active,Expired,Basic,100,High,Subscription is not active
+SUB0282,48,Premium,Architecture & Urban,USA,Illinois,Chicago,2026-03-24,22.0,364.73,16.578636363636363,2026-11-28 15:10:00,22.0,Moderately Active,Expired,Premium,100,High,Subscription is not active
+SUB0283,55,Premium,Historical & Religious,Canada,Ontario,Toronto,2025-10-25,0.0,0.0,0.0,,0.0,Inactive,Cancelled,Premium,100,High,Subscription is not active
+SUB0284,31,Premium,Architecture & Urban,India,Telangana,Hyderabad,2026-05-04,13.0,121.66,9.358461538461539,2026-11-11 08:05:00,13.0,Low Activity,Active,Premium,45,Medium,Below-average playback activity
+SUB0285,26,Family,Architecture & Urban,Australia,Victoria,Melbourne,2025-06-29,51.0,709.87,13.919019607843138,2026-12-07 07:02:00,51.0,Highly Active,Cancelled,Family,100,High,Subscription is not active
+SUB0286,53,Premium,Abstract & Symbolic,India,Karnataka,Bengaluru,2025-12-23,10.0,162.96,16.296,2026-12-06 11:59:00,10.0,Low Activity,Cancelled,Premium,100,High,Subscription is not active
+SUB0287,63,Family,Historical & Religious,Canada,Ontario,Toronto,2025-12-04,28.0,280.47,10.016785714285716,2026-12-01 10:28:00,28.0,Moderately Active,Active,Family,15,Low,Healthy engagement
+SUB0288,63,Basic,Still Life & Objects,India,Tamil Nadu,Chennai,2026-02-21,35.0,547.65,15.647142857142857,2026-12-11 15:39:00,35.0,Moderately Active,Expired,Basic,100,High,Subscription is not active
+SUB0289,42,Basic,Other,India,Karnataka,Bengaluru,2026-06-14,9.0,84.59,9.398888888888889,2026-10-26 11:54:00,9.0,Low Activity,Active,Basic,45,Medium,Below-average playback activity
+SUB0290,46,Basic,Portrait,USA,Texas,Houston,2026-09-18,37.0,472.31,12.765135135135136,2026-11-28 19:41:00,37.0,Moderately Active,Cancelled,Basic,100,High,Subscription is not active
+SUB0291,23,Family,Portrait,India,Delhi,New Delhi,2025-05-09,21.0,338.98,16.14190476190476,2026-12-06 18:38:00,21.0,Moderately Active,Active,Family,15,Low,Healthy engagement
+SUB0292,35,Basic,Nature & Landscape,Australia,Queensland,Brisbane,2026-11-26,15.0,236.26000000000002,15.750666666666667,2026-11-27 23:40:00,15.0,Moderately Active,Active,Basic,15,Low,Healthy engagement
+SUB0293,40,Premium,Other,UK,Scotland,Edinburgh,2025-04-12,0.0,0.0,0.0,,0.0,Inactive,Active,Premium,90,High,No recorded playback activity
+SUB0294,31,Premium,Nature & Landscape,USA,New York,New York City,2025-11-07,0.0,0.0,0.0,,0.0,Inactive,Expired,Premium,100,High,Subscription is not active
+SUB0295,33,Family,Nature & Landscape,Canada,Quebec,Montreal,2026-02-25,66.0,833.03,12.621666666666666,2026-12-12 14:29:00,66.0,Highly Active,Expired,Family,100,High,Subscription is not active
+SUB0296,63,Premium,Figurative & Genre,Australia,Queensland,Brisbane,2026-07-13,0.0,0.0,0.0,,0.0,Inactive,Active,Premium,90,High,No recorded playback activity
+SUB0297,58,Premium,Figurative & Genre,USA,New York,New York City,2026-03-08,69.0,952.27,13.801014492753623,2026-12-02 15:22:00,69.0,Highly Active,Active,Premium,15,Low,Healthy engagement
+SUB0298,55,Premium,Nature & Landscape,Australia,New South Wales,Sydney,2025-01-16,35.0,514.22,14.692,2026-12-08 08:43:00,35.0,Moderately Active,Active,Premium,15,Low,Healthy engagement
+SUB0299,45,Family,Abstract & Symbolic,Australia,Queensland,Brisbane,2025-05-08,23.0,343.41,14.930869565217392,2026-12-11 21:32:00,23.0,Moderately Active,Expired,Family,100,High,Subscription is not active
+SUB0300,63,Family,Still Life & Objects,Canada,Quebec,Montreal,2025-11-20,0.0,0.0,0.0,,0.0,Inactive,Expired,Family,100,High,Subscription is not active
+SUB0301,49,Premium,Portrait,USA,Texas,Houston,2026-02-04,0.0,0.0,0.0,,0.0,Inactive,Active,Premium,90,High,No recorded playback activity
+SUB0302,39,Basic,Historical & Religious,UK,England,London,2025-05-25,0.0,0.0,0.0,,0.0,Inactive,Expired,Basic,100,High,Subscription is not active
+SUB0303,62,Premium,Nature & Landscape,India,Delhi,New Delhi,2025-07-20,26.0,366.67,14.102692307692308,2026-11-17 21:51:00,26.0,Moderately Active,Expired,Premium,100,High,Subscription is not active
+SUB0304,18,Premium,Other,Canada,Ontario,Toronto,2026-05-07,27.0,266.33,9.864074074074074,2026-12-10 23:00:00,27.0,Moderately Active,Active,Premium,15,Low,Healthy engagement
+SUB0305,49,Premium,Figurative & Genre,Australia,Queensland,Brisbane,2025-02-04,43.0,575.8199999999999,13.391162790697672,2026-12-01 18:11:00,43.0,Highly Active,Active,Premium,15,Low,Healthy engagement
+SUB0306,18,Basic,Abstract & Symbolic,USA,California,Los Angeles,2026-07-30,22.0,336.81,15.309545454545455,2026-12-03 12:45:00,22.0,Moderately Active,Active,Basic,15,Low,Healthy engagement
+SUB0307,61,Premium,Portrait,Canada,Ontario,Toronto,2025-05-07,14.0,149.7,10.692857142857141,2026-11-07 16:19:00,14.0,Low Activity,Active,Premium,45,Medium,Below-average playback activity
+SUB0308,63,Family,Historical & Religious,USA,Illinois,Chicago,2025-03-09,70.0,1160.57,16.579571428571427,2026-12-12 17:39:00,70.0,Highly Active,Active,Family,15,Low,Healthy engagement
+SUB0309,63,Premium,Historical & Religious,Australia,New South Wales,Sydney,2026-09-09,19.0,276.44,14.549473684210525,2026-10-31 19:04:00,19.0,Moderately Active,Active,Premium,15,Low,Healthy engagement
+SUB0310,55,Basic,Other,India,Tamil Nadu,Chennai,2026-09-13,19.0,282.33,14.859473684210526,2026-11-27 23:18:00,19.0,Moderately Active,Cancelled,Basic,100,High,Subscription is not active
+SUB0311,48,Basic,Architecture & Urban,Canada,British Columbia,Vancouver,2025-12-22,22.0,267.68,12.167272727272728,2026-11-17 22:15:00,22.0,Moderately Active,Active,Basic,15,Low,Healthy engagement
+SUB0312,40,Premium,Historical & Religious,UK,England,London,2025-01-25,26.0,451.45,17.36346153846154,2026-11-21 13:43:00,26.0,Moderately Active,Active,Premium,15,Low,Healthy engagement
+SUB0313,49,Basic,Architecture & Urban,Canada,British Columbia,Vancouver,2025-12-14,10.0,163.18,16.318,2026-11-05 20:07:00,10.0,Low Activity,Active,Basic,45,Medium,Below-average playback activity
+SUB0314,26,Basic,Abstract & Symbolic,USA,Texas,Houston,2026-10-24,10.0,194.9,19.490000000000002,2026-11-29 18:51:00,10.0,Low Activity,Active,Basic,45,Medium,Below-average playback activity
+SUB0315,55,Premium,Portrait,Canada,Ontario,Toronto,2026-06-15,14.0,162.47,11.605,2026-10-26 08:08:00,14.0,Low Activity,Active,Premium,45,Medium,Below-average playback activity
+SUB0316,31,Premium,Abstract & Symbolic,USA,Illinois,Chicago,2025-11-16,16.0,243.97,15.248125,2026-12-02 19:23:00,16.0,Moderately Active,Active,Premium,15,Low,Healthy engagement
+SUB0317,26,Premium,Still Life & Objects,UK,Scotland,Edinburgh,2025-06-27,24.0,274.77,11.448749999999999,2026-12-02 07:56:00,24.0,Moderately Active,Active,Premium,15,Low,Healthy engagement
+SUB0318,39,Premium,Architecture & Urban,India,Maharashtra,Mumbai,2025-08-17,46.0,683.24,14.85304347826087,2026-12-03 21:04:00,46.0,Highly Active,Active,Premium,15,Low,Healthy engagement
+SUB0319,49,Family,Architecture & Urban,Australia,New South Wales,Sydney,2026-03-26,0.0,0.0,0.0,,0.0,Inactive,Cancelled,Family,100,High,Subscription is not active
+SUB0320,36,Premium,Figurative & Genre,Canada,Quebec,Montreal,2025-06-07,28.0,371.56,13.27,2026-11-01 18:20:00,28.0,Moderately Active,Active,Premium,15,Low,Healthy engagement
+SUB0321,48,Family,Figurative & Genre,USA,Texas,Houston,2025-08-21,35.0,439.25,12.55,2026-10-22 17:09:00,35.0,Moderately Active,Active,Family,15,Low,Healthy engagement
+SUB0322,43,Basic,Nature & Landscape,India,Tamil Nadu,Chennai,2026-10-24,0.0,0.0,0.0,,0.0,Inactive,Active,Basic,90,High,No recorded playback activity
+SUB0323,20,Premium,Portrait,India,Telangana,Hyderabad,2026-09-29,19.0,256.02,13.474736842105262,2026-11-26 13:04:00,19.0,Moderately Active,Active,Premium,15,Low,Healthy engagement
+SUB0324,64,Basic,Nature & Landscape,Australia,Queensland,Brisbane,2025-05-28,14.0,182.15,13.010714285714286,2026-10-28 08:04:00,14.0,Low Activity,Active,Basic,45,Medium,Below-average playback activity
+SUB0325,49,Premium,Figurative & Genre,Canada,Quebec,Montreal,2026-11-03,34.0,506.15999999999997,14.887058823529411,2026-12-12 15:52:00,33.0,Moderately Active,Active,Premium,15,Low,Healthy engagement
+SUB0326,39,Premium,Architecture & Urban,India,Maharashtra,Mumbai,2025-04-11,0.0,0.0,0.0,,0.0,Inactive,Active,Premium,90,High,No recorded playback activity
+SUB0327,31,Premium,Portrait,India,Tamil Nadu,Chennai,2025-10-10,74.0,1014.62,13.711081081081081,2026-12-12 07:31:00,74.0,Highly Active,Cancelled,Premium,100,High,Subscription is not active
+SUB0328,18,Basic,Abstract & Symbolic,UK,Scotland,Edinburgh,2026-08-23,24.0,445.40000000000003,18.558333333333334,2026-11-26 18:24:00,24.0,Moderately Active,Active,Basic,15,Low,Healthy engagement
+SUB0329,39,Premium,Architecture & Urban,Canada,British Columbia,Vancouver,2026-10-23,77.0,1078.68,14.00883116883117,2026-12-07 18:41:00,76.0,Highly Active,Active,Premium,15,Low,Healthy engagement
+SUB0330,49,Basic,Nature & Landscape,Australia,Victoria,Melbourne,2025-10-13,0.0,0.0,0.0,,0.0,Inactive,Expired,Basic,100,High,Subscription is not active
+SUB0331,47,Family,Nature & Landscape,Canada,Ontario,Toronto,2026-03-24,31.0,372.54,12.01741935483871,2026-12-02 11:08:00,31.0,Moderately Active,Expired,Family,100,High,Subscription is not active
+SUB0332,26,Premium,Other,India,Karnataka,Bengaluru,2025-02-24,0.0,0.0,0.0,,0.0,Inactive,Active,Premium,90,High,No recorded playback activity
+SUB0333,20,Premium,Portrait,UK,England,Manchester,2026-03-27,18.0,285.18,15.843333333333334,2026-11-26 14:01:00,18.0,Moderately Active,Active,Premium,15,Low,Healthy engagement
+SUB0334,60,Premium,Abstract & Symbolic,UK,Scotland,Edinburgh,2026-11-01,0.0,0.0,0.0,,0.0,Inactive,Cancelled,Premium,100,High,Subscription is not active
+SUB0335,22,Basic,Still Life & Objects,USA,Texas,Houston,2025-11-08,21.0,218.8,10.41904761904762,2026-12-08 08:00:00,21.0,Moderately Active,Active,Basic,15,Low,Healthy engagement
+SUB0336,18,Basic,Figurative & Genre,USA,California,Los Angeles,2025-02-03,31.0,365.73,11.797741935483872,2026-10-25 19:05:00,31.0,Moderately Active,Active,Basic,15,Low,Healthy engagement
+SUB0337,57,Basic,Architecture & Urban,Canada,Ontario,Toronto,2025-01-28,26.0,397.13,15.274230769230769,2026-12-12 21:55:00,26.0,Moderately Active,Active,Basic,15,Low,Healthy engagement
+SUB0338,31,Basic,Figurative & Genre,UK,England,London,2025-09-24,26.0,319.49,12.288076923076924,2026-12-11 23:21:00,26.0,Moderately Active,Active,Basic,15,Low,Healthy engagement
+SUB0339,64,Premium,Figurative & Genre,UK,England,Manchester,2026-08-28,0.0,0.0,0.0,,0.0,Inactive,Cancelled,Premium,100,High,Subscription is not active
+SUB0340,63,Premium,Portrait,Australia,Victoria,Melbourne,2025-02-24,27.0,338.94,12.553333333333333,2026-12-08 09:35:00,27.0,Moderately Active,Active,Premium,15,Low,Healthy engagement
+SUB0341,31,Family,Figurative & Genre,India,Tamil Nadu,Chennai,2026-09-27,15.0,145.19,9.679333333333334,2026-12-11 18:13:00,15.0,Moderately Active,Active,Family,15,Low,Healthy engagement
+SUB0342,19,Family,Historical & Religious,UK,Scotland,Edinburgh,2026-02-07,12.0,143.64,11.969999999999999,2026-11-19 19:02:00,12.0,Low Activity,Active,Family,45,Medium,Below-average playback activity
+SUB0343,22,Premium,Historical & Religious,USA,California,Los Angeles,2026-11-06,22.0,298.45,13.56590909090909,2026-12-11 11:57:00,22.0,Moderately Active,Active,Premium,15,Low,Healthy engagement
+SUB0344,44,Premium,Still Life & Objects,Canada,Ontario,Toronto,2026-11-03,32.0,422.52,13.20375,2026-12-11 21:36:00,32.0,Moderately Active,Active,Premium,15,Low,Healthy engagement
+SUB0345,26,Premium,Abstract & Symbolic,UK,Scotland,Edinburgh,2025-11-20,17.0,232.8,13.694117647058825,2026-11-16 17:28:00,17.0,Moderately Active,Active,Premium,15,Low,Healthy engagement
+SUB0346,24,Premium,Still Life & Objects,UK,Scotland,Edinburgh,2026-07-22,31.0,480.66,15.505161290322581,2026-12-09 22:44:00,31.0,Moderately Active,Active,Premium,15,Low,Healthy engagement
+SUB0347,36,Premium,Other,India,Tamil Nadu,Chennai,2025-09-15,60.0,815.46,13.591000000000001,2026-12-10 12:50:00,60.0,Highly Active,Active,Premium,15,Low,Healthy engagement
+SUB0348,61,Basic,Portrait,India,Delhi,New Delhi,2026-02-15,17.0,136.66,8.038823529411765,2026-11-30 20:08:00,17.0,Moderately Active,Active,Basic,15,Low,Healthy engagement
+SUB0349,60,Premium,Figurative & Genre,India,Karnataka,Bengaluru,2026-08-18,29.0,393.22,13.559310344827587,2026-12-01 01:33:00,29.0,Moderately Active,Active,Premium,15,Low,Healthy engagement
+SUB0350,49,Basic,Nature & Landscape,UK,Scotland,Edinburgh,2025-11-30,14.0,136.68,9.762857142857143,2026-11-04 21:54:00,14.0,Low Activity,Active,Basic,45,Medium,Below-average playback activity
+SUB0351,21,Premium,Historical & Religious,India,Telangana,Hyderabad,2026-09-26,0.0,0.0,0.0,,0.0,Inactive,Cancelled,Premium,100,High,Subscription is not active
+SUB0352,64,Family,Other,Canada,Ontario,Toronto,2025-02-17,35.0,418.56,11.958857142857143,2026-12-11 20:19:00,35.0,Moderately Active,Active,Family,15,Low,Healthy engagement
+SUB0353,41,Premium,Nature & Landscape,India,Karnataka,Bengaluru,2025-08-03,15.0,171.47,11.431333333333333,2026-12-01 19:13:00,15.0,Moderately Active,Active,Premium,15,Low,Healthy engagement
+SUB0354,45,Premium,Nature & Landscape,India,Delhi,New Delhi,2025-03-21,10.0,177.06,17.706,2026-11-17 12:17:00,10.0,Low Activity,Active,Premium,45,Medium,Below-average playback activity
+SUB0355,23,Premium,Still Life & Objects,UK,England,London,2025-11-05,29.0,387.51,13.362413793103448,2026-12-09 22:54:00,29.0,Moderately Active,Active,Premium,15,Low,Healthy engagement
+SUB0356,60,Premium,Still Life & Objects,India,Delhi,New Delhi,2025-03-07,11.0,178.19,16.19909090909091,2026-12-07 11:10:00,11.0,Low Activity,Active,Premium,45,Medium,Below-average playback activity
+SUB0357,24,Premium,Portrait,USA,New York,New York City,2025-07-20,12.0,249.03,20.7525,2026-12-05 09:12:00,12.0,Low Activity,Active,Premium,45,Medium,Below-average playback activity
+SUB0358,57,Premium,Architecture & Urban,India,Telangana,Hyderabad,2025-12-11,46.0,600.06,13.044782608695652,2026-11-30 17:12:00,46.0,Highly Active,Active,Premium,15,Low,Healthy engagement
+SUB0359,33,Family,Nature & Landscape,USA,California,Los Angeles,2026-03-12,13.0,197.31,15.177692307692308,2026-12-07 22:44:00,13.0,Low Activity,Active,Family,45,Medium,Below-average playback activity
+SUB0360,58,Premium,Nature & Landscape,UK,England,Manchester,2025-03-09,36.0,536.01,14.889166666666666,2026-12-07 14:59:00,36.0,Moderately Active,Active,Premium,15,Low,Healthy engagement
+SUB0361,32,Family,Historical & Religious,Canada,Ontario,Toronto,2026-06-14,16.0,241.63,15.101875,2026-11-20 21:02:00,16.0,Moderately Active,Active,Family,15,Low,Healthy engagement
+SUB0362,29,Basic,Other,Canada,Ontario,Toronto,2026-01-12,29.0,393.02,13.552413793103447,2026-11-21 21:23:00,29.0,Moderately Active,Active,Basic,15,Low,Healthy engagement
+SUB0363,38,Premium,Architecture & Urban,UK,Scotland,Edinburgh,2025-07-19,0.0,0.0,0.0,,0.0,Inactive,Active,Premium,90,High,No recorded playback activity
+SUB0364,19,Family,Nature & Landscape,UK,England,London,2026-01-22,16.0,179.3,11.20625,2026-11-26 21:59:00,16.0,Moderately Active,Expired,Family,100,High,Subscription is not active
+SUB0365,31,Basic,Portrait,India,Maharashtra,Mumbai,2026-02-11,30.0,385.78,12.859333333333332,2026-11-27 18:54:00,30.0,Moderately Active,Active,Basic,15,Low,Healthy engagement
+SUB0366,29,Premium,Still Life & Objects,Australia,Queensland,Brisbane,2026-07-04,13.0,128.92000000000002,9.916923076923078,2026-12-10 18:11:00,12.0,Low Activity,Active,Premium,45,Medium,Below-average playback activity
+SUB0367,53,Family,Portrait,Australia,Queensland,Brisbane,2025-01-31,45.0,667.17,14.825999999999999,2026-12-07 22:15:00,45.0,Highly Active,Active,Family,15,Low,Healthy engagement
+SUB0368,54,Premium,Other,UK,England,London,2025-09-03,29.0,385.58,13.295862068965517,2026-12-06 20:46:00,29.0,Moderately Active,Active,Premium,15,Low,Healthy engagement
+SUB0369,47,Premium,Other,India,Telangana,Hyderabad,2026-03-03,30.0,281.92,9.397333333333334,2026-12-06 21:30:00,30.0,Moderately Active,Active,Premium,15,Low,Healthy engagement
+SUB0370,63,Family,Other,Canada,Ontario,Toronto,2025-04-17,51.0,852.15,16.708823529411763,2026-12-02 17:56:00,51.0,Highly Active,Active,Family,15,Low,Healthy engagement
+SUB0371,52,Basic,Nature & Landscape,India,Delhi,New Delhi,2026-03-03,0.0,0.0,0.0,,0.0,Inactive,Cancelled,Basic,100,High,Subscription is not active
+SUB0372,25,Basic,Portrait,India,Maharashtra,Mumbai,2026-10-25,0.0,0.0,0.0,,0.0,Inactive,Active,Basic,90,High,No recorded playback activity
+SUB0373,22,Family,Figurative & Genre,Canada,British Columbia,Vancouver,2025-01-27,8.0,179.69,22.46125,2026-11-29 20:17:00,8.0,Low Activity,Active,Family,45,Medium,Below-average playback activity
+SUB0374,20,Family,Portrait,USA,California,Los Angeles,2025-06-07,12.0,191.73,15.9775,2026-10-23 14:56:00,12.0,Low Activity,Active,Family,45,Medium,Below-average playback activity
+SUB0375,44,Basic,Still Life & Objects,UK,Scotland,Edinburgh,2026-01-05,0.0,0.0,0.0,,0.0,Inactive,Cancelled,Basic,100,High,Subscription is not active
+SUB0376,58,Basic,Architecture & Urban,USA,New York,New York City,2026-08-15,0.0,0.0,0.0,,0.0,Inactive,Active,Basic,90,High,No recorded playback activity
+SUB0377,42,Premium,Portrait,USA,New York,New York City,2025-10-12,34.0,519.47,15.278529411764707,2026-10-26 13:22:00,34.0,Moderately Active,Expired,Premium,100,High,Subscription is not active
+SUB0378,60,Premium,Nature & Landscape,Canada,Ontario,Toronto,2026-04-26,0.0,0.0,0.0,,0.0,Inactive,Cancelled,Premium,100,High,Subscription is not active
+SUB0379,53,Premium,Figurative & Genre,Canada,Quebec,Montreal,2026-08-06,0.0,0.0,0.0,,0.0,Inactive,Active,Premium,90,High,No recorded playback activity
+SUB0380,31,Premium,Other,UK,Scotland,Edinburgh,2025-10-23,0.0,0.0,0.0,,0.0,Inactive,Active,Premium,90,High,No recorded playback activity
+SUB0381,43,Premium,Historical & Religious,Canada,Quebec,Montreal,2025-12-11,0.0,0.0,0.0,,0.0,Inactive,Active,Premium,90,High,No recorded playback activity
+SUB0382,44,Premium,Figurative & Genre,Canada,British Columbia,Vancouver,2026-06-26,23.0,278.72,12.11826086956522,2026-11-23 17:27:00,23.0,Moderately Active,Active,Premium,15,Low,Healthy engagement
+SUB0383,56,Premium,Figurative & Genre,India,Tamil Nadu,Chennai,2026-03-14,8.0,122.27,15.28375,2026-11-23 20:44:00,8.0,Low Activity,Active,Premium,45,Medium,Below-average playback activity
+SUB0384,27,Family,Historical & Religious,India,Tamil Nadu,Chennai,2026-09-01,11.0,206.38,18.76181818181818,2026-11-25 18:39:00,11.0,Low Activity,Expired,Family,100,High,Subscription is not active
+SUB0385,25,Premium,Abstract & Symbolic,India,Tamil Nadu,Chennai,2025-04-25,29.0,358.22,12.35241379310345,2026-12-07 08:20:00,29.0,Moderately Active,Active,Premium,15,Low,Healthy engagement
+SUB0386,28,Family,Architecture & Urban,Australia,Victoria,Melbourne,2025-04-05,25.0,261.03000000000003,10.441200000000002,2026-11-17 20:49:00,25.0,Moderately Active,Expired,Family,100,High,Subscription is not active
+SUB0387,24,Family,Portrait,Canada,British Columbia,Vancouver,2026-11-08,6.0,76.78,12.796666666666667,2026-11-06 22:30:00,6.0,Low Activity,Active,Family,45,Medium,Below-average playback activity
+SUB0388,62,Family,Nature & Landscape,USA,Texas,Houston,2026-10-18,11.0,183.39,16.671818181818182,2026-12-11 09:17:00,11.0,Low Activity,Active,Family,45,Medium,Below-average playback activity
+SUB0389,64,Basic,Figurative & Genre,Australia,New South Wales,Sydney,2026-08-03,12.0,132.9,11.075000000000001,2026-11-29 20:09:00,12.0,Low Activity,Active,Basic,45,Medium,Below-average playback activity
+SUB0390,50,Family,Architecture & Urban,USA,California,Los Angeles,2026-04-23,18.0,302.0,16.77777777777778,2026-10-25 21:06:00,18.0,Moderately Active,Cancelled,Family,100,High,Subscription is not active
+SUB0391,60,Premium,Abstract & Symbolic,Canada,Ontario,Toronto,2025-06-14,35.0,461.9,13.197142857142856,2026-11-09 19:26:00,35.0,Moderately Active,Expired,Premium,100,High,Subscription is not active
+SUB0392,35,Family,Nature & Landscape,USA,Texas,Houston,2026-02-03,11.0,223.14,20.285454545454545,2026-10-17 20:33:00,11.0,Low Activity,Active,Family,45,Medium,Below-average playback activity
+SUB0393,41,Family,Portrait,USA,New York,New York City,2025-06-17,8.0,180.32,22.54,2026-12-01 21:17:00,8.0,Low Activity,Active,Family,45,Medium,Below-average playback activity
+SUB0394,58,Family,Other,UK,England,Manchester,2026-02-21,15.0,246.51,16.434,2026-12-11 07:05:00,15.0,Moderately Active,Active,Family,15,Low,Healthy engagement
+SUB0395,34,Basic,Nature & Landscape,USA,Texas,Houston,2025-05-08,14.0,155.88,11.134285714285713,2026-11-15 15:49:00,14.0,Low Activity,Active,Basic,45,Medium,Below-average playback activity
+SUB0396,19,Basic,Still Life & Objects,UK,Scotland,Edinburgh,2025-11-30,30.0,477.86,15.928666666666667,2026-11-21 19:17:00,30.0,Moderately Active,Active,Basic,15,Low,Healthy engagement
+SUB0397,58,Basic,Portrait,USA,New York,New York City,2026-11-10,21.0,403.7,19.223809523809525,2026-12-10 23:52:00,21.0,Moderately Active,Active,Basic,15,Low,Healthy engagement
+SUB0398,19,Basic,Historical & Religious,Canada,Ontario,Toronto,2025-09-09,12.0,217.27,18.105833333333333,2026-12-02 11:36:00,12.0,Low Activity,Active,Basic,45,Medium,Below-average playback activity
+SUB0399,35,Basic,Historical & Religious,Australia,Queensland,Brisbane,2026-02-08,26.0,346.82,13.339230769230769,2026-11-22 06:08:00,26.0,Moderately Active,Active,Basic,15,Low,Healthy engagement
+SUB0400,38,Basic,Architecture & Urban,Canada,British Columbia,Vancouver,2025-07-01,9.0,126.62,14.068888888888889,2026-12-12 17:06:00,9.0,Low Activity,Cancelled,Basic,100,High,Subscription is not active
+SUB0401,18,Basic,Nature & Landscape,Australia,Victoria,Melbourne,2026-08-08,11.0,128.70000000000002,11.700000000000001,2026-09-17 18:58:00,11.0,Low Activity,Active,Basic,45,Medium,Below-average playback activity
+SUB0402,42,Family,Nature & Landscape,UK,England,Manchester,2025-08-24,50.0,876.49,17.5298,2026-12-06 21:34:00,50.0,Highly Active,Active,Family,15,Low,Healthy engagement
+SUB0403,61,Basic,Portrait,USA,Texas,Houston,2026-06-09,19.0,282.99,14.89421052631579,2026-12-10 17:34:00,19.0,Moderately Active,Active,Basic,15,Low,Healthy engagement
+SUB0404,41,Basic,Historical & Religious,UK,Scotland,Edinburgh,2025-05-28,34.0,562.03,16.53029411764706,2026-11-30 05:28:00,33.0,Moderately Active,Active,Basic,15,Low,Healthy engagement
+SUB0405,59,Premium,Nature & Landscape,UK,Scotland,Edinburgh,2025-11-14,19.0,273.89,14.415263157894737,2026-11-02 10:15:00,19.0,Moderately Active,Active,Premium,15,Low,Healthy engagement
+SUB0406,25,Family,Architecture & Urban,Australia,Victoria,Melbourne,2026-08-20,13.0,162.75,12.51923076923077,2026-12-12 09:15:00,13.0,Low Activity,Cancelled,Family,100,High,Subscription is not active
+SUB0407,22,Family,Still Life & Objects,UK,England,London,2026-10-03,13.0,143.3,11.023076923076925,2026-11-13 18:30:00,13.0,Low Activity,Cancelled,Family,100,High,Subscription is not active
+SUB0408,40,Basic,Still Life & Objects,Australia,Victoria,Melbourne,2025-05-01,16.0,156.35999999999999,9.772499999999999,2026-12-10 08:58:00,16.0,Moderately Active,Cancelled,Basic,100,High,Subscription is not active
+SUB0409,23,Basic,Abstract & Symbolic,India,Karnataka,Bengaluru,2025-02-17,22.0,270.93,12.315,2026-11-02 17:38:00,22.0,Moderately Active,Active,Basic,15,Low,Healthy engagement
+SUB0410,37,Basic,Portrait,Australia,Queensland,Brisbane,2025-04-12,33.0,499.65000000000003,15.140909090909092,2026-12-06 17:35:00,33.0,Moderately Active,Expired,Basic,100,High,Subscription is not active
+SUB0411,60,Premium,Figurative & Genre,India,Telangana,Hyderabad,2026-01-29,12.0,170.98,14.248333333333333,2026-12-01 02:14:00,12.0,Low Activity,Active,Premium,45,Medium,Below-average playback activity
+SUB0412,24,Basic,Figurative & Genre,Australia,New South Wales,Sydney,2026-06-27,0.0,0.0,0.0,,0.0,Inactive,Cancelled,Basic,100,High,Subscription is not active
+SUB0413,36,Basic,Nature & Landscape,USA,New York,New York City,2025-12-26,17.0,250.97,14.762941176470589,2026-12-07 14:18:00,17.0,Moderately Active,Active,Basic,15,Low,Healthy engagement
+SUB0414,21,Premium,Other,India,Delhi,New Delhi,2025-04-13,44.0,559.09,12.70659090909091,2026-12-09 19:43:00,44.0,Highly Active,Active,Premium,15,Low,Healthy engagement
+SUB0415,45,Basic,Figurative & Genre,India,Tamil Nadu,Chennai,2026-03-30,0.0,0.0,0.0,,0.0,Inactive,Expired,Basic,100,High,Subscription is not active
+SUB0416,24,Basic,Nature & Landscape,Canada,Quebec,Montreal,2025-07-05,8.0,126.47,15.80875,2026-11-28 18:50:00,8.0,Low Activity,Active,Basic,45,Medium,Below-average playback activity
+SUB0417,44,Premium,Other,UK,England,Manchester,2026-10-01,0.0,0.0,0.0,,0.0,Inactive,Active,Premium,90,High,No recorded playback activity
+SUB0418,35,Basic,Still Life & Objects,Canada,Quebec,Montreal,2025-12-10,20.0,227.85999999999999,11.392999999999999,2026-11-13 18:18:00,20.0,Moderately Active,Cancelled,Basic,100,High,Subscription is not active
+SUB0419,37,Premium,Historical & Religious,India,Karnataka,Bengaluru,2025-10-01,13.0,197.57,15.197692307692307,2026-11-10 09:30:00,13.0,Low Activity,Active,Premium,45,Medium,Below-average playback activity
+SUB0420,51,Basic,Figurative & Genre,Canada,Ontario,Toronto,2026-02-28,41.0,531.43,12.96170731707317,2026-12-11 17:00:00,41.0,Highly Active,Active,Basic,15,Low,Healthy engagement
+SUB0421,24,Basic,Abstract & Symbolic,Australia,Victoria,Melbourne,2025-03-09,19.0,245.23,12.906842105263157,2026-11-23 18:14:00,18.0,Moderately Active,Cancelled,Basic,100,High,Subscription is not active
+SUB0422,57,Premium,Abstract & Symbolic,India,Delhi,New Delhi,2025-02-25,18.0,259.84,14.435555555555554,2026-12-05 17:44:00,18.0,Moderately Active,Active,Premium,15,Low,Healthy engagement
+SUB0423,25,Basic,Nature & Landscape,Australia,Queensland,Brisbane,2026-06-09,29.0,292.78000000000003,10.095862068965518,2026-11-17 23:09:00,29.0,Moderately Active,Active,Basic,15,Low,Healthy engagement
+SUB0424,60,Basic,Abstract & Symbolic,Australia,Queensland,Brisbane,2025-12-08,61.0,804.66,13.191147540983605,2026-12-03 17:24:00,59.0,Highly Active,Active,Basic,15,Low,Healthy engagement
+SUB0425,37,Premium,Architecture & Urban,India,Delhi,New Delhi,2026-05-02,41.0,672.54,16.40341463414634,2026-12-06 18:11:00,41.0,Highly Active,Active,Premium,15,Low,Healthy engagement
+SUB0426,48,Premium,Figurative & Genre,UK,Scotland,Edinburgh,2026-05-16,22.0,343.52,15.614545454545453,2026-10-16 18:35:00,22.0,Moderately Active,Cancelled,Premium,100,High,Subscription is not active
+SUB0427,36,Basic,Architecture & Urban,USA,California,Los Angeles,2025-11-13,25.0,317.8,12.712,2026-11-27 07:36:00,25.0,Moderately Active,Active,Basic,15,Low,Healthy engagement
+SUB0428,30,Basic,Historical & Religious,UK,England,Manchester,2026-09-09,11.0,203.45,18.495454545454546,2026-11-20 06:41:00,11.0,Low Activity,Active,Basic,45,Medium,Below-average playback activity
+SUB0429,62,Basic,Other,Canada,Quebec,Montreal,2026-02-12,14.0,219.3,15.664285714285715,2026-11-28 12:18:00,14.0,Low Activity,Active,Basic,45,Medium,Below-average playback activity
+SUB0430,24,Premium,Architecture & Urban,Canada,British Columbia,Vancouver,2025-05-22,13.0,193.2,14.86153846153846,2026-12-02 22:29:00,13.0,Low Activity,Expired,Premium,100,High,Subscription is not active
+SUB0431,42,Premium,Abstract & Symbolic,Australia,Queensland,Brisbane,2025-05-03,17.0,193.36,11.374117647058824,2026-12-05 22:51:00,17.0,Moderately Active,Active,Premium,15,Low,Healthy engagement
+SUB0432,24,Basic,Abstract & Symbolic,UK,Scotland,Edinburgh,2026-09-24,40.0,506.2,12.655,2026-12-12 20:37:00,40.0,Highly Active,Active,Basic,15,Low,Healthy engagement
+SUB0433,43,Family,Other,Australia,Victoria,Melbourne,2025-04-03,15.0,246.25,16.416666666666668,2026-11-25 19:17:00,15.0,Moderately Active,Active,Family,15,Low,Healthy engagement
+SUB0434,64,Basic,Other,India,Maharashtra,Mumbai,2026-03-06,11.0,189.26,17.205454545454543,2026-11-29 16:12:00,11.0,Low Activity,Active,Basic,45,Medium,Below-average playback activity
+SUB0435,46,Premium,Figurative & Genre,India,Tamil Nadu,Chennai,2025-05-09,13.0,145.48,11.19076923076923,2026-11-14 15:59:00,13.0,Low Activity,Active,Premium,45,Medium,Below-average playback activity
+SUB0436,59,Basic,Other,Australia,New South Wales,Sydney,2025-05-11,0.0,0.0,0.0,,0.0,Inactive,Cancelled,Basic,100,High,Subscription is not active
+SUB0437,49,Basic,Figurative & Genre,UK,Scotland,Edinburgh,2026-02-14,42.0,670.71,15.969285714285714,2026-12-09 23:29:00,42.0,Highly Active,Active,Basic,15,Low,Healthy engagement
+SUB0438,33,Basic,Figurative & Genre,Canada,Quebec,Montreal,2026-11-30,37.0,529.6,14.313513513513515,2026-12-01 22:39:00,37.0,Moderately Active,Expired,Basic,100,High,Subscription is not active
+SUB0439,32,Basic,Portrait,Canada,Quebec,Montreal,2026-03-24,10.0,103.44,10.344,2026-12-02 18:19:00,10.0,Low Activity,Active,Basic,45,Medium,Below-average playback activity
+SUB0440,19,Family,Abstract & Symbolic,UK,England,London,2026-01-30,15.0,170.31,11.354000000000001,2026-11-23 21:09:00,15.0,Moderately Active,Active,Family,15,Low,Healthy engagement
+SUB0441,30,Premium,Nature & Landscape,USA,California,Los Angeles,2025-10-17,0.0,0.0,0.0,,0.0,Inactive,Active,Premium,90,High,No recorded playback activity
+SUB0442,55,Premium,Architecture & Urban,USA,New York,New York City,2026-07-05,7.0,122.24000000000001,17.462857142857143,2026-09-22 18:22:00,7.0,Low Activity,Active,Premium,45,Medium,Below-average playback activity
+SUB0443,60,Basic,Other,USA,Texas,Houston,2025-08-24,34.0,413.19,12.15264705882353,2026-12-10 19:41:00,34.0,Moderately Active,Active,Basic,15,Low,Healthy engagement
+SUB0444,56,Premium,Abstract & Symbolic,USA,Texas,Houston,2025-03-20,12.0,126.86,10.571666666666667,2026-12-01 18:02:00,12.0,Low Activity,Active,Premium,45,Medium,Below-average playback activity
+SUB0445,59,Premium,Portrait,Canada,Ontario,Toronto,2025-01-15,37.0,469.89,12.699729729729729,2026-12-09 19:31:00,37.0,Moderately Active,Active,Premium,15,Low,Healthy engagement
+SUB0446,30,Basic,Portrait,Australia,Victoria,Melbourne,2025-01-31,0.0,0.0,0.0,,0.0,Inactive,Active,Basic,90,High,No recorded playback activity
+SUB0447,37,Premium,Nature & Landscape,USA,California,Los Angeles,2026-04-17,12.0,180.21,15.0175,2026-12-07 09:29:00,12.0,Low Activity,Expired,Premium,100,High,Subscription is not active
+SUB0448,60,Basic,Architecture & Urban,UK,England,London,2026-08-21,37.0,497.33,13.44135135135135,2026-11-30 20:29:00,37.0,Moderately Active,Active,Basic,15,Low,Healthy engagement
+SUB0449,62,Family,Architecture & Urban,Canada,British Columbia,Vancouver,2025-12-10,42.0,529.66,12.61095238095238,2026-11-26 23:28:00,42.0,Highly Active,Active,Family,15,Low,Healthy engagement
+SUB0450,61,Basic,Architecture & Urban,Canada,Quebec,Montreal,2025-01-24,21.0,313.44,14.925714285714285,2026-11-21 11:33:00,21.0,Moderately Active,Expired,Basic,100,High,Subscription is not active
+SUB0451,50,Basic,Historical & Religious,UK,Scotland,Edinburgh,2026-11-17,47.0,778.7,16.56808510638298,2026-12-06 17:16:00,46.0,Highly Active,Cancelled,Basic,100,High,Subscription is not active
+SUB0452,30,Basic,Nature & Landscape,Canada,Quebec,Montreal,2025-08-15,29.0,340.21,11.731379310344828,2026-11-16 20:02:00,29.0,Moderately Active,Active,Basic,15,Low,Healthy engagement
+SUB0453,59,Premium,Other,Canada,Quebec,Montreal,2025-08-14,0.0,0.0,0.0,,0.0,Inactive,Cancelled,Premium,100,High,Subscription is not active
+SUB0454,23,Premium,Abstract & Symbolic,India,Tamil Nadu,Chennai,2025-04-29,0.0,0.0,0.0,,0.0,Inactive,Active,Premium,90,High,No recorded playback activity
+SUB0455,32,Premium,Historical & Religious,UK,England,Manchester,2026-05-07,49.0,809.98,16.530204081632654,2026-12-06 09:13:00,49.0,Highly Active,Active,Premium,15,Low,Healthy engagement
+SUB0456,24,Basic,Architecture & Urban,Canada,Quebec,Montreal,2026-07-07,0.0,0.0,0.0,,0.0,Inactive,Active,Basic,90,High,No recorded playback activity
+SUB0457,60,Basic,Portrait,India,Tamil Nadu,Chennai,2025-12-04,46.0,609.76,13.255652173913044,2026-11-28 09:17:00,45.0,Highly Active,Active,Basic,15,Low,Healthy engagement
+SUB0458,39,Family,Architecture & Urban,USA,California,Los Angeles,2025-06-15,0.0,0.0,0.0,,0.0,Inactive,Cancelled,Family,100,High,Subscription is not active
+SUB0459,45,Basic,Figurative & Genre,Australia,Victoria,Melbourne,2026-08-23,27.0,426.69,15.803333333333333,2026-11-22 13:37:00,27.0,Moderately Active,Active,Basic,15,Low,Healthy engagement
+SUB0460,57,Premium,Nature & Landscape,India,Maharashtra,Mumbai,2026-07-27,0.0,0.0,0.0,,0.0,Inactive,Active,Premium,90,High,No recorded playback activity
+SUB0461,31,Basic,Nature & Landscape,Australia,New South Wales,Sydney,2026-06-04,16.0,196.2,12.2625,2026-11-17 17:14:00,16.0,Moderately Active,Cancelled,Basic,100,High,Subscription is not active
+SUB0462,54,Premium,Figurative & Genre,India,Telangana,Hyderabad,2025-03-24,33.0,394.69,11.96030303030303,2026-12-08 20:45:00,32.0,Moderately Active,Active,Premium,15,Low,Healthy engagement
+SUB0463,44,Family,Figurative & Genre,USA,California,Los Angeles,2025-08-14,11.0,96.15,8.740909090909092,2026-11-21 14:05:00,11.0,Low Activity,Expired,Family,100,High,Subscription is not active
+SUB0464,19,Premium,Historical & Religious,USA,California,Los Angeles,2025-11-13,26.0,388.9,14.957692307692307,2026-11-27 16:13:00,26.0,Moderately Active,Expired,Premium,100,High,Subscription is not active
+SUB0465,29,Premium,Portrait,Canada,British Columbia,Vancouver,2026-10-28,42.0,520.42,12.39095238095238,2026-12-06 13:51:00,42.0,Highly Active,Active,Premium,15,Low,Healthy engagement
+SUB0466,37,Basic,Still Life & Objects,Australia,Queensland,Brisbane,2026-02-11,14.0,143.79,10.270714285714286,2026-11-21 20:08:00,14.0,Low Activity,Active,Basic,45,Medium,Below-average playback activity
+SUB0467,41,Premium,Figurative & Genre,India,Tamil Nadu,Chennai,2025-11-21,28.0,377.23,13.4725,2026-12-12 05:04:00,28.0,Moderately Active,Active,Premium,15,Low,Healthy engagement
+SUB0468,59,Basic,Figurative & Genre,USA,New York,New York City,2025-07-25,17.0,170.82,10.048235294117646,2026-12-07 17:59:00,17.0,Moderately Active,Active,Basic,15,Low,Healthy engagement
+SUB0469,20,Basic,Figurative & Genre,India,Karnataka,Bengaluru,2025-05-27,17.0,163.57999999999998,9.62235294117647,2026-10-29 19:28:00,17.0,Moderately Active,Active,Basic,15,Low,Healthy engagement
+SUB0470,40,Premium,Nature & Landscape,Canada,British Columbia,Vancouver,2026-07-21,12.0,173.28,14.44,2026-12-11 09:20:00,12.0,Low Activity,Active,Premium,45,Medium,Below-average playback activity
+SUB0471,61,Premium,Historical & Religious,Australia,Victoria,Melbourne,2026-04-12,14.0,238.21,17.015,2026-12-03 19:41:00,14.0,Low Activity,Cancelled,Premium,100,High,Subscription is not active
+SUB0472,43,Basic,Portrait,USA,New York,New York City,2025-08-31,44.0,553.87,12.587954545454545,2026-11-26 20:48:00,44.0,Highly Active,Cancelled,Basic,100,High,Subscription is not active
+SUB0473,32,Premium,Other,UK,England,Manchester,2025-07-05,16.0,152.6,9.5375,2026-11-25 09:19:00,16.0,Moderately Active,Cancelled,Premium,100,High,Subscription is not active
+SUB0474,44,Premium,Still Life & Objects,India,Maharashtra,Mumbai,2025-06-25,0.0,0.0,0.0,,0.0,Inactive,Cancelled,Premium,100,High,Subscription is not active
+SUB0475,29,Premium,Other,Australia,New South Wales,Sydney,2025-01-22,17.0,238.36,14.021176470588236,2026-12-01 23:50:00,17.0,Moderately Active,Active,Premium,15,Low,Healthy engagement
+SUB0476,26,Premium,Abstract & Symbolic,Canada,Ontario,Toronto,2026-01-14,23.0,378.46,16.454782608695652,2026-11-23 00:12:00,23.0,Moderately Active,Cancelled,Premium,100,High,Subscription is not active
+SUB0477,51,Premium,Portrait,UK,England,Manchester,2025-04-19,39.0,498.91,12.792564102564103,2026-11-26 21:26:00,39.0,Moderately Active,Active,Premium,15,Low,Healthy engagement
+SUB0478,51,Basic,Nature & Landscape,UK,Scotland,Edinburgh,2026-05-01,40.0,586.9,14.6725,2026-12-07 10:50:00,40.0,Highly Active,Active,Basic,15,Low,Healthy engagement
+SUB0479,42,Premium,Still Life & Objects,UK,Scotland,Edinburgh,2026-05-16,8.0,153.25,19.15625,2026-11-26 11:34:00,8.0,Low Activity,Expired,Premium,100,High,Subscription is not active
+SUB0480,60,Premium,Historical & Religious,USA,California,Los Angeles,2025-11-18,45.0,709.46,15.765777777777778,2026-12-12 13:20:00,45.0,Highly Active,Active,Premium,15,Low,Healthy engagement
+SUB0481,37,Basic,Still Life & Objects,USA,California,Los Angeles,2026-08-23,14.0,169.42,12.10142857142857,2026-12-04 20:38:00,14.0,Low Activity,Active,Basic,45,Medium,Below-average playback activity
+SUB0482,54,Premium,Nature & Landscape,Canada,British Columbia,Vancouver,2025-12-12,34.0,401.43,11.806764705882353,2026-12-02 13:52:00,34.0,Moderately Active,Cancelled,Premium,100,High,Subscription is not active
+SUB0483,32,Basic,Figurative & Genre,Canada,Quebec,Montreal,2025-06-19,0.0,0.0,0.0,,0.0,Inactive,Active,Basic,90,High,No recorded playback activity
+SUB0484,42,Premium,Historical & Religious,Canada,Quebec,Montreal,2025-01-11,56.0,753.95,13.463392857142859,2026-12-06 19:31:00,55.0,Highly Active,Active,Premium,15,Low,Healthy engagement
+SUB0485,60,Premium,Still Life & Objects,India,Delhi,New Delhi,2026-03-12,16.0,261.0,16.3125,2026-12-04 19:05:00,16.0,Moderately Active,Active,Premium,15,Low,Healthy engagement
+SUB0486,38,Basic,Nature & Landscape,Canada,Quebec,Montreal,2026-01-20,12.0,242.68,20.223333333333333,2026-12-03 22:28:00,12.0,Low Activity,Active,Basic,45,Medium,Below-average playback activity
+SUB0487,41,Premium,Other,USA,New York,New York City,2025-06-02,0.0,0.0,0.0,,0.0,Inactive,Expired,Premium,100,High,Subscription is not active
+SUB0488,41,Basic,Still Life & Objects,UK,Scotland,Edinburgh,2025-05-03,34.0,498.33,14.656764705882352,2026-11-29 11:17:00,34.0,Moderately Active,Active,Basic,15,Low,Healthy engagement
+SUB0489,56,Basic,Nature & Landscape,India,Karnataka,Bengaluru,2025-02-27,52.0,697.37,13.410961538461539,2026-12-09 21:23:00,52.0,Highly Active,Expired,Basic,100,High,Subscription is not active
+SUB0490,55,Family,Nature & Landscape,UK,England,Manchester,2025-12-28,28.0,369.77,13.206071428571429,2026-10-30 18:21:00,28.0,Moderately Active,Cancelled,Family,100,High,Subscription is not active
+SUB0491,37,Family,Still Life & Objects,UK,England,London,2025-10-26,11.0,146.1,13.281818181818181,2026-12-10 12:29:00,11.0,Low Activity,Active,Family,45,Medium,Below-average playback activity
+SUB0492,54,Basic,Abstract & Symbolic,Australia,Queensland,Brisbane,2025-04-22,10.0,119.87,11.987,2026-12-08 20:15:00,10.0,Low Activity,Active,Basic,45,Medium,Below-average playback activity
+SUB0493,62,Premium,Architecture & Urban,Canada,Ontario,Toronto,2025-02-24,34.0,525.31,15.450294117647058,2026-12-08 22:36:00,34.0,Moderately Active,Active,Premium,15,Low,Healthy engagement
+SUB0494,45,Basic,Other,Australia,Queensland,Brisbane,2026-05-22,0.0,0.0,0.0,,0.0,Inactive,Active,Basic,90,High,No recorded playback activity
+SUB0495,36,Family,Abstract & Symbolic,USA,Texas,Houston,2026-11-30,13.0,261.88,20.144615384615385,2026-12-05 10:53:00,13.0,Low Activity,Cancelled,Family,100,High,Subscription is not active
+SUB0496,20,Basic,Nature & Landscape,India,Maharashtra,Mumbai,2026-06-14,45.0,564.1,12.535555555555556,2026-12-10 12:27:00,45.0,Highly Active,Active,Basic,15,Low,Healthy engagement
+SUB0497,42,Basic,Figurative & Genre,UK,England,London,2026-01-16,30.0,531.52,17.717333333333332,2026-11-26 08:18:00,30.0,Moderately Active,Cancelled,Basic,100,High,Subscription is not active
+SUB0498,51,Premium,Figurative & Genre,India,Telangana,Hyderabad,2026-08-23,10.0,145.76,14.575999999999999,2026-11-29 17:11:00,10.0,Low Activity,Active,Premium,45,Medium,Below-average playback activity
+SUB0499,38,Basic,Figurative & Genre,USA,Texas,Houston,2025-08-31,13.0,176.77,13.59769230769231,2026-12-12 12:08:00,13.0,Low Activity,Active,Basic,45,Medium,Below-average playback activity
+SUB0500,26,Basic,Historical & Religious,India,Delhi,New Delhi,2026-10-07,21.0,257.47,12.260476190476192,2026-12-05 22:22:00,21.0,Moderately Active,Active,Basic,15,Low,Healthy engagement
+SUB0501,59,Family,Figurative & Genre,India,Maharashtra,Mumbai,2026-02-03,21.0,228.51,10.881428571428572,2026-12-07 13:30:00,21.0,Moderately Active,Active,Family,15,Low,Healthy engagement
+SUB0502,64,Premium,Portrait,India,Maharashtra,Mumbai,2025-03-20,12.0,160.74,13.395000000000001,2026-12-03 18:23:00,12.0,Low Activity,Expired,Premium,100,High,Subscription is not active
+SUB0503,18,Premium,Figurative & Genre,Canada,Ontario,Toronto,2025-11-13,13.0,217.67000000000002,16.743846153846157,2026-11-26 19:30:00,13.0,Low Activity,Active,Premium,45,Medium,Below-average playback activity
+SUB0504,27,Premium,Portrait,Canada,British Columbia,Vancouver,2026-10-03,44.0,501.76,11.403636363636364,2026-11-20 21:24:00,44.0,Highly Active,Expired,Premium,100,High,Subscription is not active
+SUB0505,43,Premium,Nature & Landscape,UK,England,Manchester,2026-06-20,10.0,144.79,14.479,2026-12-11 22:06:00,10.0,Low Activity,Expired,Premium,100,High,Subscription is not active
+SUB0506,28,Basic,Abstract & Symbolic,UK,England,Manchester,2025-04-07,49.0,731.77,14.934081632653061,2026-11-23 19:17:00,48.0,Highly Active,Active,Basic,15,Low,Healthy engagement
+SUB0507,48,Basic,Nature & Landscape,Australia,New South Wales,Sydney,2025-09-28,14.0,172.98,12.355714285714285,2026-11-18 18:38:00,14.0,Low Activity,Cancelled,Basic,100,High,Subscription is not active
+SUB0508,64,Family,Figurative & Genre,Australia,Victoria,Melbourne,2025-02-23,26.0,382.53,14.712692307692306,2026-12-06 13:23:00,26.0,Moderately Active,Expired,Family,100,High,Subscription is not active
+SUB0509,38,Premium,Historical & Religious,UK,England,London,2026-03-27,0.0,0.0,0.0,,0.0,Inactive,Active,Premium,90,High,No recorded playback activity
+SUB0510,60,Basic,Architecture & Urban,UK,England,London,2025-01-22,63.0,856.05,13.588095238095237,2026-12-11 12:13:00,63.0,Highly Active,Active,Basic,15,Low,Healthy engagement
+SUB0511,41,Basic,Other,Australia,Queensland,Brisbane,2026-07-12,15.0,169.83,11.322000000000001,2026-12-07 10:51:00,15.0,Moderately Active,Active,Basic,15,Low,Healthy engagement
+SUB0512,29,Premium,Portrait,Canada,Ontario,Toronto,2026-09-29,20.0,319.99,15.999500000000001,2026-12-05 19:29:00,20.0,Moderately Active,Cancelled,Premium,100,High,Subscription is not active
+SUB0513,58,Premium,Portrait,Australia,Queensland,Brisbane,2026-02-11,18.0,278.71999999999997,15.484444444444442,2026-12-12 18:41:00,18.0,Moderately Active,Active,Premium,15,Low,Healthy engagement
+SUB0514,21,Basic,Historical & Religious,Australia,Victoria,Melbourne,2026-06-06,14.0,161.63,11.545,2026-12-07 08:39:00,14.0,Low Activity,Cancelled,Basic,100,High,Subscription is not active
+SUB0515,38,Basic,Portrait,India,Delhi,New Delhi,2026-03-03,39.0,492.08,12.617435897435897,2026-12-12 19:56:00,39.0,Moderately Active,Active,Basic,15,Low,Healthy engagement
+SUB0516,52,Basic,Nature & Landscape,USA,California,Los Angeles,2025-10-16,32.0,560.53,17.5165625,2026-11-23 10:28:00,32.0,Moderately Active,Cancelled,Basic,100,High,Subscription is not active
+SUB0517,19,Premium,Portrait,Australia,Victoria,Melbourne,2026-03-09,30.0,458.75,15.291666666666666,2026-11-29 17:33:00,30.0,Moderately Active,Active,Premium,15,Low,Healthy engagement
+SUB0518,30,Basic,Portrait,Australia,Queensland,Brisbane,2025-09-20,36.0,426.12,11.836666666666666,2026-12-03 03:15:00,36.0,Moderately Active,Cancelled,Basic,100,High,Subscription is not active
+SUB0519,27,Basic,Abstract & Symbolic,India,Maharashtra,Mumbai,2025-12-11,11.0,144.13,13.102727272727272,2026-11-05 20:51:00,11.0,Low Activity,Active,Basic,45,Medium,Below-average playback activity
+SUB0520,45,Basic,Abstract & Symbolic,Australia,Queensland,Brisbane,2025-05-10,19.0,312.67,16.456315789473685,2026-09-24 22:07:00,19.0,Moderately Active,Active,Basic,15,Low,Healthy engagement
+SUB0521,46,Basic,Portrait,India,Tamil Nadu,Chennai,2026-05-06,12.0,158.43,13.2025,2026-11-18 17:24:00,12.0,Low Activity,Cancelled,Basic,100,High,Subscription is not active
+SUB0522,54,Basic,Portrait,USA,California,Los Angeles,2026-07-27,14.0,163.9,11.707142857142857,2026-10-02 23:48:00,14.0,Low Activity,Active,Basic,45,Medium,Below-average playback activity
+SUB0523,22,Family,Nature & Landscape,UK,Scotland,Edinburgh,2025-08-18,28.0,379.87,13.566785714285714,2026-12-07 17:36:00,28.0,Moderately Active,Active,Family,15,Low,Healthy engagement
+SUB0524,40,Family,Other,UK,England,London,2025-07-26,14.0,183.3,13.092857142857143,2026-12-09 21:15:00,14.0,Low Activity,Cancelled,Family,100,High,Subscription is not active
+SUB0525,47,Family,Architecture & Urban,Australia,Victoria,Melbourne,2026-08-24,9.0,73.16,8.128888888888888,2026-12-09 19:47:00,9.0,Low Activity,Active,Family,45,Medium,Below-average playback activity
+SUB0526,53,Basic,Architecture & Urban,UK,England,London,2025-11-16,22.0,320.01,14.54590909090909,2026-12-02 20:37:00,22.0,Moderately Active,Active,Basic,15,Low,Healthy engagement
+SUB0527,32,Premium,Historical & Religious,India,Karnataka,Bengaluru,2026-03-24,0.0,0.0,0.0,,0.0,Inactive,Active,Premium,90,High,No recorded playback activity
+SUB0528,37,Basic,Architecture & Urban,India,Maharashtra,Mumbai,2026-01-22,10.0,206.2,20.619999999999997,2026-10-22 22:09:00,10.0,Low Activity,Active,Basic,45,Medium,Below-average playback activity
+SUB0529,41,Premium,Abstract & Symbolic,UK,Scotland,Edinburgh,2025-07-10,34.0,403.07,11.855,2026-11-29 18:22:00,34.0,Moderately Active,Active,Premium,15,Low,Healthy engagement
+SUB0530,33,Basic,Portrait,UK,England,Manchester,2026-03-07,0.0,0.0,0.0,,0.0,Inactive,Active,Basic,90,High,No recorded playback activity
+SUB0531,51,Family,Nature & Landscape,Australia,Victoria,Melbourne,2025-09-06,29.0,337.07,11.623103448275861,2026-12-12 19:22:00,29.0,Moderately Active,Expired,Family,100,High,Subscription is not active
+SUB0532,20,Basic,Portrait,India,Telangana,Hyderabad,2026-11-30,35.0,454.84000000000003,12.995428571428572,2026-12-11 06:28:00,35.0,Moderately Active,Cancelled,Basic,100,High,Subscription is not active
+SUB0533,43,Family,Figurative & Genre,India,Tamil Nadu,Chennai,2025-06-17,17.0,122.52,7.207058823529412,2026-11-30 19:28:00,17.0,Moderately Active,Expired,Family,100,High,Subscription is not active
+SUB0534,62,Premium,Nature & Landscape,Australia,Victoria,Melbourne,2025-04-27,21.0,299.87,14.279523809523809,2026-11-04 09:00:00,21.0,Moderately Active,Expired,Premium,100,High,Subscription is not active
+SUB0535,49,Basic,Nature & Landscape,USA,New York,New York City,2025-10-02,13.0,206.71,15.900769230769232,2026-12-09 19:22:00,13.0,Low Activity,Active,Basic,45,Medium,Below-average playback activity
+SUB0536,26,Premium,Portrait,USA,New York,New York City,2025-01-21,17.0,264.86,15.58,2026-12-01 00:51:00,17.0,Moderately Active,Active,Premium,15,Low,Healthy engagement
+SUB0537,27,Basic,Still Life & Objects,UK,England,Manchester,2025-11-19,0.0,0.0,0.0,,0.0,Inactive,Active,Basic,90,High,No recorded playback activity
+SUB0538,26,Family,Historical & Religious,India,Telangana,Hyderabad,2025-11-12,28.0,357.18,12.756428571428572,2026-11-28 18:39:00,28.0,Moderately Active,Active,Family,15,Low,Healthy engagement
+SUB0539,29,Family,Architecture & Urban,UK,England,London,2025-08-12,33.0,622.05,18.849999999999998,2026-11-27 21:29:00,33.0,Moderately Active,Active,Family,15,Low,Healthy engagement
+SUB0540,55,Family,Portrait,Australia,Victoria,Melbourne,2025-11-18,27.0,470.62,17.43037037037037,2026-12-09 21:03:00,27.0,Moderately Active,Active,Family,15,Low,Healthy engagement
+SUB0541,47,Premium,Nature & Landscape,UK,Scotland,Edinburgh,2026-01-11,12.0,149.36,12.446666666666667,2026-11-02 19:03:00,12.0,Low Activity,Active,Premium,45,Medium,Below-average playback activity
+SUB0542,53,Family,Nature & Landscape,Australia,New South Wales,Sydney,2025-08-27,27.0,306.05,11.335185185185185,2026-11-18 19:12:00,27.0,Moderately Active,Active,Family,15,Low,Healthy engagement
+SUB0543,34,Family,Other,Australia,New South Wales,Sydney,2025-07-10,17.0,239.2,14.070588235294117,2026-12-10 19:28:00,17.0,Moderately Active,Active,Family,15,Low,Healthy engagement
+SUB0544,56,Basic,Historical & Religious,India,Telangana,Hyderabad,2025-01-16,14.0,212.25,15.160714285714286,2026-12-03 07:15:00,14.0,Low Activity,Active,Basic,45,Medium,Below-average playback activity
+SUB0545,30,Premium,Historical & Religious,USA,California,Los Angeles,2025-02-20,71.0,1055.72,14.869295774647888,2026-12-11 12:45:00,71.0,Highly Active,Active,Premium,15,Low,Healthy engagement
+SUB0546,57,Basic,Architecture & Urban,USA,Illinois,Chicago,2025-10-19,77.0,1065.35,13.835714285714285,2026-12-09 13:05:00,77.0,Highly Active,Active,Basic,15,Low,Healthy engagement
+SUB0547,31,Basic,Abstract & Symbolic,Australia,New South Wales,Sydney,2026-11-05,10.0,130.7,13.069999999999999,2026-10-12 10:51:00,10.0,Low Activity,Active,Basic,45,Medium,Below-average playback activity
+SUB0548,49,Basic,Abstract & Symbolic,Australia,Victoria,Melbourne,2026-04-18,12.0,122.16,10.18,2026-12-06 08:32:00,12.0,Low Activity,Active,Basic,45,Medium,Below-average playback activity
+SUB0549,49,Basic,Abstract & Symbolic,Canada,British Columbia,Vancouver,2026-08-25,13.0,182.56,14.043076923076923,2026-11-25 11:19:00,13.0,Low Activity,Expired,Basic,100,High,Subscription is not active
+SUB0550,38,Family,Architecture & Urban,UK,England,Manchester,2026-04-13,0.0,0.0,0.0,,0.0,Inactive,Active,Family,90,High,No recorded playback activity
+SUB0551,24,Family,Architecture & Urban,USA,California,Los Angeles,2026-09-07,11.0,117.35,10.668181818181818,2026-12-02 19:32:00,11.0,Low Activity,Cancelled,Family,100,High,Subscription is not active
+SUB0552,34,Premium,Still Life & Objects,UK,Scotland,Edinburgh,2025-08-18,15.0,243.44,16.229333333333333,2026-11-03 20:12:00,15.0,Moderately Active,Active,Premium,15,Low,Healthy engagement
+SUB0553,55,Premium,Figurative & Genre,Canada,Quebec,Montreal,2026-09-06,0.0,0.0,0.0,,0.0,Inactive,Active,Premium,90,High,No recorded playback activity
+SUB0554,49,Premium,Portrait,UK,England,London,2026-10-28,11.0,141.72,12.883636363636363,2026-12-08 06:39:00,11.0,Low Activity,Active,Premium,45,Medium,Below-average playback activity
+SUB0555,64,Basic,Architecture & Urban,India,Karnataka,Bengaluru,2026-05-16,37.0,390.31,10.548918918918918,2026-12-08 15:12:00,37.0,Moderately Active,Active,Basic,15,Low,Healthy engagement
+SUB0556,39,Premium,Abstract & Symbolic,Australia,Queensland,Brisbane,2026-11-04,11.0,188.3,17.11818181818182,2026-09-15 07:27:00,11.0,Low Activity,Active,Premium,45,Medium,Below-average playback activity
+SUB0557,37,Basic,Nature & Landscape,USA,New York,New York City,2025-05-22,0.0,0.0,0.0,,0.0,Inactive,Active,Basic,90,High,No recorded playback activity
+SUB0558,25,Premium,Still Life & Objects,UK,England,London,2026-03-15,29.0,288.06,9.933103448275862,2026-11-12 22:54:00,29.0,Moderately Active,Cancelled,Premium,100,High,Subscription is not active
+SUB0559,34,Family,Portrait,UK,England,London,2026-07-10,33.0,424.42,12.861212121212121,2026-12-04 23:50:00,33.0,Moderately Active,Active,Family,15,Low,Healthy engagement
+SUB0560,32,Basic,Nature & Landscape,India,Delhi,New Delhi,2025-05-23,17.0,279.52,16.44235294117647,2026-11-30 11:46:00,17.0,Moderately Active,Active,Basic,15,Low,Healthy engagement
+SUB0561,58,Basic,Portrait,India,Maharashtra,Mumbai,2025-12-29,26.0,378.5,14.557692307692308,2026-11-30 20:04:00,26.0,Moderately Active,Cancelled,Basic,100,High,Subscription is not active
+SUB0562,29,Basic,Still Life & Objects,Canada,Ontario,Toronto,2025-03-24,43.0,543.97,12.65046511627907,2026-12-10 21:12:00,42.0,Highly Active,Active,Basic,15,Low,Healthy engagement
+SUB0563,58,Premium,Other,Canada,Quebec,Montreal,2025-03-06,37.0,542.11,14.651621621621622,2026-12-02 22:09:00,37.0,Moderately Active,Active,Premium,15,Low,Healthy engagement
+SUB0564,38,Basic,Figurative & Genre,USA,California,Los Angeles,2026-07-03,0.0,0.0,0.0,,0.0,Inactive,Active,Basic,90,High,No recorded playback activity
+SUB0565,30,Basic,Portrait,Australia,Victoria,Melbourne,2026-08-20,24.0,386.16,16.09,2026-12-12 20:58:00,24.0,Moderately Active,Active,Basic,15,Low,Healthy engagement
+SUB0566,63,Basic,Nature & Landscape,India,Maharashtra,Mumbai,2025-02-02,26.0,367.3,14.126923076923077,2026-12-04 22:54:00,26.0,Moderately Active,Cancelled,Basic,100,High,Subscription is not active
+SUB0567,51,Family,Nature & Landscape,Canada,Quebec,Montreal,2026-07-23,12.0,166.13,13.844166666666666,2026-11-23 19:07:00,12.0,Low Activity,Active,Family,45,Medium,Below-average playback activity
+SUB0568,52,Premium,Nature & Landscape,Australia,Queensland,Brisbane,2026-08-18,30.0,411.17,13.705666666666668,2026-11-14 23:08:00,30.0,Moderately Active,Active,Premium,15,Low,Healthy engagement
+SUB0569,21,Family,Portrait,UK,England,Manchester,2025-07-04,26.0,332.81,12.800384615384615,2026-11-28 16:38:00,26.0,Moderately Active,Active,Family,15,Low,Healthy engagement
+SUB0570,18,Basic,Nature & Landscape,UK,Scotland,Edinburgh,2026-10-13,19.0,255.67000000000002,13.456315789473685,2026-12-03 11:18:00,19.0,Moderately Active,Active,Basic,15,Low,Healthy engagement
+SUB0571,49,Basic,Portrait,USA,California,Los Angeles,2025-07-18,0.0,0.0,0.0,,0.0,Inactive,Active,Basic,90,High,No recorded playback activity
+SUB0572,34,Premium,Architecture & Urban,India,Delhi,New Delhi,2026-10-13,15.0,216.57,14.437999999999999,2026-10-11 17:44:00,15.0,Moderately Active,Active,Premium,15,Low,Healthy engagement
+SUB0573,42,Premium,Nature & Landscape,UK,Scotland,Edinburgh,2026-03-05,0.0,0.0,0.0,,0.0,Inactive,Active,Premium,90,High,No recorded playback activity
+SUB0574,35,Premium,Portrait,UK,Scotland,Edinburgh,2025-04-26,23.0,266.15999999999997,11.572173913043477,2026-12-01 20:51:00,23.0,Moderately Active,Active,Premium,15,Low,Healthy engagement
+SUB0575,28,Premium,Figurative & Genre,India,Delhi,New Delhi,2026-02-21,34.0,439.65,12.930882352941175,2026-10-24 18:49:00,34.0,Moderately Active,Active,Premium,15,Low,Healthy engagement
+SUB0576,26,Family,Other,UK,England,Manchester,2025-02-14,0.0,0.0,0.0,,0.0,Inactive,Active,Family,90,High,No recorded playback activity
+SUB0577,33,Basic,Portrait,USA,Texas,Houston,2025-10-18,8.0,95.55,11.94375,2026-11-05 10:11:00,8.0,Low Activity,Active,Basic,45,Medium,Below-average playback activity
+SUB0578,20,Family,Figurative & Genre,Canada,British Columbia,Vancouver,2026-04-07,45.0,697.63,15.502888888888888,2026-12-07 11:47:00,45.0,Highly Active,Active,Family,15,Low,Healthy engagement
+SUB0579,43,Premium,Architecture & Urban,UK,Scotland,Edinburgh,2026-04-21,29.0,432.39,14.91,2026-11-15 22:23:00,28.0,Moderately Active,Expired,Premium,100,High,Subscription is not active
+SUB0580,38,Premium,Architecture & Urban,USA,California,Los Angeles,2025-01-24,7.0,84.71,12.10142857142857,2026-06-20 11:35:00,7.0,Low Activity,Active,Premium,45,Medium,Below-average playback activity
+SUB0581,26,Premium,Other,UK,England,Manchester,2025-08-18,17.0,336.44,19.790588235294116,2026-11-28 20:31:00,17.0,Moderately Active,Active,Premium,15,Low,Healthy engagement
+SUB0582,33,Premium,Portrait,Australia,Queensland,Brisbane,2025-12-05,16.0,214.84,13.4275,2026-11-20 10:44:00,16.0,Moderately Active,Active,Premium,15,Low,Healthy engagement
+SUB0583,18,Premium,Portrait,USA,Illinois,Chicago,2025-08-30,60.0,989.46,16.491,2026-12-05 17:28:00,60.0,Highly Active,Active,Premium,15,Low,Healthy engagement
+SUB0584,46,Premium,Historical & Religious,UK,England,London,2025-09-28,13.0,154.47,11.882307692307693,2026-12-07 07:21:00,13.0,Low Activity,Active,Premium,45,Medium,Below-average playback activity
+SUB0585,48,Premium,Architecture & Urban,UK,England,London,2026-08-18,28.0,237.57,8.484642857142857,2026-12-09 22:19:00,28.0,Moderately Active,Active,Premium,15,Low,Healthy engagement
+SUB0586,27,Family,Historical & Religious,USA,Illinois,Chicago,2025-10-02,14.0,230.1,16.435714285714287,2026-12-09 18:09:00,14.0,Low Activity,Active,Family,45,Medium,Below-average playback activity
+SUB0587,28,Basic,Nature & Landscape,Australia,Victoria,Melbourne,2026-06-09,11.0,150.3,13.663636363636364,2026-11-01 18:33:00,11.0,Low Activity,Active,Basic,45,Medium,Below-average playback activity
+SUB0588,59,Basic,Historical & Religious,UK,England,Manchester,2025-12-13,54.0,720.3199999999999,13.339259259259258,2026-12-09 07:06:00,54.0,Highly Active,Cancelled,Basic,100,High,Subscription is not active
+SUB0589,51,Basic,Still Life & Objects,Canada,British Columbia,Vancouver,2026-05-27,16.0,164.45,10.278125,2026-11-30 18:41:00,16.0,Moderately Active,Cancelled,Basic,100,High,Subscription is not active
+SUB0590,19,Family,Abstract & Symbolic,India,Karnataka,Bengaluru,2025-11-29,40.0,604.26,15.1065,2026-12-04 15:36:00,40.0,Highly Active,Active,Family,15,Low,Healthy engagement
+SUB0591,61,Premium,Portrait,UK,England,Manchester,2026-07-31,7.0,78.56,11.222857142857142,2026-10-31 05:35:00,7.0,Low Activity,Active,Premium,45,Medium,Below-average playback activity
+SUB0592,27,Basic,Nature & Landscape,UK,Scotland,Edinburgh,2025-10-05,38.0,440.49,11.591842105263158,2026-11-21 14:55:00,38.0,Moderately Active,Active,Basic,15,Low,Healthy engagement
+SUB0593,32,Basic,Figurative & Genre,UK,England,London,2025-12-08,36.0,468.75,13.020833333333334,2026-12-12 18:38:00,36.0,Moderately Active,Active,Basic,15,Low,Healthy engagement
+SUB0594,28,Family,Architecture & Urban,USA,New York,New York City,2025-02-06,34.0,447.74,13.168823529411766,2026-12-02 21:42:00,34.0,Moderately Active,Active,Family,15,Low,Healthy engagement
+SUB0595,27,Basic,Abstract & Symbolic,Australia,Victoria,Melbourne,2026-06-29,28.0,344.87,12.316785714285714,2026-11-22 17:30:00,28.0,Moderately Active,Active,Basic,15,Low,Healthy engagement
+SUB0596,54,Family,Architecture & Urban,Canada,Quebec,Montreal,2025-08-23,49.0,662.12,13.51265306122449,2026-11-28 06:46:00,49.0,Highly Active,Active,Family,15,Low,Healthy engagement
+SUB0597,31,Family,Portrait,USA,Illinois,Chicago,2025-10-04,19.0,330.91,17.416315789473686,2026-11-29 18:12:00,19.0,Moderately Active,Cancelled,Family,100,High,Subscription is not active
+SUB0598,30,Basic,Figurative & Genre,Australia,Victoria,Melbourne,2025-03-13,0.0,0.0,0.0,,0.0,Inactive,Active,Basic,90,High,No recorded playback activity
+SUB0599,64,Basic,Nature & Landscape,USA,Texas,Houston,2026-06-29,15.0,274.36,18.290666666666667,2026-11-17 16:29:00,15.0,Moderately Active,Active,Basic,15,Low,Healthy engagement
+SUB0600,20,Basic,Nature & Landscape,India,Karnataka,Bengaluru,2025-11-08,19.0,305.01,16.05315789473684,2026-12-06 14:09:00,19.0,Moderately Active,Active,Basic,15,Low,Healthy engagement
+SUB0601,36,Family,Nature & Landscape,USA,California,Los Angeles,2025-05-27,41.0,682.81,16.65390243902439,2026-11-29 18:55:00,41.0,Highly Active,Cancelled,Family,100,High,Subscription is not active
+SUB0602,57,Premium,Other,Canada,Quebec,Montreal,2026-06-18,0.0,0.0,0.0,,0.0,Inactive,Active,Premium,90,High,No recorded playback activity
+SUB0603,26,Basic,Portrait,UK,England,Manchester,2025-12-07,23.0,325.8,14.165217391304349,2026-11-27 10:35:00,23.0,Moderately Active,Active,Basic,15,Low,Healthy engagement
+SUB0604,34,Premium,Historical & Religious,India,Telangana,Hyderabad,2025-05-27,14.0,238.20000000000002,17.014285714285716,2026-09-27 23:42:00,14.0,Low Activity,Expired,Premium,100,High,Subscription is not active
+SUB0605,33,Basic,Architecture & Urban,Australia,Queensland,Brisbane,2025-04-21,69.0,875.93,12.694637681159419,2026-12-11 18:30:00,68.0,Highly Active,Cancelled,Basic,100,High,Subscription is not active
+SUB0606,21,Basic,Nature & Landscape,USA,New York,New York City,2026-01-22,12.0,109.7,9.141666666666667,2026-11-10 10:21:00,12.0,Low Activity,Active,Basic,45,Medium,Below-average playback activity
+SUB0607,28,Premium,Architecture & Urban,USA,New York,New York City,2025-06-09,32.0,441.77,13.8053125,2026-11-28 20:03:00,32.0,Moderately Active,Expired,Premium,100,High,Subscription is not active
+SUB0608,62,Premium,Portrait,Canada,Quebec,Montreal,2026-08-17,0.0,0.0,0.0,,0.0,Inactive,Active,Premium,90,High,No recorded playback activity
+SUB0609,60,Premium,Figurative & Genre,USA,New York,New York City,2025-09-10,0.0,0.0,0.0,,0.0,Inactive,Active,Premium,90,High,No recorded playback activity
+SUB0610,53,Premium,Abstract & Symbolic,Canada,Quebec,Montreal,2025-04-13,0.0,0.0,0.0,,0.0,Inactive,Active,Premium,90,High,No recorded playback activity
+SUB0611,40,Premium,Figurative & Genre,USA,Texas,Houston,2025-08-12,50.0,738.01,14.7602,2026-12-03 08:29:00,50.0,Highly Active,Cancelled,Premium,100,High,Subscription is not active
+SUB0612,39,Basic,Historical & Religious,Australia,Victoria,Melbourne,2025-11-01,27.0,328.13,12.152962962962963,2026-11-20 18:53:00,27.0,Moderately Active,Active,Basic,15,Low,Healthy engagement
+SUB0613,26,Family,Figurative & Genre,Canada,Quebec,Montreal,2026-11-11,23.0,316.31,13.752608695652174,2026-12-11 20:14:00,23.0,Moderately Active,Cancelled,Family,100,High,Subscription is not active
+SUB0614,21,Basic,Historical & Religious,India,Delhi,New Delhi,2025-10-27,11.0,132.85,12.077272727272726,2026-12-05 17:18:00,11.0,Low Activity,Active,Basic,45,Medium,Below-average playback activity
+SUB0615,52,Family,Figurative & Genre,USA,New York,New York City,2025-04-24,0.0,0.0,0.0,,0.0,Inactive,Active,Family,90,High,No recorded playback activity
+SUB0616,24,Premium,Historical & Religious,India,Maharashtra,Mumbai,2025-10-30,54.0,830.55,15.380555555555555,2026-12-08 17:04:00,54.0,Highly Active,Expired,Premium,100,High,Subscription is not active
+SUB0617,35,Family,Abstract & Symbolic,USA,Illinois,Chicago,2025-06-26,26.0,459.77,17.683461538461536,2026-12-09 21:54:00,26.0,Moderately Active,Expired,Family,100,High,Subscription is not active
+SUB0618,38,Premium,Figurative & Genre,Canada,British Columbia,Vancouver,2025-10-08,0.0,0.0,0.0,,0.0,Inactive,Active,Premium,90,High,No recorded playback activity
+SUB0619,45,Family,Figurative & Genre,USA,Illinois,Chicago,2025-11-06,23.0,249.44,10.845217391304347,2026-11-19 19:56:00,23.0,Moderately Active,Active,Family,15,Low,Healthy engagement
+SUB0620,44,Family,Still Life & Objects,India,Telangana,Hyderabad,2026-01-02,0.0,0.0,0.0,,0.0,Inactive,Active,Family,90,High,No recorded playback activity
+SUB0621,43,Premium,Nature & Landscape,Australia,Victoria,Melbourne,2026-02-17,28.0,460.4,16.442857142857143,2026-12-06 08:29:00,28.0,Moderately Active,Active,Premium,15,Low,Healthy engagement
+SUB0622,33,Basic,Nature & Landscape,India,Telangana,Hyderabad,2025-10-05,0.0,0.0,0.0,,0.0,Inactive,Expired,Basic,100,High,Subscription is not active
+SUB0623,64,Premium,Portrait,Canada,Quebec,Montreal,2026-11-12,0.0,0.0,0.0,,0.0,Inactive,Active,Premium,90,High,No recorded playback activity
+SUB0624,57,Basic,Nature & Landscape,UK,England,London,2026-09-23,0.0,0.0,0.0,,0.0,Inactive,Active,Basic,90,High,No recorded playback activity
+SUB0625,52,Family,Figurative & Genre,UK,England,Manchester,2025-07-26,13.0,156.2,12.015384615384615,2026-12-01 11:38:00,13.0,Low Activity,Active,Family,45,Medium,Below-average playback activity
+SUB0626,38,Premium,Nature & Landscape,UK,England,London,2026-03-09,0.0,0.0,0.0,,0.0,Inactive,Active,Premium,90,High,No recorded playback activity
+SUB0627,45,Premium,Still Life & Objects,Australia,New South Wales,Sydney,2025-01-25,29.0,398.46000000000004,13.740000000000002,2026-11-15 16:25:00,29.0,Moderately Active,Active,Premium,15,Low,Healthy engagement
+SUB0628,59,Basic,Abstract & Symbolic,USA,Illinois,Chicago,2026-07-05,21.0,248.62,11.83904761904762,2026-11-23 06:43:00,21.0,Moderately Active,Active,Basic,15,Low,Healthy engagement
+SUB0629,42,Family,Portrait,Australia,New South Wales,Sydney,2025-06-03,0.0,0.0,0.0,,0.0,Inactive,Active,Family,90,High,No recorded playback activity
+SUB0630,51,Basic,Abstract & Symbolic,Australia,Queensland,Brisbane,2025-03-10,6.0,125.41,20.901666666666667,2026-12-12 12:56:00,6.0,Low Activity,Active,Basic,45,Medium,Below-average playback activity
+SUB0631,45,Premium,Portrait,UK,England,London,2026-08-22,45.0,643.6,14.302222222222223,2026-12-12 22:01:00,45.0,Highly Active,Active,Premium,15,Low,Healthy engagement
+SUB0632,63,Family,Architecture & Urban,Australia,Victoria,Melbourne,2025-01-10,39.0,526.55,13.50128205128205,2026-12-11 15:35:00,38.0,Moderately Active,Cancelled,Family,100,High,Subscription is not active
+SUB0633,28,Premium,Still Life & Objects,Australia,New South Wales,Sydney,2025-09-15,31.0,471.64,15.214193548387096,2026-12-10 10:40:00,31.0,Moderately Active,Active,Premium,15,Low,Healthy engagement
+SUB0634,45,Basic,Nature & Landscape,USA,California,Los Angeles,2025-10-01,0.0,0.0,0.0,,0.0,Inactive,Cancelled,Basic,100,High,Subscription is not active
+SUB0635,19,Premium,Architecture & Urban,UK,Scotland,Edinburgh,2025-04-09,42.0,473.99,11.28547619047619,2026-11-27 07:02:00,42.0,Highly Active,Active,Premium,15,Low,Healthy engagement
+SUB0636,54,Basic,Figurative & Genre,India,Karnataka,Bengaluru,2025-07-31,14.0,175.48,12.534285714285714,2026-12-07 20:29:00,14.0,Low Activity,Active,Basic,45,Medium,Below-average playback activity
+SUB0637,37,Basic,Nature & Landscape,Canada,Ontario,Toronto,2026-03-13,32.0,420.51,13.1409375,2026-11-26 18:59:00,32.0,Moderately Active,Active,Basic,15,Low,Healthy engagement
+SUB0638,44,Premium,Figurative & Genre,UK,Scotland,Edinburgh,2025-09-16,0.0,0.0,0.0,,0.0,Inactive,Active,Premium,90,High,No recorded playback activity
+SUB0639,59,Premium,Still Life & Objects,USA,Texas,Houston,2026-06-22,10.0,214.54,21.454,2026-11-10 12:19:00,10.0,Low Activity,Active,Premium,45,Medium,Below-average playback activity
+SUB0640,62,Basic,Portrait,India,Maharashtra,Mumbai,2025-08-14,0.0,0.0,0.0,,0.0,Inactive,Cancelled,Basic,100,High,Subscription is not active
+SUB0641,26,Premium,Portrait,Australia,Victoria,Melbourne,2025-04-04,13.0,146.93,11.302307692307693,2026-12-12 21:24:00,13.0,Low Activity,Active,Premium,45,Medium,Below-average playback activity
+SUB0642,30,Basic,Historical & Religious,Canada,British Columbia,Vancouver,2026-03-15,10.0,101.06,10.106,2026-12-02 16:57:00,10.0,Low Activity,Active,Basic,45,Medium,Below-average playback activity
+SUB0643,26,Premium,Portrait,India,Delhi,New Delhi,2025-06-17,69.0,859.72,12.459710144927536,2026-11-29 18:44:00,69.0,Highly Active,Active,Premium,15,Low,Healthy engagement
+SUB0644,34,Premium,Architecture & Urban,Australia,Queensland,Brisbane,2026-08-18,37.0,502.8,13.58918918918919,2026-12-02 15:17:00,37.0,Moderately Active,Active,Premium,15,Low,Healthy engagement
+SUB0645,33,Basic,Historical & Religious,UK,Scotland,Edinburgh,2025-10-19,31.0,389.46,12.563225806451612,2026-12-03 07:03:00,31.0,Moderately Active,Active,Basic,15,Low,Healthy engagement
+SUB0646,55,Basic,Nature & Landscape,Australia,Victoria,Melbourne,2026-07-23,12.0,232.32999999999998,19.360833333333332,2026-11-14 14:01:00,12.0,Low Activity,Cancelled,Basic,100,High,Subscription is not active
+SUB0647,60,Basic,Architecture & Urban,Australia,New South Wales,Sydney,2025-12-11,20.0,300.36,15.018,2026-11-23 12:17:00,20.0,Moderately Active,Active,Basic,15,Low,Healthy engagement
+SUB0648,53,Family,Portrait,Australia,Queensland,Brisbane,2025-08-12,55.0,844.6,15.356363636363637,2026-12-12 13:16:00,54.0,Highly Active,Active,Family,15,Low,Healthy engagement
+SUB0649,23,Basic,Figurative & Genre,Australia,New South Wales,Sydney,2025-03-23,21.0,356.72,16.986666666666668,2026-12-08 04:05:00,21.0,Moderately Active,Expired,Basic,100,High,Subscription is not active
+SUB0650,30,Basic,Figurative & Genre,USA,Illinois,Chicago,2025-11-27,0.0,0.0,0.0,,0.0,Inactive,Expired,Basic,100,High,Subscription is not active
+SUB0651,60,Basic,Historical & Religious,Australia,Queensland,Brisbane,2026-07-24,46.0,619.73,13.472391304347827,2026-12-11 09:19:00,46.0,Highly Active,Active,Basic,15,Low,Healthy engagement
+SUB0652,55,Premium,Nature & Landscape,USA,California,Los Angeles,2025-05-03,13.0,207.87,15.99,2026-11-21 12:14:00,13.0,Low Activity,Active,Premium,45,Medium,Below-average playback activity
+SUB0653,55,Family,Portrait,USA,Texas,Houston,2026-09-07,12.0,199.6,16.633333333333333,2026-12-11 14:25:00,12.0,Low Activity,Expired,Family,100,High,Subscription is not active
+SUB0654,18,Basic,Architecture & Urban,USA,New York,New York City,2026-11-04,18.0,267.54,14.863333333333335,2026-10-22 20:36:00,18.0,Moderately Active,Active,Basic,15,Low,Healthy engagement
+SUB0655,25,Premium,Other,Australia,New South Wales,Sydney,2026-11-21,0.0,0.0,0.0,,0.0,Inactive,Active,Premium,90,High,No recorded playback activity
+SUB0656,61,Basic,Portrait,India,Maharashtra,Mumbai,2025-12-06,31.0,549.43,17.723548387096773,2026-12-09 18:29:00,31.0,Moderately Active,Active,Basic,15,Low,Healthy engagement
+SUB0657,51,Premium,Abstract & Symbolic,USA,New York,New York City,2026-08-19,0.0,0.0,0.0,,0.0,Inactive,Active,Premium,90,High,No recorded playback activity
+SUB0658,18,Basic,Nature & Landscape,UK,Scotland,Edinburgh,2025-02-11,9.0,184.51,20.50111111111111,2026-10-11 22:54:00,9.0,Low Activity,Active,Basic,45,Medium,Below-average playback activity
+SUB0659,60,Basic,Nature & Landscape,Australia,Queensland,Brisbane,2025-12-24,21.0,266.51,12.69095238095238,2026-10-22 17:20:00,21.0,Moderately Active,Active,Basic,15,Low,Healthy engagement
+SUB0660,46,Premium,Nature & Landscape,USA,California,Los Angeles,2025-07-09,12.0,134.86,11.238333333333335,2026-11-02 17:04:00,12.0,Low Activity,Active,Premium,45,Medium,Below-average playback activity
+SUB0661,52,Basic,Figurative & Genre,Australia,New South Wales,Sydney,2026-02-24,17.0,184.04,10.825882352941177,2026-11-20 01:10:00,17.0,Moderately Active,Cancelled,Basic,100,High,Subscription is not active
+SUB0662,47,Premium,Portrait,USA,California,Los Angeles,2026-06-25,17.0,263.15,15.479411764705882,2026-12-02 08:52:00,17.0,Moderately Active,Cancelled,Premium,100,High,Subscription is not active
+SUB0663,36,Premium,Historical & Religious,India,Tamil Nadu,Chennai,2026-01-21,35.0,464.09,13.259714285714285,2026-12-12 19:03:00,35.0,Moderately Active,Active,Premium,15,Low,Healthy engagement
+SUB0664,57,Premium,Still Life & Objects,India,Tamil Nadu,Chennai,2026-09-06,0.0,0.0,0.0,,0.0,Inactive,Active,Premium,90,High,No recorded playback activity
+SUB0665,30,Basic,Other,Australia,Victoria,Melbourne,2026-10-28,15.0,209.49,13.966000000000001,2026-11-14 15:35:00,15.0,Moderately Active,Active,Basic,15,Low,Healthy engagement
+SUB0666,34,Premium,Portrait,India,Telangana,Hyderabad,2025-09-04,0.0,0.0,0.0,,0.0,Inactive,Active,Premium,90,High,No recorded playback activity
+SUB0667,52,Basic,Still Life & Objects,USA,California,Los Angeles,2025-08-15,0.0,0.0,0.0,,0.0,Inactive,Active,Basic,90,High,No recorded playback activity
+SUB0668,55,Basic,Architecture & Urban,USA,Illinois,Chicago,2026-11-08,26.0,379.26,14.586923076923076,2026-10-30 11:58:00,26.0,Moderately Active,Cancelled,Basic,100,High,Subscription is not active
+SUB0669,35,Premium,Portrait,USA,California,Los Angeles,2025-03-04,14.0,146.1,10.435714285714285,2026-12-08 18:27:00,14.0,Low Activity,Expired,Premium,100,High,Subscription is not active
+SUB0670,54,Family,Abstract & Symbolic,UK,England,Manchester,2025-09-21,26.0,326.2,12.546153846153846,2026-12-03 20:34:00,26.0,Moderately Active,Active,Family,15,Low,Healthy engagement
+SUB0671,50,Premium,Figurative & Genre,UK,England,London,2026-03-26,13.0,249.76,19.212307692307693,2026-12-05 18:26:00,13.0,Low Activity,Active,Premium,45,Medium,Below-average playback activity
+SUB0672,53,Premium,Abstract & Symbolic,USA,Texas,Houston,2025-05-08,14.0,95.19,6.799285714285714,2026-12-02 23:51:00,14.0,Low Activity,Active,Premium,45,Medium,Below-average playback activity
+SUB0673,21,Premium,Other,UK,Scotland,Edinburgh,2026-09-06,0.0,0.0,0.0,,0.0,Inactive,Active,Premium,90,High,No recorded playback activity
+SUB0674,50,Premium,Nature & Landscape,Canada,Ontario,Toronto,2026-10-03,34.0,432.24,12.712941176470588,2026-11-22 10:32:00,34.0,Moderately Active,Active,Premium,15,Low,Healthy engagement
+SUB0675,49,Premium,Portrait,UK,England,Manchester,2025-09-18,37.0,364.57,9.853243243243243,2026-12-02 22:06:00,37.0,Moderately Active,Expired,Premium,100,High,Subscription is not active
+SUB0676,42,Family,Nature & Landscape,UK,England,London,2026-11-02,28.0,419.69,14.988928571428572,2026-12-01 16:20:00,28.0,Moderately Active,Active,Family,15,Low,Healthy engagement
+SUB0677,31,Family,Historical & Religious,UK,England,London,2026-01-04,12.0,103.24,8.603333333333333,2026-11-13 08:40:00,12.0,Low Activity,Active,Family,45,Medium,Below-average playback activity
+SUB0678,43,Family,Nature & Landscape,USA,New York,New York City,2025-06-03,71.0,1140.39,16.061830985915496,2026-12-11 06:41:00,71.0,Highly Active,Active,Family,15,Low,Healthy engagement
+SUB0679,62,Premium,Abstract & Symbolic,Australia,Victoria,Melbourne,2026-08-01,16.0,179.07,11.191875,2026-11-24 16:21:00,15.0,Moderately Active,Active,Premium,15,Low,Healthy engagement
+SUB0680,23,Basic,Abstract & Symbolic,India,Delhi,New Delhi,2025-08-23,55.0,715.5500000000001,13.010000000000002,2026-12-09 22:25:00,55.0,Highly Active,Expired,Basic,100,High,Subscription is not active
+SUB0681,43,Family,Nature & Landscape,Australia,Victoria,Melbourne,2026-11-16,37.0,517.74,13.992972972972973,2026-11-28 21:41:00,37.0,Moderately Active,Active,Family,15,Low,Healthy engagement
+SUB0682,29,Family,Portrait,Australia,New South Wales,Sydney,2025-08-24,20.0,223.96,11.198,2026-09-30 21:21:00,20.0,Moderately Active,Active,Family,15,Low,Healthy engagement
+SUB0683,27,Premium,Figurative & Genre,India,Maharashtra,Mumbai,2025-06-15,26.0,300.3,11.55,2026-11-13 12:11:00,26.0,Moderately Active,Active,Premium,15,Low,Healthy engagement
+SUB0684,20,Family,Figurative & Genre,India,Maharashtra,Mumbai,2025-04-17,32.0,420.81,13.1503125,2026-12-05 13:19:00,32.0,Moderately Active,Active,Family,15,Low,Healthy engagement
+SUB0685,32,Basic,Abstract & Symbolic,Canada,British Columbia,Vancouver,2025-10-30,35.0,430.87,12.310571428571428,2026-12-03 09:04:00,35.0,Moderately Active,Cancelled,Basic,100,High,Subscription is not active
+SUB0686,47,Basic,Architecture & Urban,India,Maharashtra,Mumbai,2026-10-18,36.0,413.93,11.498055555555556,2026-11-27 05:46:00,36.0,Moderately Active,Cancelled,Basic,100,High,Subscription is not active
+SUB0687,25,Family,Other,Australia,Victoria,Melbourne,2026-10-23,0.0,0.0,0.0,,0.0,Inactive,Cancelled,Family,100,High,Subscription is not active
+SUB0688,49,Premium,Other,Canada,Quebec,Montreal,2026-08-31,15.0,168.61,11.240666666666668,2026-12-10 08:39:00,15.0,Moderately Active,Cancelled,Premium,100,High,Subscription is not active
+SUB0689,35,Basic,Still Life & Objects,UK,England,Manchester,2025-03-12,0.0,0.0,0.0,,0.0,Inactive,Active,Basic,90,High,No recorded playback activity
+SUB0690,45,Basic,Architecture & Urban,Canada,Quebec,Montreal,2025-02-04,42.0,550.84,13.115238095238096,2026-12-04 17:29:00,42.0,Highly Active,Active,Basic,15,Low,Healthy engagement
+SUB0691,30,Family,Portrait,USA,Texas,Houston,2025-10-03,24.0,426.26,17.760833333333334,2026-12-03 09:52:00,24.0,Moderately Active,Active,Family,15,Low,Healthy engagement
+SUB0692,26,Premium,Nature & Landscape,Australia,Queensland,Brisbane,2026-08-02,14.0,254.43,18.173571428571428,2026-11-07 19:26:00,14.0,Low Activity,Active,Premium,45,Medium,Below-average playback activity
+SUB0693,41,Premium,Other,USA,California,Los Angeles,2026-09-22,30.0,331.79,11.059666666666667,2026-12-12 20:55:00,30.0,Moderately Active,Cancelled,Premium,100,High,Subscription is not active
+SUB0694,60,Basic,Nature & Landscape,India,Karnataka,Bengaluru,2026-05-26,12.0,152.45,12.704166666666666,2026-12-11 16:46:00,12.0,Low Activity,Active,Basic,45,Medium,Below-average playback activity
+SUB0695,52,Family,Figurative & Genre,UK,England,Manchester,2025-11-04,36.0,472.6,13.127777777777778,2026-11-24 14:27:00,36.0,Moderately Active,Active,Family,15,Low,Healthy engagement
+SUB0696,18,Basic,Portrait,Canada,Ontario,Toronto,2025-03-31,33.0,476.87,14.450606060606061,2026-12-02 15:56:00,33.0,Moderately Active,Cancelled,Basic,100,High,Subscription is not active
+SUB0697,44,Basic,Portrait,USA,California,Los Angeles,2026-05-29,0.0,0.0,0.0,,0.0,Inactive,Active,Basic,90,High,No recorded playback activity
+SUB0698,32,Family,Figurative & Genre,Australia,Queensland,Brisbane,2025-08-30,15.0,253.6,16.906666666666666,2026-11-08 23:39:00,15.0,Moderately Active,Cancelled,Family,100,High,Subscription is not active
+SUB0699,56,Premium,Architecture & Urban,UK,England,London,2025-09-13,0.0,0.0,0.0,,0.0,Inactive,Cancelled,Premium,100,High,Subscription is not active
+SUB0700,62,Premium,Historical & Religious,India,Maharashtra,Mumbai,2025-05-11,70.0,781.15,11.159285714285714,2026-12-09 20:55:00,69.0,Highly Active,Active,Premium,15,Low,Healthy engagement
+SUB0701,44,Premium,Nature & Landscape,UK,England,London,2026-04-05,29.0,352.77,12.16448275862069,2026-12-04 20:59:00,29.0,Moderately Active,Active,Premium,15,Low,Healthy engagement
+SUB0702,55,Family,Abstract & Symbolic,UK,Scotland,Edinburgh,2025-03-14,15.0,185.28,12.352,2026-12-02 19:59:00,15.0,Moderately Active,Active,Family,15,Low,Healthy engagement
+SUB0703,31,Premium,Figurative & Genre,Canada,British Columbia,Vancouver,2026-04-20,6.0,103.6,17.266666666666666,2026-10-22 08:58:00,6.0,Low Activity,Active,Premium,45,Medium,Below-average playback activity
+SUB0704,20,Basic,Other,USA,California,Los Angeles,2025-01-03,47.0,631.12,13.428085106382978,2026-11-26 06:01:00,47.0,Highly Active,Cancelled,Basic,100,High,Subscription is not active
+SUB0705,26,Premium,Historical & Religious,India,Telangana,Hyderabad,2025-08-31,0.0,0.0,0.0,,0.0,Inactive,Cancelled,Premium,100,High,Subscription is not active
+SUB0706,58,Basic,Historical & Religious,UK,England,Manchester,2025-05-03,0.0,0.0,0.0,,0.0,Inactive,Cancelled,Basic,100,High,Subscription is not active
+SUB0707,34,Family,Figurative & Genre,UK,England,London,2025-12-11,78.0,864.38,11.081794871794871,2026-12-07 21:23:00,78.0,Highly Active,Active,Family,15,Low,Healthy engagement
+SUB0708,32,Premium,Historical & Religious,Australia,Queensland,Brisbane,2026-05-18,0.0,0.0,0.0,,0.0,Inactive,Active,Premium,90,High,No recorded playback activity
+SUB0709,32,Premium,Portrait,Canada,Ontario,Toronto,2025-12-13,31.0,530.36,17.108387096774194,2026-12-03 20:56:00,31.0,Moderately Active,Expired,Premium,100,High,Subscription is not active
+SUB0710,22,Premium,Historical & Religious,India,Karnataka,Bengaluru,2025-08-29,41.0,503.95,12.291463414634146,2026-12-11 07:01:00,41.0,Highly Active,Active,Premium,15,Low,Healthy engagement
+SUB0711,49,Premium,Historical & Religious,Australia,New South Wales,Sydney,2026-02-20,0.0,0.0,0.0,,0.0,Inactive,Active,Premium,90,High,No recorded playback activity
+SUB0712,60,Family,Architecture & Urban,India,Karnataka,Bengaluru,2025-03-16,0.0,0.0,0.0,,0.0,Inactive,Cancelled,Family,100,High,Subscription is not active
+SUB0713,34,Family,Portrait,India,Maharashtra,Mumbai,2026-02-15,39.0,501.21999999999997,12.851794871794871,2026-11-16 16:08:00,39.0,Moderately Active,Cancelled,Family,100,High,Subscription is not active
+SUB0714,21,Basic,Historical & Religious,USA,Illinois,Chicago,2025-04-24,50.0,652.3199999999999,13.046399999999998,2026-11-14 21:16:00,50.0,Highly Active,Active,Basic,15,Low,Healthy engagement
+SUB0715,30,Basic,Portrait,Canada,Ontario,Toronto,2026-11-02,45.0,510.14,11.336444444444444,2026-11-08 19:24:00,44.0,Highly Active,Active,Basic,15,Low,Healthy engagement
+SUB0716,23,Basic,Nature & Landscape,USA,Texas,Houston,2025-08-07,14.0,175.94,12.567142857142857,2026-12-05 19:16:00,14.0,Low Activity,Active,Basic,45,Medium,Below-average playback activity
+SUB0717,48,Basic,Portrait,USA,New York,New York City,2025-06-28,32.0,417.71,13.0534375,2026-12-02 20:19:00,32.0,Moderately Active,Active,Basic,15,Low,Healthy engagement
+SUB0718,46,Premium,Nature & Landscape,Australia,New South Wales,Sydney,2025-06-29,17.0,220.28,12.957647058823529,2026-12-12 21:18:00,17.0,Moderately Active,Active,Premium,15,Low,Healthy engagement
+SUB0719,22,Premium,Figurative & Genre,Australia,Queensland,Brisbane,2026-01-28,0.0,0.0,0.0,,0.0,Inactive,Active,Premium,90,High,No recorded playback activity
+SUB0720,28,Premium,Architecture & Urban,Australia,Victoria,Melbourne,2026-05-17,58.0,846.52,14.595172413793103,2026-12-07 23:24:00,58.0,Highly Active,Active,Premium,15,Low,Healthy engagement
+SUB0721,38,Basic,Nature & Landscape,Australia,Queensland,Brisbane,2026-11-12,0.0,0.0,0.0,,0.0,Inactive,Active,Basic,90,High,No recorded playback activity
+SUB0722,31,Family,Other,Australia,Victoria,Melbourne,2025-04-22,27.0,351.74,13.027407407407408,2026-11-13 21:50:00,27.0,Moderately Active,Cancelled,Family,100,High,Subscription is not active
+SUB0723,44,Premium,Nature & Landscape,USA,Texas,Houston,2025-01-19,23.0,298.17,12.96391304347826,2026-11-30 11:46:00,23.0,Moderately Active,Cancelled,Premium,100,High,Subscription is not active
+SUB0724,39,Family,Portrait,UK,England,London,2025-07-03,37.0,522.12,14.11135135135135,2026-12-11 21:58:00,37.0,Moderately Active,Active,Family,15,Low,Healthy engagement
+SUB0725,63,Premium,Portrait,Canada,Ontario,Toronto,2026-03-14,0.0,0.0,0.0,,0.0,Inactive,Active,Premium,90,High,No recorded playback activity
+SUB0726,42,Basic,Architecture & Urban,USA,New York,New York City,2026-08-31,64.0,790.64,12.35375,2026-11-29 14:21:00,64.0,Highly Active,Active,Basic,15,Low,Healthy engagement
+SUB0727,41,Basic,Figurative & Genre,UK,England,London,2025-03-26,11.0,126.89,11.535454545454545,2026-10-16 19:42:00,11.0,Low Activity,Expired,Basic,100,High,Subscription is not active
+SUB0728,31,Premium,Other,Australia,Victoria,Melbourne,2025-10-28,30.0,306.08,10.202666666666666,2026-10-22 19:55:00,30.0,Moderately Active,Cancelled,Premium,100,High,Subscription is not active
+SUB0729,22,Basic,Nature & Landscape,USA,California,Los Angeles,2026-01-02,15.0,231.13,15.408666666666667,2026-12-01 20:37:00,15.0,Moderately Active,Expired,Basic,100,High,Subscription is not active
+SUB0730,46,Basic,Other,Australia,New South Wales,Sydney,2026-05-08,0.0,0.0,0.0,,0.0,Inactive,Active,Basic,90,High,No recorded playback activity
+SUB0731,27,Premium,Other,Australia,New South Wales,Sydney,2026-08-07,35.0,434.15,12.404285714285713,2026-12-08 11:38:00,35.0,Moderately Active,Active,Premium,15,Low,Healthy engagement
+SUB0732,26,Premium,Portrait,Australia,Victoria,Melbourne,2025-11-03,45.0,637.74,14.172,2026-12-10 10:01:00,45.0,Highly Active,Active,Premium,15,Low,Healthy engagement
+SUB0733,55,Premium,Other,Canada,Ontario,Toronto,2026-07-31,0.0,0.0,0.0,,0.0,Inactive,Active,Premium,90,High,No recorded playback activity
+SUB0734,64,Family,Other,Australia,Queensland,Brisbane,2026-05-26,43.0,658.72,15.319069767441862,2026-12-03 22:18:00,43.0,Highly Active,Expired,Family,100,High,Subscription is not active
+SUB0735,53,Premium,Portrait,UK,England,Manchester,2026-03-22,12.0,226.01999999999998,18.834999999999997,2026-11-29 18:02:00,12.0,Low Activity,Active,Premium,45,Medium,Below-average playback activity
+SUB0736,57,Premium,Portrait,Australia,Victoria,Melbourne,2026-11-18,17.0,207.75,12.220588235294118,2026-12-09 21:16:00,17.0,Moderately Active,Active,Premium,15,Low,Healthy engagement
+SUB0737,35,Premium,Portrait,USA,New York,New York City,2025-01-26,27.0,437.26,16.194814814814816,2026-12-01 17:56:00,27.0,Moderately Active,Cancelled,Premium,100,High,Subscription is not active
+SUB0738,52,Basic,Abstract & Symbolic,Australia,Victoria,Melbourne,2026-07-14,12.0,291.9,24.325,2026-11-04 07:44:00,12.0,Low Activity,Active,Basic,45,Medium,Below-average playback activity
+SUB0739,62,Basic,Figurative & Genre,Canada,Quebec,Montreal,2026-04-22,14.0,174.34,12.452857142857143,2026-10-28 21:51:00,14.0,Low Activity,Active,Basic,45,Medium,Below-average playback activity
+SUB0740,61,Premium,Architecture & Urban,Australia,Queensland,Brisbane,2026-06-29,17.0,194.32,11.430588235294117,2026-11-13 17:44:00,17.0,Moderately Active,Cancelled,Premium,100,High,Subscription is not active
+SUB0741,63,Premium,Abstract & Symbolic,USA,Illinois,Chicago,2026-01-31,0.0,0.0,0.0,,0.0,Inactive,Active,Premium,90,High,No recorded playback activity
+SUB0742,62,Premium,Still Life & Objects,India,Telangana,Hyderabad,2025-06-27,11.0,224.67000000000002,20.424545454545456,2026-12-12 17:43:00,11.0,Low Activity,Active,Premium,45,Medium,Below-average playback activity
+SUB0743,26,Basic,Figurative & Genre,Australia,Queensland,Brisbane,2026-06-05,18.0,224.1,12.45,2026-11-21 20:15:00,18.0,Moderately Active,Active,Basic,15,Low,Healthy engagement
+SUB0744,24,Family,Portrait,Australia,New South Wales,Sydney,2026-09-17,0.0,0.0,0.0,,0.0,Inactive,Active,Family,90,High,No recorded playback activity
+SUB0745,20,Family,Architecture & Urban,USA,Illinois,Chicago,2025-05-23,6.0,75.73,12.621666666666668,2026-08-30 21:21:00,6.0,Low Activity,Active,Family,45,Medium,Below-average playback activity
+SUB0746,35,Premium,Abstract & Symbolic,Australia,Victoria,Melbourne,2026-09-22,11.0,198.56,18.05090909090909,2026-10-12 22:36:00,11.0,Low Activity,Active,Premium,45,Medium,Below-average playback activity
+SUB0747,24,Basic,Figurative & Genre,Australia,New South Wales,Sydney,2025-01-23,37.0,641.87,17.347837837837837,2026-12-05 22:13:00,37.0,Moderately Active,Active,Basic,15,Low,Healthy engagement
+SUB0748,64,Basic,Nature & Landscape,Canada,Ontario,Toronto,2025-01-01,36.0,540.77,15.021388888888888,2026-12-03 21:28:00,36.0,Moderately Active,Active,Basic,15,Low,Healthy engagement
+SUB0749,36,Basic,Architecture & Urban,USA,Texas,Houston,2026-01-21,0.0,0.0,0.0,,0.0,Inactive,Active,Basic,90,High,No recorded playback activity
+SUB0750,33,Family,Nature & Landscape,Canada,Ontario,Toronto,2026-03-24,22.0,224.10999999999999,10.18681818181818,2026-11-30 17:21:00,22.0,Moderately Active,Active,Family,15,Low,Healthy engagement
+SUB0751,29,Basic,Architecture & Urban,Canada,British Columbia,Vancouver,2026-07-01,94.0,1375.73,14.635425531914894,2026-12-09 13:19:00,94.0,Highly Active,Expired,Basic,100,High,Subscription is not active
+SUB0752,42,Premium,Abstract & Symbolic,UK,Scotland,Edinburgh,2025-08-28,0.0,0.0,0.0,,0.0,Inactive,Expired,Premium,100,High,Subscription is not active
+SUB0753,29,Family,Portrait,India,Maharashtra,Mumbai,2026-10-31,11.0,132.04,12.003636363636362,2026-11-05 18:14:00,11.0,Low Activity,Active,Family,45,Medium,Below-average playback activity
+SUB0754,54,Premium,Historical & Religious,Australia,New South Wales,Sydney,2026-07-05,23.0,337.3,14.665217391304349,2026-12-04 16:39:00,23.0,Moderately Active,Active,Premium,15,Low,Healthy engagement
+SUB0755,47,Premium,Figurative & Genre,Australia,Queensland,Brisbane,2025-07-24,31.0,489.04,15.775483870967742,2026-11-09 18:29:00,31.0,Moderately Active,Active,Premium,15,Low,Healthy engagement
+SUB0756,60,Premium,Nature & Landscape,India,Delhi,New Delhi,2026-05-21,22.0,373.97,16.998636363636365,2026-12-12 22:41:00,22.0,Moderately Active,Active,Premium,15,Low,Healthy engagement
+SUB0757,57,Premium,Portrait,USA,Illinois,Chicago,2025-04-25,8.0,162.24,20.28,2026-10-27 04:52:00,8.0,Low Activity,Active,Premium,45,Medium,Below-average playback activity
+SUB0758,53,Basic,Figurative & Genre,India,Maharashtra,Mumbai,2026-02-01,15.0,189.29,12.619333333333334,2026-12-07 17:16:00,15.0,Moderately Active,Active,Basic,15,Low,Healthy engagement
+SUB0759,63,Basic,Nature & Landscape,Australia,Queensland,Brisbane,2026-01-05,15.0,200.16,13.344,2026-11-19 06:39:00,15.0,Moderately Active,Expired,Basic,100,High,Subscription is not active
+SUB0760,41,Family,Portrait,UK,England,London,2025-06-24,48.0,582.71,12.139791666666667,2026-12-09 23:06:00,48.0,Highly Active,Active,Family,15,Low,Healthy engagement
+SUB0761,46,Basic,Nature & Landscape,USA,Illinois,Chicago,2025-03-25,26.0,308.04,11.84769230769231,2026-12-04 07:31:00,26.0,Moderately Active,Expired,Basic,100,High,Subscription is not active
+SUB0762,29,Basic,Nature & Landscape,USA,Illinois,Chicago,2026-07-15,11.0,163.69,14.88090909090909,2026-11-12 09:39:00,11.0,Low Activity,Active,Basic,45,Medium,Below-average playback activity
+SUB0763,62,Family,Architecture & Urban,India,Telangana,Hyderabad,2026-11-19,28.0,422.08,15.074285714285713,2026-12-12 17:35:00,28.0,Moderately Active,Active,Family,15,Low,Healthy engagement
+SUB0764,25,Premium,Nature & Landscape,Canada,Quebec,Montreal,2025-08-22,57.0,890.85,15.628947368421054,2026-12-06 14:30:00,57.0,Highly Active,Active,Premium,15,Low,Healthy engagement
+SUB0765,33,Premium,Nature & Landscape,USA,Texas,Houston,2026-01-07,22.0,351.79,15.990454545454547,2026-12-11 16:06:00,22.0,Moderately Active,Active,Premium,15,Low,Healthy engagement
+SUB0766,23,Basic,Abstract & Symbolic,Australia,New South Wales,Sydney,2026-07-28,0.0,0.0,0.0,,0.0,Inactive,Active,Basic,90,High,No recorded playback activity
+SUB0767,60,Family,Portrait,UK,England,Manchester,2026-11-09,16.0,334.65,20.915625,2026-12-08 20:52:00,16.0,Moderately Active,Active,Family,15,Low,Healthy engagement
+SUB0768,19,Basic,Figurative & Genre,Canada,British Columbia,Vancouver,2025-06-25,32.0,434.96,13.5925,2026-11-22 08:41:00,32.0,Moderately Active,Active,Basic,15,Low,Healthy engagement
+SUB0769,41,Family,Figurative & Genre,USA,California,Los Angeles,2025-08-08,0.0,0.0,0.0,,0.0,Inactive,Cancelled,Family,100,High,Subscription is not active
+SUB0770,40,Premium,Other,Canada,British Columbia,Vancouver,2025-12-21,9.0,114.46000000000001,12.717777777777778,2026-12-04 14:53:00,9.0,Low Activity,Active,Premium,45,Medium,Below-average playback activity
+SUB0771,32,Basic,Abstract & Symbolic,India,Karnataka,Bengaluru,2026-04-18,0.0,0.0,0.0,,0.0,Inactive,Active,Basic,90,High,No recorded playback activity
+SUB0772,20,Basic,Other,UK,Scotland,Edinburgh,2026-04-09,5.0,155.20999999999998,31.041999999999994,2026-11-08 06:16:00,5.0,Low Activity,Active,Basic,45,Medium,Below-average playback activity
+SUB0773,35,Family,Historical & Religious,Canada,British Columbia,Vancouver,2026-05-20,31.0,335.90000000000003,10.835483870967742,2026-11-30 16:35:00,31.0,Moderately Active,Cancelled,Family,100,High,Subscription is not active
+SUB0774,40,Premium,Historical & Religious,USA,New York,New York City,2025-12-18,19.0,256.14,13.481052631578947,2026-10-21 09:14:00,19.0,Moderately Active,Active,Premium,15,Low,Healthy engagement
+SUB0775,64,Basic,Still Life & Objects,Australia,Victoria,Melbourne,2026-01-25,11.0,185.82,16.89272727272727,2026-11-21 18:06:00,11.0,Low Activity,Active,Basic,45,Medium,Below-average playback activity
+SUB0776,54,Basic,Portrait,Australia,Queensland,Brisbane,2026-09-06,93.0,1319.56,14.188817204301074,2026-12-05 18:22:00,93.0,Highly Active,Active,Basic,15,Low,Healthy engagement
+SUB0777,20,Basic,Historical & Religious,UK,England,Manchester,2026-05-26,0.0,0.0,0.0,,0.0,Inactive,Active,Basic,90,High,No recorded playback activity
+SUB0778,64,Basic,Architecture & Urban,India,Tamil Nadu,Chennai,2026-04-07,21.0,320.95,15.283333333333333,2026-12-06 16:34:00,21.0,Moderately Active,Active,Basic,15,Low,Healthy engagement
+SUB0779,41,Family,Historical & Religious,India,Delhi,New Delhi,2025-08-03,7.0,58.2,8.314285714285715,2026-11-03 16:21:00,7.0,Low Activity,Active,Family,45,Medium,Below-average playback activity
+SUB0780,23,Family,Other,Australia,New South Wales,Sydney,2026-09-13,25.0,370.87,14.8348,2026-12-08 19:29:00,25.0,Moderately Active,Active,Family,15,Low,Healthy engagement
+SUB0781,51,Premium,Nature & Landscape,USA,California,Los Angeles,2025-10-01,0.0,0.0,0.0,,0.0,Inactive,Active,Premium,90,High,No recorded playback activity
+SUB0782,35,Family,Nature & Landscape,India,Maharashtra,Mumbai,2025-10-14,11.0,185.66,16.87818181818182,2026-11-05 22:34:00,11.0,Low Activity,Active,Family,45,Medium,Below-average playback activity
+SUB0783,60,Basic,Other,USA,Texas,Houston,2026-05-07,9.0,139.81,15.534444444444444,2026-11-19 12:26:00,9.0,Low Activity,Active,Basic,45,Medium,Below-average playback activity
+SUB0784,36,Basic,Abstract & Symbolic,USA,California,Los Angeles,2026-03-20,16.0,233.3,14.58125,2026-11-29 09:34:00,16.0,Moderately Active,Active,Basic,15,Low,Healthy engagement
+SUB0785,43,Basic,Architecture & Urban,India,Karnataka,Bengaluru,2025-03-11,0.0,0.0,0.0,,0.0,Inactive,Cancelled,Basic,100,High,Subscription is not active
+SUB0786,63,Family,Nature & Landscape,Canada,British Columbia,Vancouver,2025-02-11,31.0,493.85,15.930645161290323,2026-11-12 09:20:00,30.0,Moderately Active,Active,Family,15,Low,Healthy engagement
+SUB0787,38,Premium,Historical & Religious,India,Tamil Nadu,Chennai,2026-05-01,0.0,0.0,0.0,,0.0,Inactive,Active,Premium,90,High,No recorded playback activity
+SUB0788,26,Family,Historical & Religious,USA,Illinois,Chicago,2026-06-26,0.0,0.0,0.0,,0.0,Inactive,Active,Family,90,High,No recorded playback activity
+SUB0789,22,Family,Figurative & Genre,UK,England,Manchester,2025-07-26,30.0,324.72,10.824000000000002,2026-12-10 20:50:00,30.0,Moderately Active,Active,Family,15,Low,Healthy engagement
+SUB0790,40,Family,Abstract & Symbolic,UK,England,Manchester,2025-06-20,15.0,189.73999999999998,12.649333333333333,2026-12-11 19:10:00,15.0,Moderately Active,Cancelled,Family,100,High,Subscription is not active
+SUB0791,51,Premium,Other,UK,Scotland,Edinburgh,2026-01-23,21.0,239.16,11.388571428571428,2026-12-03 21:00:00,21.0,Moderately Active,Active,Premium,15,Low,Healthy engagement
+SUB0792,56,Family,Still Life & Objects,USA,Illinois,Chicago,2025-08-02,38.0,458.61,12.068684210526316,2026-11-11 23:19:00,36.0,Moderately Active,Active,Family,15,Low,Healthy engagement
+SUB0793,33,Family,Figurative & Genre,Australia,Victoria,Melbourne,2026-03-29,34.0,404.2,11.888235294117647,2026-12-08 15:26:00,34.0,Moderately Active,Active,Family,15,Low,Healthy engagement
+SUB0794,19,Premium,Figurative & Genre,Australia,Queensland,Brisbane,2026-08-17,62.0,999.52,16.121290322580645,2026-12-12 12:43:00,62.0,Highly Active,Expired,Premium,100,High,Subscription is not active
+SUB0795,38,Premium,Figurative & Genre,Australia,Victoria,Melbourne,2025-09-26,24.0,291.03,12.126249999999999,2026-11-26 08:17:00,24.0,Moderately Active,Active,Premium,15,Low,Healthy engagement
+SUB0796,40,Premium,Nature & Landscape,UK,England,Manchester,2026-08-09,0.0,0.0,0.0,,0.0,Inactive,Expired,Premium,100,High,Subscription is not active
+SUB0797,31,Family,Nature & Landscape,Canada,Ontario,Toronto,2025-10-14,0.0,0.0,0.0,,0.0,Inactive,Active,Family,90,High,No recorded playback activity
+SUB0798,32,Basic,Portrait,Canada,Quebec,Montreal,2025-06-07,18.0,199.7,11.094444444444443,2026-11-27 23:35:00,18.0,Moderately Active,Active,Basic,15,Low,Healthy engagement
+SUB0799,53,Family,Other,Canada,Ontario,Toronto,2026-03-23,0.0,0.0,0.0,,0.0,Inactive,Active,Family,90,High,No recorded playback activity
+SUB0800,38,Premium,Other,USA,Illinois,Chicago,2025-01-26,27.0,434.95,16.109259259259257,2026-12-12 14:57:00,27.0,Moderately Active,Expired,Premium,100,High,Subscription is not active
+SUB0801,36,Premium,Nature & Landscape,USA,Illinois,Chicago,2025-05-26,28.0,377.5,13.482142857142858,2026-12-10 10:12:00,28.0,Moderately Active,Expired,Premium,100,High,Subscription is not active
+SUB0802,23,Premium,Other,India,Maharashtra,Mumbai,2026-07-15,18.0,282.12,15.673333333333334,2026-12-03 15:50:00,18.0,Moderately Active,Cancelled,Premium,100,High,Subscription is not active
+SUB0803,25,Premium,Abstract & Symbolic,Australia,Queensland,Brisbane,2025-07-11,26.0,297.15,11.428846153846154,2026-11-14 19:19:00,26.0,Moderately Active,Active,Premium,15,Low,Healthy engagement
+SUB0804,18,Basic,Figurative & Genre,Canada,Quebec,Montreal,2025-03-28,27.0,299.13,11.078888888888889,2026-11-13 18:10:00,27.0,Moderately Active,Cancelled,Basic,100,High,Subscription is not active
+SUB0805,20,Family,Nature & Landscape,Australia,Victoria,Melbourne,2025-02-05,55.0,796.82,14.487636363636364,2026-12-11 20:34:00,55.0,Highly Active,Active,Family,15,Low,Healthy engagement
+SUB0806,40,Family,Portrait,USA,Illinois,Chicago,2025-12-12,0.0,0.0,0.0,,0.0,Inactive,Active,Family,90,High,No recorded playback activity
+SUB0807,57,Family,Still Life & Objects,Canada,Quebec,Montreal,2025-12-18,16.0,210.03,13.126875,2026-09-28 06:46:00,15.0,Moderately Active,Active,Family,15,Low,Healthy engagement
+SUB0808,24,Premium,Portrait,USA,Illinois,Chicago,2025-02-26,28.0,363.33,12.976071428571428,2026-12-11 21:32:00,28.0,Moderately Active,Expired,Premium,100,High,Subscription is not active
+SUB0809,57,Basic,Figurative & Genre,Australia,Victoria,Melbourne,2025-08-11,0.0,0.0,0.0,,0.0,Inactive,Active,Basic,90,High,No recorded playback activity
+SUB0810,30,Premium,Portrait,Canada,Ontario,Toronto,2025-04-29,49.0,723.07,14.7565306122449,2026-12-06 23:36:00,49.0,Highly Active,Active,Premium,15,Low,Healthy engagement
+SUB0811,20,Basic,Architecture & Urban,UK,Scotland,Edinburgh,2025-07-31,12.0,120.11,10.009166666666667,2026-11-19 20:47:00,12.0,Low Activity,Active,Basic,45,Medium,Below-average playback activity
+SUB0812,38,Premium,Figurative & Genre,India,Telangana,Hyderabad,2025-03-14,30.0,460.04,15.334666666666667,2026-12-10 16:53:00,30.0,Moderately Active,Active,Premium,15,Low,Healthy engagement
+SUB0813,26,Basic,Nature & Landscape,UK,England,Manchester,2026-01-01,0.0,0.0,0.0,,0.0,Inactive,Active,Basic,90,High,No recorded playback activity
+SUB0814,48,Family,Still Life & Objects,Australia,New South Wales,Sydney,2025-03-10,10.0,159.59,15.959,2026-10-25 22:23:00,10.0,Low Activity,Active,Family,45,Medium,Below-average playback activity
+SUB0815,38,Premium,Nature & Landscape,Canada,Quebec,Montreal,2025-09-19,16.0,182.63,11.414375,2026-11-10 20:20:00,16.0,Moderately Active,Active,Premium,15,Low,Healthy engagement
+SUB0816,56,Premium,Figurative & Genre,India,Maharashtra,Mumbai,2025-11-03,0.0,0.0,0.0,,0.0,Inactive,Expired,Premium,100,High,Subscription is not active
+SUB0817,48,Premium,Figurative & Genre,UK,England,London,2026-09-09,34.0,569.0600000000001,16.737058823529413,2026-12-08 18:18:00,34.0,Moderately Active,Expired,Premium,100,High,Subscription is not active
+SUB0818,25,Basic,Portrait,India,Karnataka,Bengaluru,2026-05-04,14.0,202.21,14.44357142857143,2026-12-11 19:32:00,14.0,Low Activity,Active,Basic,45,Medium,Below-average playback activity
+SUB0819,47,Family,Abstract & Symbolic,Australia,Victoria,Melbourne,2026-11-22,22.0,335.34999999999997,15.243181818181817,2026-11-10 23:41:00,22.0,Moderately Active,Active,Family,15,Low,Healthy engagement
+SUB0820,18,Basic,Architecture & Urban,UK,Scotland,Edinburgh,2026-07-31,33.0,363.45,11.013636363636364,2026-11-28 19:17:00,33.0,Moderately Active,Active,Basic,15,Low,Healthy engagement
+SUB0821,27,Basic,Abstract & Symbolic,Australia,New South Wales,Sydney,2026-04-20,0.0,0.0,0.0,,0.0,Inactive,Active,Basic,90,High,No recorded playback activity
+SUB0822,37,Premium,Figurative & Genre,UK,Scotland,Edinburgh,2026-08-07,0.0,0.0,0.0,,0.0,Inactive,Active,Premium,90,High,No recorded playback activity
+SUB0823,51,Basic,Portrait,Canada,Ontario,Toronto,2025-05-20,28.0,461.9,16.49642857142857,2026-12-05 22:07:00,28.0,Moderately Active,Active,Basic,15,Low,Healthy engagement
+SUB0824,32,Basic,Nature & Landscape,India,Tamil Nadu,Chennai,2025-12-08,33.0,355.66,10.77757575757576,2026-12-02 07:59:00,33.0,Moderately Active,Active,Basic,15,Low,Healthy engagement
+SUB0825,53,Family,Nature & Landscape,Australia,Victoria,Melbourne,2025-06-25,26.0,444.79,17.107307692307693,2026-12-06 21:45:00,26.0,Moderately Active,Active,Family,15,Low,Healthy engagement
+SUB0826,32,Premium,Figurative & Genre,Australia,Queensland,Brisbane,2026-09-04,0.0,0.0,0.0,,0.0,Inactive,Active,Premium,90,High,No recorded playback activity
+SUB0827,48,Basic,Figurative & Genre,India,Maharashtra,Mumbai,2025-10-24,0.0,0.0,0.0,,0.0,Inactive,Active,Basic,90,High,No recorded playback activity
+SUB0828,58,Premium,Historical & Religious,USA,New York,New York City,2026-10-07,85.0,1158.06,13.624235294117646,2026-12-10 19:40:00,84.0,Highly Active,Active,Premium,15,Low,Healthy engagement
+SUB0829,33,Basic,Still Life & Objects,India,Maharashtra,Mumbai,2025-12-17,43.0,625.01,14.535116279069767,2026-12-09 16:21:00,43.0,Highly Active,Active,Basic,15,Low,Healthy engagement
+SUB0830,52,Family,Nature & Landscape,Australia,New South Wales,Sydney,2025-01-14,47.0,649.13,13.811276595744681,2026-11-28 17:22:00,47.0,Highly Active,Active,Family,15,Low,Healthy engagement
+SUB0831,43,Basic,Other,Canada,Quebec,Montreal,2025-03-28,19.0,255.9,13.468421052631578,2026-10-27 22:51:00,19.0,Moderately Active,Expired,Basic,100,High,Subscription is not active
+SUB0832,41,Family,Historical & Religious,UK,England,Manchester,2025-07-29,16.0,249.39,15.586875,2026-10-21 21:19:00,16.0,Moderately Active,Cancelled,Family,100,High,Subscription is not active
+SUB0833,34,Premium,Nature & Landscape,Canada,Quebec,Montreal,2025-06-11,30.0,432.34999999999997,14.411666666666665,2026-11-26 15:45:00,30.0,Moderately Active,Active,Premium,15,Low,Healthy engagement
+SUB0834,27,Basic,Abstract & Symbolic,India,Karnataka,Bengaluru,2025-08-16,62.0,812.59,13.106290322580646,2026-12-11 20:44:00,62.0,Highly Active,Active,Basic,15,Low,Healthy engagement
+SUB0835,50,Basic,Nature & Landscape,UK,Scotland,Edinburgh,2026-11-04,0.0,0.0,0.0,,0.0,Inactive,Active,Basic,90,High,No recorded playback activity
+SUB0836,35,Premium,Figurative & Genre,UK,England,Manchester,2026-04-30,0.0,0.0,0.0,,0.0,Inactive,Expired,Premium,100,High,Subscription is not active
+SUB0837,53,Premium,Figurative & Genre,Australia,Victoria,Melbourne,2026-06-04,45.0,662.37,14.719333333333333,2026-12-06 00:54:00,45.0,Highly Active,Active,Premium,15,Low,Healthy engagement
+SUB0838,59,Premium,Nature & Landscape,UK,England,London,2026-10-01,0.0,0.0,0.0,,0.0,Inactive,Active,Premium,90,High,No recorded playback activity
+SUB0839,21,Premium,Historical & Religious,India,Tamil Nadu,Chennai,2025-08-22,32.0,446.86,13.964375,2026-12-08 14:10:00,32.0,Moderately Active,Active,Premium,15,Low,Healthy engagement
+SUB0840,63,Basic,Historical & Religious,Canada,Quebec,Montreal,2025-01-12,39.0,594.9399999999999,15.254871794871793,2026-12-06 08:42:00,39.0,Moderately Active,Active,Basic,15,Low,Healthy engagement
+SUB0841,55,Basic,Other,UK,England,London,2026-03-11,36.0,614.6,17.072222222222223,2026-12-10 17:09:00,35.0,Moderately Active,Active,Basic,15,Low,Healthy engagement
+SUB0842,44,Basic,Architecture & Urban,USA,Texas,Houston,2026-02-09,31.0,415.49,13.402903225806451,2026-12-07 19:46:00,31.0,Moderately Active,Active,Basic,15,Low,Healthy engagement
+SUB0843,30,Basic,Nature & Landscape,India,Karnataka,Bengaluru,2026-04-26,22.0,306.52,13.932727272727272,2026-11-19 20:51:00,22.0,Moderately Active,Active,Basic,15,Low,Healthy engagement
+SUB0844,32,Family,Other,Canada,British Columbia,Vancouver,2025-06-28,13.0,144.23,11.094615384615384,2026-12-03 09:26:00,13.0,Low Activity,Active,Family,45,Medium,Below-average playback activity
+SUB0845,37,Premium,Other,UK,Scotland,Edinburgh,2026-03-01,25.0,384.45,15.378,2026-12-07 12:43:00,25.0,Moderately Active,Expired,Premium,100,High,Subscription is not active
+SUB0846,33,Premium,Portrait,USA,New York,New York City,2025-09-19,39.0,538.75,13.814102564102564,2026-11-27 17:35:00,39.0,Moderately Active,Cancelled,Premium,100,High,Subscription is not active
+SUB0847,37,Family,Architecture & Urban,USA,California,Los Angeles,2026-08-16,0.0,0.0,0.0,,0.0,Inactive,Active,Family,90,High,No recorded playback activity
+SUB0848,41,Premium,Historical & Religious,Australia,Victoria,Melbourne,2026-07-09,14.0,157.87,11.276428571428571,2026-11-14 22:18:00,14.0,Low Activity,Active,Premium,45,Medium,Below-average playback activity
+SUB0849,31,Family,Abstract & Symbolic,India,Telangana,Hyderabad,2026-08-08,25.0,346.11,13.8444,2026-12-02 20:15:00,25.0,Moderately Active,Expired,Family,100,High,Subscription is not active
+SUB0850,54,Premium,Nature & Landscape,Canada,British Columbia,Vancouver,2025-11-27,36.0,551.88,15.33,2026-12-07 17:26:00,36.0,Moderately Active,Active,Premium,15,Low,Healthy engagement
+SUB0851,60,Family,Other,Canada,British Columbia,Vancouver,2025-01-21,9.0,207.85,23.094444444444445,2026-11-18 21:59:00,9.0,Low Activity,Active,Family,45,Medium,Below-average playback activity
+SUB0852,48,Basic,Figurative & Genre,Canada,Ontario,Toronto,2026-06-06,0.0,0.0,0.0,,0.0,Inactive,Cancelled,Basic,100,High,Subscription is not active
+SUB0853,29,Premium,Nature & Landscape,Canada,Ontario,Toronto,2026-04-13,0.0,0.0,0.0,,0.0,Inactive,Active,Premium,90,High,No recorded playback activity
+SUB0854,34,Basic,Abstract & Symbolic,USA,Texas,Houston,2025-08-16,0.0,0.0,0.0,,0.0,Inactive,Cancelled,Basic,100,High,Subscription is not active
+SUB0855,42,Basic,Figurative & Genre,Canada,Ontario,Toronto,2025-01-18,10.0,101.38000000000001,10.138000000000002,2026-12-11 15:34:00,10.0,Low Activity,Active,Basic,45,Medium,Below-average playback activity
+SUB0856,64,Basic,Abstract & Symbolic,Australia,Victoria,Melbourne,2025-04-23,60.0,853.74,14.229000000000001,2026-12-08 12:18:00,60.0,Highly Active,Active,Basic,15,Low,Healthy engagement
+SUB0857,56,Premium,Figurative & Genre,UK,England,London,2025-08-18,39.0,569.53,14.603333333333333,2026-11-27 19:30:00,39.0,Moderately Active,Cancelled,Premium,100,High,Subscription is not active
+SUB0858,23,Basic,Historical & Religious,UK,Scotland,Edinburgh,2025-10-04,36.0,524.26,14.562777777777777,2026-12-07 11:30:00,36.0,Moderately Active,Active,Basic,15,Low,Healthy engagement
+SUB0859,57,Premium,Figurative & Genre,UK,Scotland,Edinburgh,2026-05-05,44.0,609.13,13.843863636363636,2026-11-13 15:37:00,44.0,Highly Active,Active,Premium,15,Low,Healthy engagement
+SUB0860,42,Basic,Nature & Landscape,USA,Illinois,Chicago,2025-02-25,16.0,237.76,14.86,2026-11-28 20:56:00,16.0,Moderately Active,Active,Basic,15,Low,Healthy engagement
+SUB0861,46,Premium,Other,UK,England,Manchester,2025-04-16,21.0,240.56,11.455238095238096,2026-12-09 07:22:00,21.0,Moderately Active,Active,Premium,15,Low,Healthy engagement
+SUB0862,33,Basic,Still Life & Objects,UK,Scotland,Edinburgh,2025-06-04,28.0,368.84999999999997,13.173214285714284,2026-12-04 21:20:00,28.0,Moderately Active,Expired,Basic,100,High,Subscription is not active
+SUB0863,53,Premium,Nature & Landscape,Australia,Victoria,Melbourne,2025-02-23,0.0,0.0,0.0,,0.0,Inactive,Cancelled,Premium,100,High,Subscription is not active
+SUB0864,27,Family,Figurative & Genre,Canada,Quebec,Montreal,2025-05-18,26.0,489.76,18.836923076923078,2026-12-12 19:33:00,26.0,Moderately Active,Active,Family,15,Low,Healthy engagement
+SUB0865,51,Basic,Figurative & Genre,Canada,Quebec,Montreal,2026-03-12,37.0,473.09000000000003,12.786216216216218,2026-11-11 22:30:00,37.0,Moderately Active,Active,Basic,15,Low,Healthy engagement
+SUB0866,63,Family,Nature & Landscape,India,Karnataka,Bengaluru,2026-04-29,21.0,371.33,17.682380952380953,2026-12-02 21:25:00,21.0,Moderately Active,Active,Family,15,Low,Healthy engagement
+SUB0867,27,Basic,Architecture & Urban,UK,Scotland,Edinburgh,2025-01-05,13.0,171.72,13.20923076923077,2026-11-18 20:23:00,13.0,Low Activity,Active,Basic,45,Medium,Below-average playback activity
+SUB0868,63,Basic,Still Life & Objects,Australia,New South Wales,Sydney,2026-08-17,29.0,431.34,14.873793103448275,2026-12-07 08:34:00,29.0,Moderately Active,Active,Basic,15,Low,Healthy engagement
+SUB0869,44,Family,Abstract & Symbolic,India,Telangana,Hyderabad,2026-10-18,17.0,150.31,8.841764705882353,2026-10-11 17:49:00,17.0,Moderately Active,Cancelled,Family,100,High,Subscription is not active
+SUB0870,30,Premium,Nature & Landscape,UK,England,London,2025-04-23,0.0,0.0,0.0,,0.0,Inactive,Cancelled,Premium,100,High,Subscription is not active
+SUB0871,55,Premium,Architecture & Urban,USA,Illinois,Chicago,2025-07-15,0.0,0.0,0.0,,0.0,Inactive,Expired,Premium,100,High,Subscription is not active
+SUB0872,37,Premium,Portrait,India,Karnataka,Bengaluru,2026-01-01,32.0,430.82,13.463125,2026-11-28 16:16:00,32.0,Moderately Active,Active,Premium,15,Low,Healthy engagement
+SUB0873,37,Premium,Portrait,USA,New York,New York City,2025-11-18,9.0,122.34,13.593333333333334,2026-10-25 16:42:00,9.0,Low Activity,Cancelled,Premium,100,High,Subscription is not active
+SUB0874,24,Family,Portrait,Canada,Ontario,Toronto,2026-01-12,36.0,494.81,13.744722222222222,2026-12-01 20:09:00,36.0,Moderately Active,Active,Family,15,Low,Healthy engagement
+SUB0875,21,Family,Portrait,Australia,New South Wales,Sydney,2026-03-20,0.0,0.0,0.0,,0.0,Inactive,Active,Family,90,High,No recorded playback activity
+SUB0876,61,Basic,Other,Australia,New South Wales,Sydney,2026-01-29,9.0,95.63,10.625555555555556,2026-09-21 20:12:00,9.0,Low Activity,Active,Basic,45,Medium,Below-average playback activity
+SUB0877,22,Basic,Portrait,Canada,British Columbia,Vancouver,2025-10-26,9.0,98.9,10.988888888888889,2026-10-03 18:23:00,9.0,Low Activity,Active,Basic,45,Medium,Below-average playback activity
+SUB0878,43,Basic,Nature & Landscape,USA,New York,New York City,2026-07-07,0.0,0.0,0.0,,0.0,Inactive,Expired,Basic,100,High,Subscription is not active
+SUB0879,58,Family,Still Life & Objects,UK,England,Manchester,2025-08-06,0.0,0.0,0.0,,0.0,Inactive,Expired,Family,100,High,Subscription is not active
+SUB0880,36,Premium,Abstract & Symbolic,UK,Scotland,Edinburgh,2026-01-08,11.0,85.28,7.752727272727273,2026-09-05 07:38:00,11.0,Low Activity,Active,Premium,45,Medium,Below-average playback activity
+SUB0881,64,Premium,Figurative & Genre,Canada,British Columbia,Vancouver,2025-09-19,15.0,200.93,13.395333333333333,2026-10-22 20:59:00,15.0,Moderately Active,Active,Premium,15,Low,Healthy engagement
+SUB0882,52,Premium,Portrait,UK,Scotland,Edinburgh,2025-05-25,55.0,648.89,11.798,2026-12-09 18:20:00,55.0,Highly Active,Active,Premium,15,Low,Healthy engagement
+SUB0883,25,Basic,Figurative & Genre,UK,Scotland,Edinburgh,2026-03-28,17.0,212.10999999999999,12.477058823529411,2026-11-16 11:15:00,17.0,Moderately Active,Active,Basic,15,Low,Healthy engagement
+SUB0884,24,Family,Portrait,USA,Illinois,Chicago,2025-03-09,0.0,0.0,0.0,,0.0,Inactive,Active,Family,90,High,No recorded playback activity
+SUB0885,43,Premium,Other,USA,Texas,Houston,2025-07-10,20.0,285.98,14.299000000000001,2026-12-06 16:45:00,20.0,Moderately Active,Active,Premium,15,Low,Healthy engagement
+SUB0886,38,Basic,Figurative & Genre,Canada,Quebec,Montreal,2026-08-10,0.0,0.0,0.0,,0.0,Inactive,Active,Basic,90,High,No recorded playback activity
+SUB0887,62,Basic,Portrait,India,Maharashtra,Mumbai,2026-07-14,19.0,230.85,12.15,2026-11-28 21:43:00,19.0,Moderately Active,Active,Basic,15,Low,Healthy engagement
+SUB0888,57,Basic,Nature & Landscape,USA,New York,New York City,2026-03-16,36.0,506.56,14.071111111111112,2026-12-03 16:55:00,35.0,Moderately Active,Cancelled,Basic,100,High,Subscription is not active
+SUB0889,18,Premium,Nature & Landscape,Canada,British Columbia,Vancouver,2025-04-20,47.0,667.92,14.211063829787234,2026-11-24 10:34:00,47.0,Highly Active,Active,Premium,15,Low,Healthy engagement
+SUB0890,29,Family,Historical & Religious,UK,England,Manchester,2026-08-13,0.0,0.0,0.0,,0.0,Inactive,Active,Family,90,High,No recorded playback activity
+SUB0891,32,Basic,Figurative & Genre,India,Delhi,New Delhi,2026-10-26,16.0,170.16,10.635,2026-12-05 08:49:00,16.0,Moderately Active,Expired,Basic,100,High,Subscription is not active
+SUB0892,49,Basic,Nature & Landscape,India,Telangana,Hyderabad,2025-03-09,0.0,0.0,0.0,,0.0,Inactive,Active,Basic,90,High,No recorded playback activity
+SUB0893,43,Premium,Architecture & Urban,Canada,Ontario,Toronto,2025-07-14,11.0,235.94,21.44909090909091,2026-11-22 08:48:00,11.0,Low Activity,Active,Premium,45,Medium,Below-average playback activity
+SUB0894,25,Basic,Figurative & Genre,Canada,Quebec,Montreal,2026-09-04,9.0,138.58,15.39777777777778,2026-08-23 21:05:00,9.0,Low Activity,Active,Basic,45,Medium,Below-average playback activity
+SUB0895,45,Basic,Historical & Religious,UK,England,Manchester,2025-04-12,14.0,193.07999999999998,13.79142857142857,2026-11-17 07:33:00,14.0,Low Activity,Expired,Basic,100,High,Subscription is not active
+SUB0896,50,Premium,Nature & Landscape,India,Karnataka,Bengaluru,2026-10-14,45.0,595.79,13.239777777777777,2026-11-22 20:54:00,45.0,Highly Active,Active,Premium,15,Low,Healthy engagement
+SUB0897,48,Basic,Historical & Religious,India,Karnataka,Bengaluru,2025-05-23,15.0,203.19,13.546,2026-12-05 01:53:00,15.0,Moderately Active,Active,Basic,15,Low,Healthy engagement
+SUB0898,34,Premium,Figurative & Genre,UK,England,Manchester,2025-06-28,27.0,306.97,11.36925925925926,2026-11-20 20:56:00,27.0,Moderately Active,Active,Premium,15,Low,Healthy engagement
+SUB0899,58,Basic,Other,Canada,Quebec,Montreal,2026-04-18,26.0,365.6,14.061538461538463,2026-11-26 05:22:00,26.0,Moderately Active,Active,Basic,15,Low,Healthy engagement
+SUB0900,21,Premium,Architecture & Urban,Australia,New South Wales,Sydney,2025-06-06,0.0,0.0,0.0,,0.0,Inactive,Cancelled,Premium,100,High,Subscription is not active
+SUB0901,51,Basic,Portrait,USA,California,Los Angeles,2025-12-18,19.0,214.12,11.269473684210526,2026-11-25 12:04:00,19.0,Moderately Active,Active,Basic,15,Low,Healthy engagement
+SUB0902,37,Premium,Figurative & Genre,UK,England,London,2025-10-18,35.0,378.68,10.819428571428572,2026-12-12 18:44:00,34.0,Moderately Active,Cancelled,Premium,100,High,Subscription is not active
+SUB0903,36,Basic,Other,Australia,Victoria,Melbourne,2025-12-30,12.0,120.17999999999999,10.014999999999999,2026-11-24 12:55:00,12.0,Low Activity,Active,Basic,45,Medium,Below-average playback activity
+SUB0904,46,Premium,Architecture & Urban,Canada,Quebec,Montreal,2026-09-15,43.0,562.16,13.073488372093022,2026-12-12 18:55:00,43.0,Highly Active,Active,Premium,15,Low,Healthy engagement
+SUB0905,20,Basic,Architecture & Urban,UK,England,London,2025-07-07,24.0,318.86,13.285833333333334,2026-11-26 06:09:00,23.0,Moderately Active,Expired,Basic,100,High,Subscription is not active
+SUB0906,57,Premium,Abstract & Symbolic,USA,Illinois,Chicago,2026-05-13,0.0,0.0,0.0,,0.0,Inactive,Cancelled,Premium,100,High,Subscription is not active
+SUB0907,53,Premium,Still Life & Objects,UK,England,Manchester,2025-11-11,12.0,153.24,12.770000000000001,2026-11-23 22:51:00,12.0,Low Activity,Active,Premium,45,Medium,Below-average playback activity
+SUB0908,50,Premium,Architecture & Urban,Australia,Queensland,Brisbane,2026-02-25,33.0,439.48,13.317575757575758,2026-12-07 19:24:00,33.0,Moderately Active,Active,Premium,15,Low,Healthy engagement
+SUB0909,31,Basic,Nature & Landscape,Australia,Queensland,Brisbane,2026-10-27,13.0,223.2,17.16923076923077,2026-11-19 20:17:00,13.0,Low Activity,Active,Basic,45,Medium,Below-average playback activity
+SUB0910,20,Basic,Other,UK,Scotland,Edinburgh,2026-05-04,29.0,423.89,14.616896551724137,2026-12-08 09:46:00,29.0,Moderately Active,Active,Basic,15,Low,Healthy engagement
+SUB0911,50,Basic,Still Life & Objects,Canada,Quebec,Montreal,2026-08-01,36.0,452.56,12.571111111111112,2026-11-26 18:30:00,36.0,Moderately Active,Expired,Basic,100,High,Subscription is not active
+SUB0912,46,Family,Nature & Landscape,India,Tamil Nadu,Chennai,2025-07-16,10.0,118.96000000000001,11.896,2026-10-21 17:53:00,10.0,Low Activity,Active,Family,45,Medium,Below-average playback activity
+SUB0913,43,Basic,Other,UK,Scotland,Edinburgh,2025-03-23,7.0,110.88999999999999,15.841428571428569,2026-12-11 19:10:00,7.0,Low Activity,Active,Basic,45,Medium,Below-average playback activity
+SUB0914,62,Family,Portrait,UK,Scotland,Edinburgh,2025-08-01,58.0,850.68,14.666896551724138,2026-12-04 18:34:00,58.0,Highly Active,Expired,Family,100,High,Subscription is not active
+SUB0915,63,Basic,Abstract & Symbolic,Canada,Quebec,Montreal,2025-12-31,22.0,276.07,12.548636363636364,2026-12-02 22:52:00,22.0,Moderately Active,Active,Basic,15,Low,Healthy engagement
+SUB0916,64,Premium,Historical & Religious,India,Tamil Nadu,Chennai,2025-12-05,10.0,197.75,19.775,2026-12-06 02:54:00,10.0,Low Activity,Cancelled,Premium,100,High,Subscription is not active
+SUB0917,21,Premium,Figurative & Genre,UK,England,London,2026-07-30,17.0,212.42000000000002,12.49529411764706,2026-11-16 09:35:00,17.0,Moderately Active,Expired,Premium,100,High,Subscription is not active
+SUB0918,40,Basic,Portrait,UK,Scotland,Edinburgh,2025-02-16,59.0,768.73,13.029322033898305,2026-12-04 14:00:00,59.0,Highly Active,Active,Basic,15,Low,Healthy engagement
+SUB0919,61,Basic,Abstract & Symbolic,USA,California,Los Angeles,2026-03-19,14.0,143.15,10.225,2026-12-08 17:01:00,14.0,Low Activity,Active,Basic,45,Medium,Below-average playback activity
+SUB0920,40,Family,Nature & Landscape,UK,England,London,2025-06-13,0.0,0.0,0.0,,0.0,Inactive,Cancelled,Family,100,High,Subscription is not active
+SUB0921,63,Premium,Architecture & Urban,Australia,New South Wales,Sydney,2026-03-19,11.0,128.64,11.694545454545453,2026-12-04 16:16:00,11.0,Low Activity,Active,Premium,45,Medium,Below-average playback activity
+SUB0922,30,Basic,Portrait,Canada,British Columbia,Vancouver,2025-11-20,27.0,400.27,14.824814814814815,2026-12-09 18:47:00,27.0,Moderately Active,Active,Basic,15,Low,Healthy engagement
+SUB0923,45,Basic,Nature & Landscape,USA,Illinois,Chicago,2025-03-29,22.0,264.33,12.014999999999999,2026-12-02 14:52:00,22.0,Moderately Active,Active,Basic,15,Low,Healthy engagement
+SUB0924,20,Family,Other,India,Delhi,New Delhi,2025-04-08,24.0,313.44,13.06,2026-12-07 11:32:00,24.0,Moderately Active,Active,Family,15,Low,Healthy engagement
+SUB0925,51,Basic,Abstract & Symbolic,Canada,British Columbia,Vancouver,2025-11-12,19.0,344.56,18.134736842105262,2026-11-23 20:09:00,19.0,Moderately Active,Active,Basic,15,Low,Healthy engagement
+SUB0926,64,Family,Architecture & Urban,UK,Scotland,Edinburgh,2026-08-22,43.0,565.74,13.156744186046511,2026-11-25 23:30:00,43.0,Highly Active,Expired,Family,100,High,Subscription is not active
+SUB0927,43,Basic,Portrait,Canada,Quebec,Montreal,2026-10-30,15.0,250.35,16.69,2026-12-05 18:06:00,15.0,Moderately Active,Active,Basic,15,Low,Healthy engagement
+SUB0928,56,Family,Still Life & Objects,Australia,Queensland,Brisbane,2025-10-21,28.0,319.32,11.404285714285715,2026-12-11 08:40:00,28.0,Moderately Active,Active,Family,15,Low,Healthy engagement
+SUB0929,55,Premium,Portrait,India,Telangana,Hyderabad,2025-09-03,56.0,800.0,14.285714285714286,2026-12-10 18:00:00,56.0,Highly Active,Active,Premium,15,Low,Healthy engagement
+SUB0930,23,Basic,Figurative & Genre,Australia,Queensland,Brisbane,2025-03-20,24.0,308.33,12.847083333333332,2026-12-11 16:19:00,24.0,Moderately Active,Expired,Basic,100,High,Subscription is not active
+SUB0931,43,Premium,Nature & Landscape,USA,California,Los Angeles,2025-01-12,5.0,46.42,9.284,2026-10-29 20:05:00,5.0,Low Activity,Cancelled,Premium,100,High,Subscription is not active
+SUB0932,27,Premium,Architecture & Urban,USA,Illinois,Chicago,2025-02-12,9.0,150.76,16.75111111111111,2026-11-07 08:18:00,9.0,Low Activity,Cancelled,Premium,100,High,Subscription is not active
+SUB0933,21,Basic,Portrait,India,Delhi,New Delhi,2026-04-11,6.0,60.35,10.058333333333334,2026-10-04 20:14:00,6.0,Low Activity,Cancelled,Basic,100,High,Subscription is not active
+SUB0934,21,Basic,Figurative & Genre,USA,Texas,Houston,2026-09-15,20.0,250.82,12.541,2026-12-11 17:20:00,20.0,Moderately Active,Active,Basic,15,Low,Healthy engagement
+SUB0935,18,Family,Figurative & Genre,Canada,Ontario,Toronto,2026-01-27,28.0,332.13,11.861785714285714,2026-12-06 17:49:00,28.0,Moderately Active,Active,Family,15,Low,Healthy engagement
+SUB0936,36,Basic,Architecture & Urban,Australia,Queensland,Brisbane,2025-05-04,8.0,47.58,5.9475,2026-09-10 20:58:00,8.0,Low Activity,Cancelled,Basic,100,High,Subscription is not active
+SUB0937,36,Premium,Still Life & Objects,USA,Texas,Houston,2026-07-12,15.0,144.4,9.626666666666667,2026-09-12 08:02:00,15.0,Moderately Active,Active,Premium,15,Low,Healthy engagement
+SUB0938,50,Premium,Nature & Landscape,Canada,Ontario,Toronto,2025-07-16,9.0,156.12,17.346666666666668,2026-11-05 11:55:00,9.0,Low Activity,Cancelled,Premium,100,High,Subscription is not active
+SUB0939,62,Basic,Historical & Religious,Canada,Ontario,Toronto,2026-05-13,15.0,187.92000000000002,12.528,2026-11-22 16:10:00,15.0,Moderately Active,Active,Basic,15,Low,Healthy engagement
+SUB0940,31,Family,Historical & Religious,Australia,Queensland,Brisbane,2025-04-17,14.0,156.2,11.157142857142857,2026-11-23 05:30:00,14.0,Low Activity,Active,Family,45,Medium,Below-average playback activity
+SUB0941,50,Basic,Nature & Landscape,Canada,British Columbia,Vancouver,2025-02-06,23.0,323.3,14.056521739130435,2026-11-26 09:42:00,23.0,Moderately Active,Active,Basic,15,Low,Healthy engagement
+SUB0942,49,Family,Nature & Landscape,Canada,Ontario,Toronto,2026-07-11,10.0,119.97,11.997,2026-11-04 21:14:00,10.0,Low Activity,Active,Family,45,Medium,Below-average playback activity
+SUB0943,38,Premium,Figurative & Genre,India,Tamil Nadu,Chennai,2026-06-15,0.0,0.0,0.0,,0.0,Inactive,Active,Premium,90,High,No recorded playback activity
+SUB0944,25,Family,Nature & Landscape,India,Karnataka,Bengaluru,2025-06-12,0.0,0.0,0.0,,0.0,Inactive,Active,Family,90,High,No recorded playback activity
+SUB0945,50,Family,Architecture & Urban,India,Telangana,Hyderabad,2025-05-20,24.0,281.62,11.734166666666667,2026-11-26 21:43:00,24.0,Moderately Active,Active,Family,15,Low,Healthy engagement
+SUB0946,22,Basic,Portrait,USA,New York,New York City,2025-03-20,39.0,472.17,12.106923076923078,2026-12-10 12:31:00,39.0,Moderately Active,Active,Basic,15,Low,Healthy engagement
+SUB0947,55,Basic,Architecture & Urban,USA,New York,New York City,2026-10-27,20.0,277.91,13.895500000000002,2026-12-08 20:20:00,20.0,Moderately Active,Active,Basic,15,Low,Healthy engagement
+SUB0948,24,Premium,Portrait,UK,England,London,2025-06-15,49.0,693.46,14.152244897959184,2026-11-29 18:47:00,49.0,Highly Active,Active,Premium,15,Low,Healthy engagement
+SUB0949,29,Basic,Architecture & Urban,India,Maharashtra,Mumbai,2025-06-24,0.0,0.0,0.0,,0.0,Inactive,Active,Basic,90,High,No recorded playback activity
+SUB0950,47,Family,Nature & Landscape,Canada,Ontario,Toronto,2026-01-04,0.0,0.0,0.0,,0.0,Inactive,Expired,Family,100,High,Subscription is not active
+SUB0951,45,Basic,Figurative & Genre,UK,Scotland,Edinburgh,2026-06-04,53.0,722.91,13.639811320754717,2026-12-09 09:02:00,53.0,Highly Active,Expired,Basic,100,High,Subscription is not active
+SUB0952,35,Basic,Abstract & Symbolic,UK,England,London,2025-09-26,17.0,175.63,10.331176470588234,2026-11-28 13:04:00,17.0,Moderately Active,Active,Basic,15,Low,Healthy engagement
+SUB0953,57,Family,Nature & Landscape,Australia,New South Wales,Sydney,2026-10-29,0.0,0.0,0.0,,0.0,Inactive,Active,Family,90,High,No recorded playback activity
+SUB0954,58,Premium,Nature & Landscape,UK,Scotland,Edinburgh,2025-02-07,40.0,539.82,13.495500000000002,2026-12-10 13:13:00,40.0,Highly Active,Expired,Premium,100,High,Subscription is not active
+SUB0955,48,Family,Nature & Landscape,Australia,Victoria,Melbourne,2025-01-23,0.0,0.0,0.0,,0.0,Inactive,Active,Family,90,High,No recorded playback activity
+SUB0956,51,Basic,Nature & Landscape,Australia,New South Wales,Sydney,2026-08-12,17.0,304.23,17.89588235294118,2026-11-21 10:08:00,17.0,Moderately Active,Active,Basic,15,Low,Healthy engagement
+SUB0957,48,Family,Architecture & Urban,UK,England,London,2025-02-09,8.0,84.8,10.6,2026-11-04 22:49:00,8.0,Low Activity,Active,Family,45,Medium,Below-average playback activity
+SUB0958,47,Premium,Portrait,UK,England,Manchester,2026-07-17,24.0,386.9,16.120833333333334,2026-12-09 22:55:00,24.0,Moderately Active,Active,Premium,15,Low,Healthy engagement
+SUB0959,60,Basic,Portrait,India,Maharashtra,Mumbai,2026-05-25,16.0,283.36,17.71,2026-11-22 20:45:00,16.0,Moderately Active,Active,Basic,15,Low,Healthy engagement
+SUB0960,20,Basic,Abstract & Symbolic,Canada,Quebec,Montreal,2026-02-26,0.0,0.0,0.0,,0.0,Inactive,Cancelled,Basic,100,High,Subscription is not active
+SUB0961,25,Basic,Figurative & Genre,India,Delhi,New Delhi,2025-04-09,39.0,648.52,16.62871794871795,2026-12-12 19:14:00,39.0,Moderately Active,Active,Basic,15,Low,Healthy engagement
+SUB0962,31,Premium,Nature & Landscape,Canada,British Columbia,Vancouver,2026-08-24,0.0,0.0,0.0,,0.0,Inactive,Active,Premium,90,High,No recorded playback activity
+SUB0963,46,Basic,Abstract & Symbolic,UK,England,Manchester,2025-05-15,0.0,0.0,0.0,,0.0,Inactive,Active,Basic,90,High,No recorded playback activity
+SUB0964,50,Family,Nature & Landscape,UK,Scotland,Edinburgh,2025-04-25,0.0,0.0,0.0,,0.0,Inactive,Expired,Family,100,High,Subscription is not active
+SUB0965,20,Family,Abstract & Symbolic,Australia,Queensland,Brisbane,2025-12-20,38.0,736.2,19.373684210526317,2026-12-05 20:24:00,37.0,Moderately Active,Active,Family,15,Low,Healthy engagement
+SUB0966,18,Family,Figurative & Genre,Australia,Victoria,Melbourne,2025-07-13,0.0,0.0,0.0,,0.0,Inactive,Active,Family,90,High,No recorded playback activity
+SUB0967,42,Basic,Figurative & Genre,India,Telangana,Hyderabad,2025-08-18,12.0,258.83,21.569166666666664,2026-12-08 15:31:00,12.0,Low Activity,Cancelled,Basic,100,High,Subscription is not active
+SUB0968,21,Family,Nature & Landscape,Canada,British Columbia,Vancouver,2025-04-13,31.0,350.69,11.31258064516129,2026-12-07 00:05:00,31.0,Moderately Active,Active,Family,15,Low,Healthy engagement
+SUB0969,31,Basic,Architecture & Urban,India,Karnataka,Bengaluru,2026-07-13,14.0,149.91,10.707857142857142,2026-12-04 10:03:00,14.0,Low Activity,Active,Basic,45,Medium,Below-average playback activity
+SUB0970,32,Family,Figurative & Genre,Canada,Ontario,Toronto,2025-08-21,22.0,377.8,17.172727272727272,2026-12-09 15:30:00,22.0,Moderately Active,Active,Family,15,Low,Healthy engagement
+SUB0971,32,Basic,Nature & Landscape,India,Tamil Nadu,Chennai,2026-03-09,12.0,166.63,13.885833333333332,2026-11-27 19:09:00,12.0,Low Activity,Active,Basic,45,Medium,Below-average playback activity
+SUB0972,42,Basic,Abstract & Symbolic,UK,Scotland,Edinburgh,2026-11-04,0.0,0.0,0.0,,0.0,Inactive,Cancelled,Basic,100,High,Subscription is not active
+SUB0973,27,Basic,Portrait,USA,Illinois,Chicago,2025-06-07,34.0,455.28000000000003,13.390588235294118,2026-12-07 11:42:00,34.0,Moderately Active,Active,Basic,15,Low,Healthy engagement
+SUB0974,37,Premium,Nature & Landscape,Australia,Queensland,Brisbane,2026-07-30,12.0,126.62,10.551666666666668,2026-12-12 10:01:00,12.0,Low Activity,Active,Premium,45,Medium,Below-average playback activity
+SUB0975,60,Premium,Nature & Landscape,Canada,Ontario,Toronto,2025-12-31,18.0,207.13,11.507222222222222,2026-11-09 10:33:00,18.0,Moderately Active,Cancelled,Premium,100,High,Subscription is not active
+SUB0976,64,Family,Historical & Religious,India,Karnataka,Bengaluru,2026-09-29,9.0,75.48,8.386666666666667,2026-10-28 05:27:00,9.0,Low Activity,Expired,Family,100,High,Subscription is not active
+SUB0977,64,Premium,Abstract & Symbolic,USA,Texas,Houston,2025-08-25,12.0,108.87,9.0725,2026-11-03 11:54:00,12.0,Low Activity,Cancelled,Premium,100,High,Subscription is not active
+SUB0978,53,Family,Architecture & Urban,India,Telangana,Hyderabad,2026-02-23,17.0,208.91,12.288823529411765,2026-11-27 18:51:00,17.0,Moderately Active,Active,Family,15,Low,Healthy engagement
+SUB0979,19,Basic,Architecture & Urban,UK,England,Manchester,2026-10-18,22.0,247.61,11.255,2026-12-12 09:51:00,22.0,Moderately Active,Active,Basic,15,Low,Healthy engagement
+SUB0980,59,Premium,Portrait,UK,England,Manchester,2026-09-12,27.0,367.51,13.611481481481482,2026-12-12 20:18:00,27.0,Moderately Active,Cancelled,Premium,100,High,Subscription is not active
+SUB0981,20,Premium,Other,UK,England,Manchester,2026-05-30,18.0,248.65,13.81388888888889,2026-11-03 19:27:00,18.0,Moderately Active,Active,Premium,15,Low,Healthy engagement
+SUB0982,27,Basic,Architecture & Urban,USA,New York,New York City,2026-11-28,80.0,1197.06,14.963249999999999,2026-12-11 22:26:00,79.0,Highly Active,Active,Basic,15,Low,Healthy engagement
+SUB0983,20,Basic,Nature & Landscape,Australia,Victoria,Melbourne,2026-05-01,31.0,356.24,11.491612903225807,2026-12-09 18:12:00,31.0,Moderately Active,Active,Basic,15,Low,Healthy engagement
+SUB0984,38,Basic,Other,UK,England,London,2026-03-30,24.0,379.73,15.822083333333333,2026-11-29 20:24:00,24.0,Moderately Active,Active,Basic,15,Low,Healthy engagement
+SUB0985,29,Premium,Nature & Landscape,UK,Scotland,Edinburgh,2026-10-06,34.0,370.21,10.888529411764706,2026-12-07 14:28:00,34.0,Moderately Active,Cancelled,Premium,100,High,Subscription is not active
+SUB0986,56,Basic,Architecture & Urban,Canada,Quebec,Montreal,2026-06-27,27.0,326.07,12.076666666666666,2026-12-11 13:39:00,27.0,Moderately Active,Cancelled,Basic,100,High,Subscription is not active
+SUB0987,60,Basic,Portrait,UK,England,London,2025-12-15,14.0,251.47,17.962142857142858,2026-11-20 19:22:00,14.0,Low Activity,Active,Basic,45,Medium,Below-average playback activity
+SUB0988,54,Basic,Historical & Religious,Australia,Victoria,Melbourne,2026-08-16,17.0,225.29,13.25235294117647,2026-11-27 09:01:00,17.0,Moderately Active,Active,Basic,15,Low,Healthy engagement
+SUB0989,46,Basic,Figurative & Genre,Australia,New South Wales,Sydney,2025-07-04,11.0,162.32999999999998,14.757272727272726,2026-11-13 08:54:00,11.0,Low Activity,Expired,Basic,100,High,Subscription is not active
+SUB0990,56,Premium,Other,USA,New York,New York City,2025-04-30,22.0,318.78000000000003,14.490000000000002,2026-12-12 09:12:00,22.0,Moderately Active,Active,Premium,15,Low,Healthy engagement
+SUB0991,51,Basic,Portrait,India,Maharashtra,Mumbai,2025-08-14,0.0,0.0,0.0,,0.0,Inactive,Active,Basic,90,High,No recorded playback activity
+SUB0992,52,Basic,Historical & Religious,India,Delhi,New Delhi,2025-11-03,0.0,0.0,0.0,,0.0,Inactive,Active,Basic,90,High,No recorded playback activity
+SUB0993,57,Premium,Figurative & Genre,Australia,New South Wales,Sydney,2025-11-10,11.0,180.29999999999998,16.39090909090909,2026-11-20 21:33:00,11.0,Low Activity,Active,Premium,45,Medium,Below-average playback activity
+SUB0994,36,Premium,Portrait,India,Tamil Nadu,Chennai,2025-02-17,0.0,0.0,0.0,,0.0,Inactive,Active,Premium,90,High,No recorded playback activity
+SUB0995,59,Family,Figurative & Genre,USA,California,Los Angeles,2025-05-22,44.0,688.45,15.64659090909091,2026-12-05 22:22:00,44.0,Highly Active,Active,Family,15,Low,Healthy engagement
+SUB0996,53,Basic,Abstract & Symbolic,Canada,Quebec,Montreal,2026-11-29,18.0,220.97,12.276111111111112,2026-11-17 11:27:00,17.0,Moderately Active,Expired,Basic,100,High,Subscription is not active
+SUB0997,51,Premium,Historical & Religious,India,Delhi,New Delhi,2025-10-05,15.0,260.19,17.346,2026-12-06 12:19:00,15.0,Moderately Active,Active,Premium,15,Low,Healthy engagement
+SUB0998,56,Family,Abstract & Symbolic,Australia,New South Wales,Sydney,2026-11-11,21.0,365.24,17.392380952380954,2026-11-24 18:07:00,21.0,Moderately Active,Active,Family,15,Low,Healthy engagement
+SUB0999,34,Basic,Figurative & Genre,UK,England,London,2026-10-28,0.0,0.0,0.0,,0.0,Inactive,Active,Basic,90,High,No recorded playback activity
+SUB1000,53,Premium,Portrait,Australia,New South Wales,Sydney,2026-01-28,0.0,0.0,0.0,,0.0,Inactive,Expired,Premium,100,High,Subscription is not active

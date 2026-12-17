@@ -1,0 +1,16 @@
+{
+    "best_model": "Extra Trees",
+    "accuracy": 0.7646766581104579,
+    "precision": 0.07618710134656272,
+    "recall": 0.4777777777777778,
+    "f1_score": 0.13141809290953546,
+    "balanced_accuracy": 0.6267791443288132,
+    "roc_auc": 0.6579077434706575,
+    "training_records": 48306,
+    "testing_records": 12077,
+    "eligible_artworks": 60383,
+    "played_artworks": 2250,
+    "low_artworks": 58133,
+    "data_type": "Real artwork metadata with simulated platform activity",
+    "evaluation_note": "Random held-out artwork split; results measure performance on the generated hybrid dataset, not real customer behaviour."
+}

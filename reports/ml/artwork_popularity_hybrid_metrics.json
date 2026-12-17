@@ -1,0 +1,12 @@
+{
+    "best_model": "Random Forest",
+    "accuracy": 0.8665231431646933,
+    "macro_f1": 0.3620747243951759,
+    "balanced_accuracy": 0.39885834642502727,
+    "training_records": 48306,
+    "testing_records": 12077,
+    "eligible_artworks": 60383,
+    "cutoff_date": "2026-10-31",
+    "future_period": "2026-11-01 to 2026-12-31",
+    "data_type": "Hybrid: real artwork catalogue and simulated platform activity"
+}

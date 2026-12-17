@@ -1,0 +1,16 @@
+feature,importance
+artwork_age_days,0.13187057916421605
+historical_gross_revenue,0.1148254511361375
+base_rate_per_minute,0.10568840984056974
+historical_watch_minutes,0.10109941974245044
+historical_avg_duration,0.10108414196783452
+historical_avg_plays_per_active_day,0.08987432058382763
+days_since_last_play,0.08160972067205169
+historical_unique_subscribers,0.07184450686757594
+historical_active_days,0.07147069906672787
+historical_play_count,0.06683182175458131
+category_Digital Art,0.016309446152834514
+category_Portrait,0.013431971862340535
+category_Nature,0.012439341026062088
+category_Architecture,0.012169467720096725
+category_Abstract,0.009450702442693673

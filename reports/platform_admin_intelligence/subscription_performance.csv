@@ -1,0 +1,10 @@
+subscription_type,subscription_status,subscriber_count,monthly_revenue
+Basic,Active,291,57909
+Basic,Cancelled,62,12338
+Basic,Expired,40,7960
+Family,Active,142,85058
+Family,Cancelled,41,24559
+Family,Expired,30,17970
+Premium,Active,275,109725
+Premium,Cancelled,74,29526
+Premium,Expired,45,17955

@@ -1,0 +1,19 @@
+country,state,city,total_plays,unique_subscribers,average_play_duration,gross_revenue_units,owner_earnings_units,platform_revenue_units
+Australia,New South Wales,Sydney,1450,59,12.82,51217.52,35852.26,15365.26
+UK,Scotland,Edinburgh,1370,55,12.85,50001.37,35000.96,15000.41
+UK,England,London,1251,49,13.12,46582.59,32607.81,13974.78
+Canada,Quebec,Montreal,1279,55,12.86,46450.56,32515.39,13935.17
+Canada,British Columbia,Vancouver,1286,53,13.02,45752.93,32027.05,13725.88
+Australia,Queensland,Brisbane,1308,46,12.88,45277.98,31694.59,13583.4
+Canada,Ontario,Toronto,1300,46,12.65,43560.41,30492.29,13068.12
+Australia,Victoria,Melbourne,1201,53,12.97,42424.09,29696.87,12727.23
+USA,New York,New York City,1101,42,13.14,40110.2,28077.14,12033.06
+UK,England,Manchester,1146,43,12.85,40004.22,28002.95,12001.27
+USA,Illinois,Chicago,1030,39,13.38,37056.11,25939.28,11116.83
+India,Tamil Nadu,Chennai,992,42,12.71,36031.76,25222.23,10809.53
+USA,Texas,Houston,974,37,13.25,35681.18,24976.82,10704.35
+India,Telangana,Hyderabad,1014,34,13.17,35515.92,24861.14,10654.77
+India,Maharashtra,Mumbai,1032,36,12.52,34226.5,23958.55,10267.95
+USA,California,Los Angeles,837,34,13.8,32056.15,22439.31,9616.85
+India,Delhi,New Delhi,757,30,13.02,27654.74,19358.32,8296.42
+India,Karnataka,Bengaluru,672,25,12.54,22518.05,15762.63,6755.41

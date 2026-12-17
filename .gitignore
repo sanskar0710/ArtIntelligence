@@ -1,0 +1,29 @@
+venv/
+.venv/
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.env
+.env.*
+!.env.example
+.streamlit/secrets.toml
+.DS_Store
+Thumbs.db
+~*.twbr
+# Large source and intermediate datasets
+data/raw/
+data/tableau/
+data/synthetic_backup/
+data/synthetic/
+models/
+
+# Keep only the OOF prediction file needed by the dashboard
+data/processed/*
+!data/processed/artwork_popularity_oof_predictions.csv
+
+# Tableau workbooks are maintained separately
+*.twbx
+
+# Large detailed reports not required by the deployed dashboard
+reports/artwork_owner_intelligence/artwork_performance_details.csv
+reports/artwork_owner_intelligence/underperforming_artworks.csv

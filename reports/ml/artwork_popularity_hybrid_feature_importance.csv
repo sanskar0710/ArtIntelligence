@@ -1,0 +1,105 @@
+feature,importance
+numeric__base_rate_per_minute,0.11163477456928717
+numeric__artwork_age_days,0.10797027955628234
+numeric__width,0.08549759767462944
+numeric__historical_watch_minutes,0.06711863332914464
+numeric__height,0.061920875937092945
+numeric__days_since_last_play,0.05797497773781434
+numeric__historical_gross_revenue,0.05394129498240559
+numeric__historical_avg_duration,0.05350648612508866
+numeric__size_y,0.053258552518204993
+numeric__size_x,0.04879079346827972
+categorical__platform_category_Figurative & Genre,0.02837092381648335
+categorical__primary_genre_still life,0.026032650427716176
+categorical__platform_category_Still Life & Objects,0.025479516968509048
+numeric__historical_unique_subscribers,0.01589952710919611
+categorical__primary_genre_landscape,0.015863570549153737
+numeric__historical_active_days,0.01323055847150092
+numeric__historical_play_count,0.012213360113248905
+categorical__platform_category_Abstract & Symbolic,0.011327186852499579
+categorical__primary_genre_genre painting,0.010208533004352552
+categorical__platform_category_Other,0.009651950073258237
+numeric__historical_avg_plays_per_active_day,0.00944314816887538
+categorical__primary_genre_cityscape,0.009323595074210086
+categorical__platform_category_Nature & Landscape,0.008867381911625623
+categorical__platform_category_Portrait,0.008095301783306082
+categorical__platform_category_Architecture & Urban,0.00806770514674415
+categorical__platform_category_Historical & Religious,0.00777641031833295
+categorical__primary_genre_symbolic painting,0.007652438770002737
+categorical__primary_genre_portrait,0.006435173471093721
+categorical__primary_genre_marina,0.005495541744070655
+numeric__genre_count,0.005449366563144804
+categorical__primary_genre_history painting,0.004917469152984845
+categorical__primary_genre_religious painting,0.004683640657461275
+categorical__primary_genre_photo,0.004484692974877501
+categorical__primary_genre_nude painting (nu),0.004473592712674095
+categorical__period_Unknown,0.004383112332769339
+categorical__primary_genre_mythological painting,0.004183273825597934
+categorical__primary_genre_abstract,0.0037415459907989474
+categorical__primary_genre_animal painting,0.003468385994644086
+categorical__primary_genre_flower painting,0.003115608143100654
+categorical__primary_genre_sketch and study,0.0023459890353322395
+categorical__primary_genre_battle painting,0.002175572131333549
+categorical__primary_genre_Unknown,0.0012511493327441077
+categorical__primary_genre_allegorical painting,0.0012294091616325978
+categorical__primary_genre_interior,0.00100553633131835
+categorical__primary_genre_illustration,0.000881617678363782
+categorical__primary_genre_literary painting,0.0007702026090224443
+categorical__primary_genre_figurative,0.0007601127672952491
+categorical__primary_genre_self-portrait,0.0007234005106244247
+categorical__primary_genre_sculpture,0.0005218758225706274
+"categorical__period_{""id"": ""57726d84edc2cb3880b48b2f"", ""title"": ""Later Years""}",0.0004954364545634067
+categorical__primary_genre_cloudscape,0.00042366686786238125
+categorical__primary_genre_caricature,0.00042277816101617024
+"categorical__period_{""id"": ""57726d7dedc2cb3880b47d7e"", ""title"": ""Early works""}",0.0003830802107296177
+categorical__primary_genre_veduta,0.00033541142310209945
+categorical__primary_genre_design,0.0003003083015979418
+"categorical__period_{""id"": ""57726d7dedc2cb3880b47d80"", ""title"": ""Breton period""}",0.0002957739870796669
+"categorical__period_{""id"": ""57726d84edc2cb3880b48b2d"", ""title"": ""Rejection of Impressionism""}",0.00028563085008799234
+categorical__primary_genre_wildlife painting,0.00022320409006656598
+categorical__primary_genre_tessellation,0.00019774369704818705
+"categorical__period_{""id"": ""57726d84edc2cb3880b48b2b"", ""title"": ""Association with Impressionists""}",0.0001899336852915066
+"categorical__period_{""id"": ""57726d81edc2cb3880b483f4"", ""title"": ""Bauhaus""}",0.00013292468124923498
+categorical__primary_genre_poster,9.093077257848956e-05
+categorical__primary_genre_installation,8.708351075405593e-05
+categorical__primary_genre_pastorale,6.757385006199226e-05
+categorical__primary_genre_capriccio,5.2641482749327065e-05
+"categorical__period_{""id"": ""57726d8aedc2cb3880b499c7"", ""title"": ""Warsaw Period""}",5.103963200560611e-05
+"categorical__period_{""id"": ""57726d81edc2cb3880b483f6"", ""title"": ""Late Works""}",4.715561300676507e-05
+"categorical__period_{""id"": ""57726d7dedc2cb3880b47d82"", ""title"": ""1st Tahiti period""}",4.6019888053648306e-05
+"categorical__period_{""id"": ""57726d7dedc2cb3880b47d86"", ""title"": ""2nd Tahiti period""}",4.401501242084945e-05
+"categorical__period_{""id"": ""57726d7eedc2cb3880b47e19"", ""title"": ""Golden phase""}",4.226063709098199e-05
+"categorical__period_{""id"": ""57726d7eedc2cb3880b47e1b"", ""title"": ""Late works""}",3.593665801960741e-05
+"categorical__period_{""id"": ""57726d81edc2cb3880b483f2"", ""title"": ""Early Works""}",3.499375959699955e-05
+"categorical__period_{""id"": ""57726d8aedc2cb3880b499c5"", ""title"": ""Vienna Period""}",1.6003616692437377e-05
+"categorical__period_{""id"": ""57726d8aedc2cb3880b499c3"", ""title"": ""Dresden Period""}",1.2626797329048926e-05
+"categorical__period_{""id"": ""57726d8aedc2cb3880b499c1"", ""title"": ""Italian Period""}",1.0378629908964654e-05
+categorical__primary_genre_quadratura,9.876291319213546e-06
+"categorical__period_{""id"": ""57726d7eedc2cb3880b47e17"", ""title"": ""Early works""}",8.605601357621275e-06
+"categorical__period_{""id"": ""57726dddedc2cb3880b5246f"", ""title"": ""Soviet period (1927-1952)""}",7.912009972761093e-06
+categorical__primary_genre_advertisement,7.687587372336664e-06
+categorical__primary_genre_panorama,6.9793674342703906e-06
+"categorical__period_{""id"": ""57726dfcedc2cb3880b5536a"", ""title"": ""Works after jail""}",6.122018971847235e-06
+categorical__primary_genre_vanitas,3.6941554716174155e-06
+categorical__primary_genre_calligraphy,2.720930006405792e-06
+"categorical__period_{""id"": ""57726d7dedc2cb3880b47d84"", ""title"": ""Paris period""}",2.540725520501488e-06
+"categorical__period_{""id"": ""57726dddedc2cb3880b5246d"", ""title"": ""Parisian period (1919-1927)""}",1.1537662655665763e-06
+"categorical__period_{""id"": ""57726dfcedc2cb3880b55366"", ""title"": ""Works before jail""}",8.543336243822526e-07
+categorical__primary_genre_trompe-l'œil,7.908056554214396e-07
+"categorical__period_{""id"": ""5784c09bedc2cb202cf53489"", ""title"": ""Armenian motive""}",7.600719198487985e-07
+"categorical__period_{""id"": ""5d7b3505edc2c944e8100001"", ""title"": ""2008-2010""}",6.821450121805178e-07
+"categorical__period_{""id"": ""57726e05edc2cb3880b56295"", ""title"": ""Armenia""}",3.9035015937080275e-07
+"categorical__period_{""id"": ""57726dddedc2cb3880b5246b"", ""title"": ""Early works (1910-1919)""}",2.6834010553969577e-07
+"categorical__period_{""id"": ""57726d84edc2cb3880b48b29"", ""title"": ""Early Years""}",1.1582916693488074e-07
+categorical__primary_genre_architecture,0.0
+categorical__primary_genre_animation,0.0
+categorical__primary_genre_mosaic,0.0
+categorical__primary_genre_tapestry,0.0
+categorical__primary_genre_tronie,0.0
+"categorical__period_{""id"": ""57726e05edc2cb3880b56311"", ""title"": ""Armenia""}",0.0
+"categorical__period_{""id"": ""5784c060edc2cb202cf4cd94"", ""title"": ""National Armenian Motive""}",0.0
+"categorical__period_{""id"": ""57726e06edc2cb3880b5647c"", ""title"": ""Nature Morte""}",0.0
+"categorical__period_{""id"": ""5784c09bedc2cb202cf5348b"", ""title"": ""Monumental""}",0.0
+"categorical__period_{""id"": ""578e159cedc2c979a8bbc986"", ""title"": ""Armenian art""}",0.0
+"categorical__period_{""id"": ""578e159cedc2c979a8bbc988"", ""title"": ""National motive""}",0.0
+"categorical__period_{""id"": ""5a130045edc2c96c80100002"", ""title"": ""Brussels (1841-1882)""}",0.0

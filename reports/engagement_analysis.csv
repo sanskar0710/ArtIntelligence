@@ -1,0 +1,16 @@
+category,subscription_type,total_plays,average_play_duration,total_duration_minutes,revenue_per_play
+Abstract,Basic,1685,13.27,22359.54,36.43
+Abstract,Family,700,12.33,8634.38,33.57
+Abstract,Premium,1703,12.99,22119.42,35.86
+Architecture,Basic,1787,12.65,22606.41,35.38
+Architecture,Family,776,12.78,9919.72,34.64
+Architecture,Premium,1634,12.6,20589.6,34.21
+Digital Art,Basic,1664,12.85,21381.29,37.38
+Digital Art,Family,732,12.14,8884.5,34.57
+Digital Art,Premium,1596,13.37,21342.84,38.72
+Nature,Basic,1561,12.86,20075.21,34.98
+Nature,Family,713,13.83,9859.0,36.8
+Nature,Premium,1528,12.95,19780.99,35.34
+Portrait,Basic,1643,13.68,22477.7,36.4
+Portrait,Family,722,12.55,9059.65,31.34
+Portrait,Premium,1556,12.97,20173.56,34.45

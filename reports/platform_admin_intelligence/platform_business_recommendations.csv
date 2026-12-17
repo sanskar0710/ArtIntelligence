@@ -1,0 +1,6 @@
+area,finding,recommendation,priority
+Subscriber Retention,443 subscribers have high churn-risk scores.,Review inactive and low-engagement subscribers and test personalized re-engagement campaigns.,High
+Subscriber Engagement,221 subscribers have no recorded playback activity.,"Introduce onboarding messages, content discovery suggestions, and engagement campaigns.",High
+Subscription Growth,566 active subscribers are potential upgrade candidates.,Test relevant premium and family-plan offers based on subscriber engagement.,Medium
+Playback Monitoring,357 playback records were flagged for review.,Investigate flagged records before treating them as fraud or technical failures.,High
+Revenue Planning,A three-month platform playback revenue projection is available.,Use the projection as a planning baseline and compare it with actual monthly revenue.,Medium

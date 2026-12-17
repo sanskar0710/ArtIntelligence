@@ -1,0 +1,1501 @@
+device_id,subscriber_id,device_type,screen_size,country,state,city,total_playbacks,total_watch_minutes,unique_subscribers,device_activity_status
+DEV0001,SUB0810,Mobile,Large,Canada,Ontario,Toronto,9,128.13,1,Active
+DEV0002,SUB0924,Smart Display,Small,India,Delhi,New Delhi,11,119.86,1,Active
+DEV0003,SUB0281,Smart Display,Large,India,Maharashtra,Mumbai,9,72.11,1,Active
+DEV0004,SUB0291,Tablet,Medium,India,Delhi,New Delhi,13,194.77,1,Active
+DEV0005,SUB0172,Mobile,Small,USA,New York,New York City,15,221.37,1,Active
+DEV0006,SUB0370,Smart TV,Large,Canada,Ontario,Toronto,15,199.44,1,Active
+DEV0007,SUB0701,Tablet,Small,UK,England,London,13,163.45,1,Active
+DEV0008,SUB0518,Smart Display,Small,Australia,Queensland,Brisbane,10,81.59,1,Active
+DEV0009,SUB0118,Smart Display,Extra Large,USA,California,Los Angeles,11,184.89999999999998,1,Active
+DEV0010,SUB0899,Tablet,Medium,Canada,Quebec,Montreal,9,91.22,1,Active
+DEV0011,SUB0734,Tablet,Small,Australia,Queensland,Brisbane,12,168.31,1,Active
+DEV0012,SUB0462,Smart Display,Extra Large,India,Telangana,Hyderabad,15,162.14,1,Active
+DEV0013,SUB0026,Smart Display,Extra Large,Australia,Victoria,Melbourne,19,298.11,1,Active
+DEV0014,SUB0048,Smart TV,Medium,Australia,New South Wales,Sydney,16,207.71,1,Active
+DEV0015,SUB0726,Mobile,Extra Large,USA,New York,New York City,13,177.63,1,Active
+DEV0016,SUB0354,Tablet,Small,India,Delhi,New Delhi,10,177.06,1,Active
+DEV0017,SUB0083,Tablet,Small,India,Delhi,New Delhi,16,206.49,1,Active
+DEV0018,SUB0714,Tablet,Small,USA,Illinois,Chicago,11,188.05,1,Active
+DEV0019,SUB0643,Mobile,Small,India,Delhi,New Delhi,16,283.51,1,Active
+DEV0020,SUB0402,Smart TV,Medium,UK,England,Manchester,14,185.43,1,Active
+DEV0021,SUB0973,Tablet,Large,USA,Illinois,Chicago,13,185.74,1,Active
+DEV0022,SUB0162,Tablet,Large,India,Tamil Nadu,Chennai,17,301.52,1,Active
+DEV0023,SUB0315,Smart TV,Small,Canada,Ontario,Toronto,14,162.47,1,Active
+DEV0024,SUB0432,Smart Display,Medium,UK,Scotland,Edinburgh,15,251.26,1,Active
+DEV0025,SUB0042,Mobile,Extra Large,Australia,Victoria,Melbourne,19,237.49,1,Active
+DEV0026,SUB0639,Mobile,Extra Large,USA,Texas,Houston,10,214.54,1,Active
+DEV0027,SUB0825,Mobile,Small,Australia,Victoria,Melbourne,13,200.42,1,Active
+DEV0028,SUB0561,Smart Display,Small,India,Maharashtra,Mumbai,15,239.8,1,Active
+DEV0029,SUB0311,Smart TV,Medium,Canada,British Columbia,Vancouver,11,110.22,1,Active
+DEV0030,SUB0841,Tablet,Small,UK,England,London,10,215.69,1,Active
+DEV0031,SUB0247,Smart TV,Medium,Australia,Victoria,Melbourne,16,261.1,1,Active
+DEV0032,SUB0918,Mobile,Medium,UK,Scotland,Edinburgh,12,148.9,1,Active
+DEV0033,SUB0993,Tablet,Small,Australia,New South Wales,Sydney,11,180.29999999999998,1,Active
+DEV0034,SUB0810,Smart TV,Extra Large,Canada,Ontario,Toronto,10,172.41,1,Active
+DEV0035,SUB0275,Mobile,Small,Australia,Queensland,Brisbane,12,217.72,1,Active
+DEV0036,SUB0888,Smart Display,Medium,USA,New York,New York City,26,382.56,1,Active
+DEV0037,SUB0762,Smart TV,Small,USA,Illinois,Chicago,11,163.69,1,Active
+DEV0038,SUB0431,Smart Display,Small,Australia,Queensland,Brisbane,5,44.85,1,Active
+DEV0039,SUB0310,Mobile,Small,India,Tamil Nadu,Chennai,11,170.62,1,Active
+DEV0040,SUB0747,Mobile,Large,Australia,New South Wales,Sydney,11,187.79,1,Active
+DEV0041,SUB0643,Mobile,Large,India,Delhi,New Delhi,19,163.79,1,Active
+DEV0042,SUB0268,Smart TV,Large,UK,England,Manchester,18,200.69,1,Active
+DEV0043,SUB0830,Mobile,Extra Large,Australia,New South Wales,Sydney,17,213.26,1,Active
+DEV0044,SUB0382,Mobile,Large,Canada,British Columbia,Vancouver,23,278.72,1,Active
+DEV0045,SUB0196,Smart TV,Extra Large,Canada,Ontario,Toronto,15,212.0,1,Active
+DEV0046,SUB0911,Tablet,Small,Canada,Quebec,Montreal,13,151.76,1,Active
+DEV0047,SUB0581,Tablet,Large,UK,England,Manchester,17,336.44,1,Active
+DEV0048,SUB0437,Mobile,Small,UK,Scotland,Edinburgh,14,251.51999999999998,1,Active
+DEV0049,SUB0324,Smart TV,Medium,Australia,Queensland,Brisbane,14,182.15,1,Active
+DEV0050,SUB0384,Smart TV,Small,India,Tamil Nadu,Chennai,11,206.38,1,Active
+DEV0051,SUB0912,Smart Display,Large,India,Tamil Nadu,Chennai,10,118.96000000000001,1,Active
+DEV0052,SUB0053,Smart TV,Large,UK,Scotland,Edinburgh,13,114.56,1,Active
+DEV0053,SUB0930,Mobile,Medium,Australia,Queensland,Brisbane,14,179.01,1,Active
+DEV0054,SUB0641,Smart TV,Medium,Australia,Victoria,Melbourne,13,146.93,1,Active
+DEV0055,SUB0342,Smart Display,Small,UK,Scotland,Edinburgh,12,143.64,1,Active
+DEV0056,SUB0320,Tablet,Medium,Canada,Quebec,Montreal,8,102.25999999999999,1,Active
+DEV0057,SUB0921,Tablet,Large,Australia,New South Wales,Sydney,11,128.64,1,Active
+DEV0058,SUB0824,Smart TV,Medium,India,Tamil Nadu,Chennai,12,75.09,1,Active
+DEV0059,SUB0645,Mobile,Medium,UK,Scotland,Edinburgh,8,131.6,1,Active
+DEV0060,SUB0413,Mobile,Small,USA,New York,New York City,17,250.97,1,Active
+DEV0061,SUB0845,Smart Display,Small,UK,Scotland,Edinburgh,9,159.87,1,Active
+DEV0062,SUB0367,Smart Display,Medium,Australia,Queensland,Brisbane,17,302.77,1,Active
+DEV0063,SUB0317,Smart TV,Extra Large,UK,Scotland,Edinburgh,13,100.46000000000001,1,Active
+DEV0064,SUB0803,Mobile,Large,Australia,Queensland,Brisbane,12,121.25,1,Active
+DEV0065,SUB0515,Smart TV,Medium,India,Delhi,New Delhi,7,36.58,1,Active
+DEV0066,SUB0651,Mobile,Small,Australia,Queensland,Brisbane,14,169.51000000000002,1,Active
+DEV0067,SUB0498,Smart Display,Large,India,Telangana,Hyderabad,10,145.76,1,Active
+DEV0068,SUB0502,Tablet,Large,India,Maharashtra,Mumbai,12,160.74,1,Active
+DEV0069,SUB0009,Smart Display,Small,India,Delhi,New Delhi,16,110.53,1,Active
+DEV0070,SUB0679,Mobile,Extra Large,Australia,Victoria,Melbourne,16,179.07,1,Active
+DEV0071,SUB0848,Mobile,Large,Australia,Victoria,Melbourne,14,157.87,1,Active
+DEV0072,SUB0080,Smart TV,Extra Large,UK,England,Manchester,19,224.38,1,Active
+DEV0073,SUB0693,Mobile,Extra Large,USA,California,Los Angeles,7,79.07,1,Active
+DEV0074,SUB0976,Smart TV,Medium,India,Karnataka,Bengaluru,9,75.48,1,Active
+DEV0075,SUB0668,Tablet,Small,USA,Illinois,Chicago,13,153.96,1,Active
+DEV0076,SUB0036,Smart Display,Extra Large,Australia,Victoria,Melbourne,13,175.5,1,Active
+DEV0077,SUB0485,Mobile,Medium,India,Delhi,New Delhi,16,261.0,1,Active
+DEV0078,SUB0542,Mobile,Large,Australia,New South Wales,Sydney,14,134.1,1,Active
+DEV0079,SUB0349,Tablet,Extra Large,India,Karnataka,Bengaluru,14,224.43,1,Active
+DEV0080,SUB0430,Smart Display,Medium,Canada,British Columbia,Vancouver,13,193.2,1,Active
+DEV0081,SUB0680,Tablet,Large,India,Delhi,New Delhi,13,181.35,1,Active
+DEV0082,SUB0403,Smart TV,Large,USA,Texas,Houston,8,106.71000000000001,1,Active
+DEV0083,SUB0455,Smart Display,Small,UK,England,Manchester,17,333.05,1,Active
+DEV0084,SUB0179,Mobile,Extra Large,Canada,Quebec,Montreal,13,207.03,1,Active
+DEV0085,SUB0163,Tablet,Large,Canada,Ontario,Toronto,17,351.68,1,Active
+DEV0086,SUB0648,Smart Display,Large,Australia,Queensland,Brisbane,14,195.03,1,Active
+DEV0087,SUB0805,Smart Display,Small,Australia,Victoria,Melbourne,13,162.37,1,Active
+DEV0088,SUB0298,Smart Display,Extra Large,Australia,New South Wales,Sydney,12,218.97,1,Active
+DEV0089,SUB0569,Mobile,Medium,UK,England,Manchester,8,64.74,1,Active
+DEV0090,SUB0865,Smart Display,Extra Large,Canada,Quebec,Montreal,13,160.10999999999999,1,Active
+DEV0091,SUB0849,Tablet,Medium,India,Telangana,Hyderabad,11,153.8,1,Active
+DEV0092,SUB0722,Mobile,Large,Australia,Victoria,Melbourne,12,154.60999999999999,1,Active
+DEV0093,SUB0534,Tablet,Medium,Australia,Victoria,Melbourne,14,203.1,1,Active
+DEV0094,SUB0995,Mobile,Medium,USA,California,Los Angeles,11,133.84,1,Active
+DEV0095,SUB0305,Tablet,Large,Australia,Queensland,Brisbane,9,127.18,1,Active
+DEV0096,SUB0909,Smart Display,Extra Large,Australia,Queensland,Brisbane,13,223.2,1,Active
+DEV0097,SUB0506,Smart TV,Large,UK,England,Manchester,14,269.8,1,Active
+DEV0098,SUB0452,Tablet,Extra Large,Canada,Quebec,Montreal,11,114.53999999999999,1,Active
+DEV0099,SUB0011,Smart TV,Extra Large,USA,Texas,Houston,12,157.74,1,Active
+DEV0100,SUB0173,Mobile,Small,USA,Illinois,Chicago,14,250.58,1,Active
+DEV0101,SUB0126,Tablet,Small,USA,California,Los Angeles,12,186.74,1,Active
+DEV0102,SUB0693,Mobile,Extra Large,USA,California,Los Angeles,15,183.64,1,Active
+DEV0103,SUB0732,Mobile,Medium,Australia,Victoria,Melbourne,15,242.72,1,Active
+DEV0104,SUB0707,Tablet,Large,UK,England,London,16,140.24,1,Active
+DEV0105,SUB0146,Mobile,Large,India,Karnataka,Bengaluru,17,210.56,1,Active
+DEV0106,SUB0756,Smart TV,Small,India,Delhi,New Delhi,13,245.7,1,Active
+DEV0107,SUB0036,Tablet,Extra Large,Australia,Victoria,Melbourne,7,71.12,1,Active
+DEV0108,SUB0707,Tablet,Medium,UK,England,London,14,210.74,1,Active
+DEV0109,SUB0913,Smart TV,Large,UK,Scotland,Edinburgh,7,110.88999999999999,1,Active
+DEV0110,SUB0824,Tablet,Extra Large,India,Tamil Nadu,Chennai,21,280.57,1,Active
+DEV0111,SUB0675,Smart TV,Small,UK,England,Manchester,17,149.8,1,Active
+DEV0112,SUB0437,Smart TV,Small,UK,Scotland,Edinburgh,5,16.66,1,Active
+DEV0113,SUB0071,Mobile,Medium,India,Telangana,Hyderabad,16,249.85,1,Active
+DEV0114,SUB0831,Smart TV,Extra Large,Canada,Quebec,Montreal,11,141.8,1,Active
+DEV0115,SUB0988,Smart TV,Small,Australia,Victoria,Melbourne,17,225.29,1,Active
+DEV0116,SUB0004,Smart Display,Large,India,Delhi,New Delhi,13,148.25,1,Active
+DEV0117,SUB0737,Mobile,Small,USA,New York,New York City,10,104.86,1,Active
+DEV0118,SUB0190,Tablet,Extra Large,India,Tamil Nadu,Chennai,14,177.84,1,Active
+DEV0119,SUB0265,Smart TV,Medium,USA,Illinois,Chicago,12,257.62,1,Active
+DEV0120,SUB0347,Smart TV,Medium,India,Tamil Nadu,Chennai,16,224.28,1,Active
+DEV0121,SUB0889,Smart Display,Large,Canada,British Columbia,Vancouver,12,142.35,1,Active
+DEV0122,SUB0984,Smart Display,Large,UK,England,London,14,239.73,1,Active
+DEV0123,SUB0142,Smart Display,Small,UK,England,London,12,207.57999999999998,1,Active
+DEV0124,SUB0205,Smart Display,Large,India,Telangana,Hyderabad,12,159.66,1,Active
+DEV0125,SUB0493,Tablet,Medium,Canada,Ontario,Toronto,13,207.97,1,Active
+DEV0126,SUB0916,Smart Display,Small,India,Tamil Nadu,Chennai,10,197.75,1,Active
+DEV0127,SUB0751,Smart TV,Large,Canada,British Columbia,Vancouver,18,257.17,1,Active
+DEV0128,SUB0365,Mobile,Extra Large,India,Maharashtra,Mumbai,18,220.66,1,Active
+DEV0129,SUB0200,Mobile,Small,Canada,Quebec,Montreal,15,197.87,1,Active
+DEV0130,SUB0970,Tablet,Medium,Canada,Ontario,Toronto,14,230.63,1,Active
+DEV0131,SUB0965,Smart TV,Large,Australia,Queensland,Brisbane,13,188.51999999999998,1,Active
+DEV0132,SUB0951,Smart TV,Large,UK,Scotland,Edinburgh,20,338.65999999999997,1,Active
+DEV0133,SUB0903,Smart Display,Medium,Australia,Victoria,Melbourne,12,120.17999999999999,1,Active
+DEV0134,SUB0148,Mobile,Large,India,Telangana,Hyderabad,18,329.62,1,Active
+DEV0135,SUB0635,Smart Display,Large,UK,Scotland,Edinburgh,17,168.17,1,Active
+DEV0136,SUB0299,Tablet,Extra Large,Australia,Queensland,Brisbane,8,79.13,1,Active
+DEV0137,SUB0094,Smart TV,Medium,USA,New York,New York City,17,245.66,1,Active
+DEV0138,SUB0923,Smart TV,Medium,USA,Illinois,Chicago,13,179.56,1,Active
+DEV0139,SUB0407,Smart Display,Medium,UK,England,London,13,143.3,1,Active
+DEV0140,SUB0982,Mobile,Large,USA,New York,New York City,7,65.25999999999999,1,Active
+DEV0141,SUB0367,Tablet,Large,Australia,Queensland,Brisbane,20,305.14,1,Active
+DEV0142,SUB0831,Smart Display,Small,Canada,Quebec,Montreal,8,114.1,1,Active
+DEV0143,SUB0617,Smart TV,Large,USA,Illinois,Chicago,11,191.29,1,Active
+DEV0144,SUB0215,Mobile,Small,USA,Illinois,Chicago,18,278.01,1,Active
+DEV0145,SUB0312,Smart TV,Large,UK,England,London,11,231.06,1,Active
+DEV0146,SUB0343,Mobile,Medium,USA,California,Los Angeles,7,43.94,1,Active
+DEV0147,SUB0129,Smart Display,Large,Canada,Quebec,Montreal,16,180.14000000000001,1,Active
+DEV0148,SUB0619,Tablet,Extra Large,USA,Illinois,Chicago,8,65.44,1,Active
+DEV0149,SUB0520,Smart TV,Large,Australia,Queensland,Brisbane,7,123.77,1,Active
+DEV0150,SUB0516,Smart Display,Small,USA,California,Los Angeles,21,365.93,1,Active
+DEV0151,SUB0735,Mobile,Medium,UK,England,Manchester,12,226.01999999999998,1,Active
+DEV0152,SUB0996,Mobile,Medium,Canada,Quebec,Montreal,9,97.61,1,Active
+DEV0153,SUB0214,Smart Display,Extra Large,Canada,Ontario,Toronto,7,99.77,1,Active
+DEV0154,SUB0329,Smart Display,Medium,Canada,British Columbia,Vancouver,17,225.99,1,Active
+DEV0155,SUB0768,Mobile,Small,Canada,British Columbia,Vancouver,18,283.05,1,Active
+DEV0156,SUB0713,Mobile,Medium,India,Maharashtra,Mumbai,15,169.37,1,Active
+DEV0157,SUB0819,Smart TV,Extra Large,Australia,Victoria,Melbourne,7,130.84,1,Active
+DEV0158,SUB0562,Smart TV,Extra Large,Canada,Ontario,Toronto,14,245.6,1,Active
+DEV0159,SUB0399,Tablet,Small,Australia,Queensland,Brisbane,15,198.81,1,Active
+DEV0160,SUB0227,Smart Display,Extra Large,Australia,Queensland,Brisbane,11,97.33,1,Active
+DEV0161,SUB0839,Smart TV,Small,India,Tamil Nadu,Chennai,14,154.16,1,Active
+DEV0162,SUB0648,Tablet,Large,Australia,Queensland,Brisbane,23,220.32,1,Active
+DEV0163,SUB0031,Smart TV,Extra Large,Australia,Queensland,Brisbane,13,197.10999999999999,1,Active
+DEV0164,SUB0457,Smart TV,Medium,India,Tamil Nadu,Chennai,16,200.96,1,Active
+DEV0165,SUB0751,Smart TV,Large,Canada,British Columbia,Vancouver,12,207.01999999999998,1,Active
+DEV0166,SUB0142,Smart Display,Extra Large,UK,England,London,16,174.58,1,Active
+DEV0167,SUB0229,Smart TV,Medium,Australia,Queensland,Brisbane,13,151.6,1,Active
+DEV0168,SUB0274,Mobile,Extra Large,Canada,Quebec,Montreal,16,273.34,1,Active
+DEV0169,SUB0902,Smart TV,Small,UK,England,London,18,223.55,1,Active
+DEV0170,SUB0438,Mobile,Large,Canada,Quebec,Montreal,20,281.93,1,Active
+DEV0171,SUB0751,Smart Display,Medium,Canada,British Columbia,Vancouver,11,161.97,1,Active
+DEV0172,SUB0995,Smart TV,Extra Large,USA,California,Los Angeles,12,329.64,1,Active
+DEV0173,SUB0171,Mobile,Extra Large,USA,New York,New York City,12,213.82999999999998,1,Active
+DEV0174,SUB0489,Mobile,Large,India,Karnataka,Bengaluru,10,119.51,1,Active
+DEV0175,SUB0584,Tablet,Large,UK,England,London,13,154.47,1,Active
+DEV0176,SUB0231,Mobile,Small,Australia,New South Wales,Sydney,11,227.23,1,Active
+DEV0177,SUB0592,Smart TV,Large,UK,Scotland,Edinburgh,11,180.97,1,Active
+DEV0178,SUB0829,Smart TV,Large,India,Maharashtra,Mumbai,13,207.28,1,Active
+DEV0179,SUB0224,Mobile,Extra Large,India,Delhi,New Delhi,12,166.25,1,Active
+DEV0180,SUB0358,Mobile,Large,India,Telangana,Hyderabad,14,155.67,1,Active
+DEV0181,SUB0742,Tablet,Large,India,Telangana,Hyderabad,11,224.67000000000002,1,Active
+DEV0182,SUB0072,Mobile,Large,UK,England,London,19,298.21000000000004,1,Active
+DEV0183,SUB0681,Tablet,Extra Large,Australia,Victoria,Melbourne,15,213.64000000000001,1,Active
+DEV0184,SUB0100,Mobile,Large,India,Karnataka,Bengaluru,10,152.68,1,Active
+DEV0185,SUB0350,Smart Display,Large,UK,Scotland,Edinburgh,5,51.879999999999995,1,Active
+DEV0186,SUB0605,Smart TV,Medium,Australia,Queensland,Brisbane,10,131.37,1,Active
+DEV0187,SUB0532,Tablet,Small,India,Telangana,Hyderabad,13,174.05,1,Active
+DEV0188,SUB0127,Smart Display,Small,UK,England,London,14,182.52,1,Active
+DEV0189,SUB0071,Mobile,Medium,India,Telangana,Hyderabad,12,173.17,1,Active
+DEV0190,SUB0010,Tablet,Medium,UK,England,London,14,170.63,1,Active
+DEV0191,SUB0592,Smart Display,Extra Large,UK,Scotland,Edinburgh,12,124.11,1,Active
+DEV0192,SUB0764,Tablet,Small,Canada,Quebec,Montreal,17,215.11,1,Active
+DEV0193,SUB0692,Tablet,Extra Large,Australia,Queensland,Brisbane,14,254.43,1,Active
+DEV0194,SUB0695,Smart Display,Large,UK,England,Manchester,19,203.62,1,Active
+DEV0195,SUB0193,Smart Display,Extra Large,Australia,Queensland,Brisbane,17,211.29,1,Active
+DEV0196,SUB0737,Smart Display,Large,USA,New York,New York City,17,332.4,1,Active
+DEV0197,SUB0583,Tablet,Large,USA,Illinois,Chicago,14,218.42000000000002,1,Active
+DEV0198,SUB0637,Smart Display,Small,Canada,Ontario,Toronto,15,208.01,1,Active
+DEV0199,SUB0093,Smart TV,Small,Canada,Quebec,Montreal,9,95.14,1,Active
+DEV0200,SUB0489,Smart Display,Large,India,Karnataka,Bengaluru,11,175.79,1,Active
+DEV0201,SUB0589,Smart TV,Large,Canada,British Columbia,Vancouver,16,164.45,1,Active
+DEV0202,SUB0424,Smart Display,Medium,Australia,Queensland,Brisbane,5,49.89,1,Active
+DEV0203,SUB0067,Smart TV,Medium,Canada,Ontario,Toronto,13,176.63,1,Active
+DEV0204,SUB0532,Smart Display,Medium,India,Telangana,Hyderabad,10,131.02,1,Active
+DEV0205,SUB0271,Tablet,Medium,USA,California,Los Angeles,16,230.95,1,Active
+DEV0206,SUB0547,Smart TV,Medium,Australia,New South Wales,Sydney,10,130.7,1,Active
+DEV0207,SUB0540,Smart TV,Small,Australia,Victoria,Melbourne,13,180.27,1,Active
+DEV0208,SUB0723,Tablet,Extra Large,USA,Texas,Houston,14,168.98,1,Active
+DEV0209,SUB0678,Smart Display,Large,USA,New York,New York City,10,95.27000000000001,1,Active
+DEV0210,SUB0579,Tablet,Large,UK,Scotland,Edinburgh,13,218.3,1,Active
+DEV0211,SUB0103,Smart TV,Small,UK,England,London,8,77.91,1,Active
+DEV0212,SUB0135,Tablet,Medium,UK,England,London,10,194.54,1,Active
+DEV0213,SUB0288,Smart Display,Medium,India,Tamil Nadu,Chennai,13,178.37,1,Active
+DEV0214,SUB0939,Mobile,Medium,Canada,Ontario,Toronto,15,187.92000000000002,1,Active
+DEV0215,SUB0572,Smart TV,Large,India,Delhi,New Delhi,15,216.57,1,Active
+DEV0216,SUB0885,Smart TV,Extra Large,USA,Texas,Houston,20,285.98,1,Active
+DEV0217,SUB0617,Mobile,Extra Large,USA,Illinois,Chicago,15,268.48,1,Active
+DEV0218,SUB0141,Tablet,Medium,Australia,New South Wales,Sydney,8,118.19,1,Active
+DEV0219,SUB0007,Tablet,Extra Large,USA,Texas,Houston,10,174.79,1,Active
+DEV0220,SUB0347,Smart TV,Large,India,Tamil Nadu,Chennai,10,135.9,1,Active
+DEV0221,SUB0926,Mobile,Extra Large,UK,Scotland,Edinburgh,12,192.69,1,Active
+DEV0222,SUB0292,Smart Display,Medium,Australia,Queensland,Brisbane,15,236.26000000000002,1,Active
+DEV0223,SUB0432,Smart Display,Large,UK,Scotland,Edinburgh,12,119.49,1,Active
+DEV0224,SUB0476,Mobile,Large,Canada,Ontario,Toronto,14,275.15,1,Active
+DEV0225,SUB0158,Mobile,Medium,UK,England,London,15,301.95,1,Active
+DEV0226,SUB0784,Smart Display,Medium,USA,California,Los Angeles,5,83.81,1,Active
+DEV0227,SUB0434,Smart Display,Medium,India,Maharashtra,Mumbai,11,189.26,1,Active
+DEV0228,SUB0844,Tablet,Small,Canada,British Columbia,Vancouver,13,144.23,1,Active
+DEV0229,SUB0422,Tablet,Extra Large,India,Delhi,New Delhi,18,259.84,1,Active
+DEV0230,SUB0808,Mobile,Medium,USA,Illinois,Chicago,12,143.07,1,Active
+DEV0231,SUB0328,Smart Display,Medium,UK,Scotland,Edinburgh,11,223.67000000000002,1,Active
+DEV0232,SUB0083,Smart TV,Small,India,Delhi,New Delhi,22,272.24,1,Active
+DEV0233,SUB0424,Smart TV,Large,Australia,Queensland,Brisbane,16,189.79,1,Active
+DEV0234,SUB0451,Mobile,Large,UK,Scotland,Edinburgh,16,300.71,1,Active
+DEV0235,SUB0701,Mobile,Extra Large,UK,England,London,16,189.32,1,Active
+DEV0236,SUB0420,Mobile,Extra Large,Canada,Ontario,Toronto,10,175.21,1,Active
+DEV0237,SUB0833,Tablet,Large,Canada,Quebec,Montreal,17,217.21,1,Active
+DEV0238,SUB0462,Mobile,Large,India,Telangana,Hyderabad,18,232.55,1,Active
+DEV0239,SUB0214,Mobile,Medium,Canada,Ontario,Toronto,11,167.09,1,Active
+DEV0240,SUB0605,Smart TV,Extra Large,Australia,Queensland,Brisbane,12,163.12,1,Active
+DEV0241,SUB0410,Mobile,Small,Australia,Queensland,Brisbane,13,238.02,1,Active
+DEV0242,SUB0583,Mobile,Large,USA,Illinois,Chicago,13,197.4,1,Active
+DEV0243,SUB0158,Smart Display,Medium,UK,England,London,16,240.51999999999998,1,Active
+DEV0244,SUB0506,Smart TV,Small,UK,England,Manchester,14,170.64,1,Active
+DEV0245,SUB0241,Smart TV,Medium,UK,England,London,11,267.31,1,Active
+DEV0246,SUB0140,Smart TV,Extra Large,UK,England,Manchester,14,133.44,1,Active
+DEV0247,SUB0794,Smart Display,Small,Australia,Queensland,Brisbane,13,272.95,1,Active
+DEV0248,SUB0925,Tablet,Large,Canada,British Columbia,Vancouver,19,344.56,1,Active
+DEV0249,SUB0162,Smart Display,Large,India,Tamil Nadu,Chennai,16,211.42,1,Active
+DEV0250,SUB0421,Mobile,Medium,Australia,Victoria,Melbourne,19,245.23,1,Active
+DEV0251,SUB0450,Tablet,Small,Canada,Quebec,Montreal,21,313.44,1,Active
+DEV0252,SUB0676,Mobile,Medium,UK,England,London,14,264.63,1,Active
+DEV0253,SUB0517,Mobile,Small,Australia,Victoria,Melbourne,20,334.61,1,Active
+DEV0254,SUB0295,Tablet,Medium,Canada,Quebec,Montreal,13,93.44,1,Active
+DEV0255,SUB0400,Smart TV,Large,Canada,British Columbia,Vancouver,9,126.62,1,Active
+DEV0256,SUB0596,Smart Display,Medium,Canada,Quebec,Montreal,11,173.82,1,Active
+DEV0257,SUB0022,Smart Display,Small,Australia,Victoria,Melbourne,16,199.31,1,Active
+DEV0258,SUB0386,Tablet,Medium,Australia,Victoria,Melbourne,15,136.63,1,Active
+DEV0259,SUB0540,Tablet,Medium,Australia,Victoria,Melbourne,14,290.35,1,Active
+DEV0260,SUB0736,Tablet,Medium,Australia,Victoria,Melbourne,17,207.75,1,Active
+DEV0261,SUB0368,Smart TV,Small,UK,England,London,17,241.91,1,Active
+DEV0262,SUB0981,Mobile,Large,UK,England,Manchester,18,248.65,1,Active
+DEV0263,SUB0680,Smart Display,Medium,India,Delhi,New Delhi,10,118.58,1,Active
+DEV0264,SUB0587,Mobile,Medium,Australia,Victoria,Melbourne,11,150.3,1,Active
+DEV0265,SUB0410,Tablet,Medium,Australia,Queensland,Brisbane,20,261.63,1,Active
+DEV0266,SUB0859,Smart TV,Small,UK,Scotland,Edinburgh,9,144.5,1,Active
+DEV0267,SUB0097,Smart Display,Extra Large,India,Delhi,New Delhi,12,184.01,1,Active
+DEV0268,SUB0018,Tablet,Extra Large,Australia,New South Wales,Sydney,12,150.77,1,Active
+DEV0269,SUB0426,Smart Display,Small,UK,Scotland,Edinburgh,9,44.87,1,Active
+DEV0270,SUB0328,Tablet,Medium,UK,Scotland,Edinburgh,13,221.73000000000002,1,Active
+DEV0271,SUB0464,Mobile,Extra Large,USA,California,Los Angeles,13,252.86,1,Active
+DEV0272,SUB0714,Mobile,Extra Large,USA,Illinois,Chicago,12,202.79,1,Active
+DEV0273,SUB0678,Smart TV,Extra Large,USA,New York,New York City,15,271.71999999999997,1,Active
+DEV0274,SUB0362,Smart Display,Small,Canada,Ontario,Toronto,14,137.47,1,Active
+DEV0275,SUB0856,Smart Display,Small,Australia,Victoria,Melbourne,14,251.44,1,Active
+DEV0276,SUB0082,Smart Display,Small,India,Maharashtra,Mumbai,13,228.54000000000002,1,Active
+DEV0277,SUB0917,Tablet,Small,UK,England,London,17,212.42000000000002,1,Active
+DEV0278,SUB0414,Mobile,Medium,India,Delhi,New Delhi,16,273.13,1,Active
+DEV0279,SUB0569,Smart Display,Small,UK,England,Manchester,11,190.52,1,Active
+DEV0280,SUB0107,Tablet,Medium,UK,England,London,13,129.35,1,Active
+DEV0281,SUB0335,Smart TV,Medium,USA,Texas,Houston,9,82.28,1,Active
+DEV0282,SUB0935,Tablet,Medium,Canada,Ontario,Toronto,14,172.13,1,Active
+DEV0283,SUB0556,Mobile,Small,Australia,Queensland,Brisbane,11,188.3,1,Active
+DEV0284,SUB0131,Smart TV,Small,Canada,Quebec,Montreal,8,70.46000000000001,1,Active
+DEV0285,SUB0755,Smart TV,Extra Large,Australia,Queensland,Brisbane,14,210.09,1,Active
+DEV0286,SUB0954,Tablet,Medium,UK,Scotland,Edinburgh,14,217.23,1,Active
+DEV0287,SUB0037,Smart TV,Small,Canada,Quebec,Montreal,16,231.24,1,Active
+DEV0288,SUB0297,Smart TV,Small,USA,New York,New York City,14,202.45,1,Active
+DEV0289,SUB0662,Smart TV,Small,USA,California,Los Angeles,8,105.81,1,Active
+DEV0290,SUB0660,Smart TV,Medium,USA,California,Los Angeles,12,134.86,1,Active
+DEV0291,SUB0276,Smart Display,Small,USA,Texas,Houston,18,295.54,1,Active
+DEV0292,SUB0585,Smart TV,Large,UK,England,London,17,144.31,1,Active
+DEV0293,SUB0951,Smart Display,Extra Large,UK,Scotland,Edinburgh,21,230.69,1,Active
+DEV0294,SUB0429,Smart TV,Large,Canada,Quebec,Montreal,14,219.3,1,Active
+DEV0295,SUB0858,Mobile,Extra Large,UK,Scotland,Edinburgh,14,163.34,1,Active
+DEV0296,SUB0425,Mobile,Extra Large,India,Delhi,New Delhi,8,128.72,1,Active
+DEV0297,SUB0001,Tablet,Large,USA,Texas,Houston,16,177.60999999999999,1,Active
+DEV0298,SUB0724,Tablet,Medium,UK,England,London,17,218.09,1,Active
+DEV0299,SUB0115,Smart TV,Small,Australia,Queensland,Brisbane,9,141.75,1,Active
+DEV0300,SUB0008,Tablet,Medium,Canada,Quebec,Montreal,11,188.9,1,Active
+DEV0301,SUB0489,Smart TV,Medium,India,Karnataka,Bengaluru,14,217.02,1,Active
+DEV0302,SUB0080,Tablet,Extra Large,UK,England,Manchester,18,363.65999999999997,1,Active
+DEV0303,SUB0896,Smart TV,Extra Large,India,Karnataka,Bengaluru,7,80.98,1,Active
+DEV0304,SUB0478,Smart Display,Small,UK,Scotland,Edinburgh,16,225.95000000000002,1,Active
+DEV0305,SUB0449,Smart TV,Extra Large,Canada,British Columbia,Vancouver,12,130.9,1,Active
+DEV0306,SUB0105,Smart TV,Small,USA,New York,New York City,8,83.14,1,Active
+DEV0307,SUB0079,Smart TV,Medium,India,Delhi,New Delhi,8,75.35,1,Active
+DEV0308,SUB0746,Smart Display,Extra Large,Australia,Victoria,Melbourne,11,198.56,1,Active
+DEV0309,SUB0169,Tablet,Large,Australia,Victoria,Melbourne,16,195.99,1,Active
+DEV0310,SUB0437,Mobile,Large,UK,Scotland,Edinburgh,14,236.66,1,Active
+DEV0311,SUB0627,Tablet,Extra Large,Australia,New South Wales,Sydney,12,172.28,1,Active
+DEV0312,SUB0840,Smart Display,Extra Large,Canada,Quebec,Montreal,9,151.76,1,Active
+DEV0313,SUB0215,Smart Display,Medium,USA,Illinois,Chicago,10,177.95,1,Active
+DEV0314,SUB0321,Mobile,Extra Large,USA,Texas,Houston,16,223.35999999999999,1,Active
+DEV0315,SUB0177,Smart Display,Extra Large,UK,England,London,17,198.16,1,Active
+DEV0316,SUB0512,Tablet,Medium,Canada,Ontario,Toronto,20,319.99,1,Active
+DEV0317,SUB0192,Mobile,Medium,Canada,Quebec,Montreal,11,105.21000000000001,1,Active
+DEV0318,SUB0060,Smart Display,Extra Large,Canada,British Columbia,Vancouver,15,222.48,1,Active
+DEV0319,SUB0503,Smart Display,Extra Large,Canada,Ontario,Toronto,13,217.67000000000002,1,Active
+DEV0320,SUB0644,Smart TV,Large,Australia,Queensland,Brisbane,13,135.32,1,Active
+DEV0321,SUB0516,Mobile,Medium,USA,California,Los Angeles,11,194.6,1,Active
+DEV0322,SUB0945,Mobile,Large,India,Telangana,Hyderabad,10,83.34,1,Active
+DEV0323,SUB0177,Smart Display,Small,UK,England,London,12,142.88,1,Active
+DEV0324,SUB0308,Mobile,Small,USA,Illinois,Chicago,17,199.62,1,Active
+DEV0325,SUB0759,Smart Display,Medium,Australia,Queensland,Brisbane,15,200.16,1,Active
+DEV0326,SUB0056,Smart Display,Extra Large,Canada,Quebec,Montreal,15,197.02,1,Active
+DEV0327,SUB0792,Tablet,Extra Large,USA,Illinois,Chicago,9,69.77,1,Active
+DEV0328,SUB0526,Smart Display,Extra Large,UK,England,London,10,141.4,1,Active
+DEV0329,SUB0336,Smart Display,Large,USA,California,Los Angeles,7,79.38,1,Active
+DEV0330,SUB0390,Tablet,Extra Large,USA,California,Los Angeles,7,79.66,1,Active
+DEV0331,SUB0108,Tablet,Small,USA,New York,New York City,14,145.35,1,Active
+DEV0332,SUB0427,Smart Display,Large,USA,California,Los Angeles,12,156.95999999999998,1,Active
+DEV0333,SUB0627,Mobile,Extra Large,Australia,New South Wales,Sydney,17,226.18,1,Active
+DEV0334,SUB0846,Mobile,Small,USA,New York,New York City,10,121.12,1,Active
+DEV0335,SUB0998,Smart TV,Small,Australia,New South Wales,Sydney,21,365.24,1,Active
+DEV0336,SUB0100,Smart TV,Extra Large,India,Karnataka,Bengaluru,15,187.15,1,Active
+DEV0337,SUB0484,Smart TV,Medium,Canada,Quebec,Montreal,15,155.04,1,Active
+DEV0338,SUB0776,Smart Display,Medium,Australia,Queensland,Brisbane,13,154.67000000000002,1,Active
+DEV0339,SUB0704,Mobile,Large,USA,California,Los Angeles,19,228.79999999999998,1,Active
+DEV0340,SUB0308,Tablet,Large,USA,Illinois,Chicago,8,98.03,1,Active
+DEV0341,SUB0215,Mobile,Large,USA,Illinois,Chicago,11,228.92000000000002,1,Active
+DEV0342,SUB0142,Smart Display,Extra Large,UK,England,London,14,271.27,1,Active
+DEV0343,SUB0150,Tablet,Small,Canada,Quebec,Montreal,16,262.73,1,Active
+DEV0344,SUB0951,Smart TV,Large,UK,Scotland,Edinburgh,12,153.56,1,Active
+DEV0345,SUB0488,Mobile,Large,UK,Scotland,Edinburgh,11,148.54,1,Active
+DEV0346,SUB0794,Tablet,Extra Large,Australia,Queensland,Brisbane,19,193.56,1,Active
+DEV0347,SUB0236,Tablet,Large,UK,England,London,15,133.98,1,Active
+DEV0348,SUB0820,Tablet,Large,UK,Scotland,Edinburgh,17,189.09,1,Active
+DEV0349,SUB0297,Smart Display,Small,USA,New York,New York City,15,176.62,1,Active
+DEV0350,SUB0856,Smart TV,Large,Australia,Victoria,Melbourne,12,121.36,1,Active
+DEV0351,SUB0195,Smart TV,Medium,Australia,New South Wales,Sydney,12,190.39,1,Active
+DEV0352,SUB0063,Smart TV,Medium,Australia,New South Wales,Sydney,13,200.5,1,Active
+DEV0353,SUB0726,Mobile,Medium,USA,New York,New York City,23,232.36,1,Active
+DEV0354,SUB0360,Smart TV,Large,UK,England,Manchester,13,175.32,1,Active
+DEV0355,SUB0409,Smart TV,Large,India,Karnataka,Bengaluru,11,116.61999999999999,1,Active
+DEV0356,SUB0724,Smart Display,Extra Large,UK,England,London,11,158.34,1,Active
+DEV0357,SUB0928,Mobile,Small,Australia,Queensland,Brisbane,15,129.01,1,Active
+DEV0358,SUB0156,Tablet,Medium,India,Delhi,New Delhi,13,143.65,1,Active
+DEV0359,SUB0465,Tablet,Medium,Canada,British Columbia,Vancouver,15,212.0,1,Active
+DEV0360,SUB0318,Smart TV,Large,India,Maharashtra,Mumbai,12,241.95,1,Active
+DEV0361,SUB0303,Smart TV,Medium,India,Delhi,New Delhi,13,224.13,1,Active
+DEV0362,SUB0233,Smart Display,Small,India,Telangana,Hyderabad,23,401.31,1,Active
+DEV0363,SUB0164,Smart Display,Small,Canada,Quebec,Montreal,11,150.66,1,Active
+DEV0364,SUB0545,Smart Display,Extra Large,USA,California,Los Angeles,5,66.79,1,Active
+DEV0365,SUB0751,Mobile,Small,Canada,British Columbia,Vancouver,14,203.21,1,Active
+DEV0366,SUB0675,Smart Display,Small,UK,England,Manchester,11,103.87,1,Active
+DEV0367,SUB0082,Smart Display,Medium,India,Maharashtra,Mumbai,10,88.02,1,Active
+DEV0368,SUB0783,Smart Display,Extra Large,USA,Texas,Houston,9,139.81,1,Active
+DEV0369,SUB0970,Smart Display,Small,Canada,Ontario,Toronto,8,147.17,1,Active
+DEV0370,SUB0092,Smart TV,Small,Australia,Queensland,Brisbane,13,206.43,1,Active
+DEV0371,SUB0374,Smart Display,Medium,USA,California,Los Angeles,12,191.73,1,Active
+DEV0372,SUB0715,Smart TV,Medium,Canada,Ontario,Toronto,17,195.42,1,Active
+DEV0373,SUB0144,Smart Display,Large,Australia,New South Wales,Sydney,6,81.93,1,Active
+DEV0374,SUB0688,Mobile,Extra Large,Canada,Quebec,Montreal,15,168.61,1,Active
+DEV0375,SUB0353,Smart Display,Extra Large,India,Karnataka,Bengaluru,15,171.47,1,Active
+DEV0376,SUB0611,Smart TV,Small,USA,Texas,Houston,13,213.54,1,Active
+DEV0377,SUB0800,Smart Display,Extra Large,USA,Illinois,Chicago,14,264.98,1,Active
+DEV0378,SUB0656,Smart Display,Small,India,Maharashtra,Mumbai,13,240.97,1,Active
+DEV0379,SUB0873,Smart Display,Medium,USA,New York,New York City,9,122.34,1,Active
+DEV0380,SUB0760,Mobile,Extra Large,UK,England,London,22,240.72,1,Active
+DEV0381,SUB0876,Smart Display,Extra Large,Australia,New South Wales,Sydney,9,95.63,1,Active
+DEV0382,SUB0575,Mobile,Medium,India,Delhi,New Delhi,15,200.0,1,Active
+DEV0383,SUB0209,Smart TV,Extra Large,USA,Texas,Houston,17,274.67,1,Active
+DEV0384,SUB0424,Mobile,Extra Large,Australia,Queensland,Brisbane,10,205.31,1,Active
+DEV0385,SUB0734,Mobile,Small,Australia,Queensland,Brisbane,17,251.77,1,Active
+DEV0386,SUB0659,Mobile,Extra Large,Australia,Queensland,Brisbane,13,152.43,1,Active
+DEV0387,SUB0565,Smart Display,Small,Australia,Victoria,Melbourne,16,262.95,1,Active
+DEV0388,SUB0515,Mobile,Medium,India,Delhi,New Delhi,13,240.48000000000002,1,Active
+DEV0389,SUB0896,Mobile,Medium,India,Karnataka,Bengaluru,16,206.46,1,Active
+DEV0390,SUB0012,Smart TV,Large,Australia,Victoria,Melbourne,12,178.94,1,Active
+DEV0391,SUB0690,Mobile,Small,Canada,Quebec,Montreal,15,169.32,1,Active
+DEV0392,SUB0776,Tablet,Large,Australia,Queensland,Brisbane,9,113.07000000000001,1,Active
+DEV0393,SUB0775,Smart TV,Large,Australia,Victoria,Melbourne,11,185.82,1,Active
+DEV0394,SUB0208,Smart TV,Medium,Canada,British Columbia,Vancouver,15,170.78,1,Active
+DEV0395,SUB0929,Smart Display,Extra Large,India,Telangana,Hyderabad,14,254.31,1,Active
+DEV0396,SUB0630,Smart TV,Small,Australia,Queensland,Brisbane,6,125.41,1,Active
+DEV0397,SUB0614,Smart Display,Extra Large,India,Delhi,New Delhi,11,132.85,1,Active
+DEV0398,SUB0918,Tablet,Large,UK,Scotland,Edinburgh,14,245.39000000000001,1,Active
+DEV0399,SUB0185,Smart TV,Large,India,Delhi,New Delhi,17,222.97,1,Active
+DEV0400,SUB0444,Mobile,Small,USA,Texas,Houston,12,126.86,1,Active
+DEV0401,SUB0493,Mobile,Large,Canada,Ontario,Toronto,21,317.34,1,Active
+DEV0402,SUB0320,Tablet,Medium,Canada,Quebec,Montreal,20,269.3,1,Active
+DEV0403,SUB0242,Tablet,Extra Large,Australia,Victoria,Melbourne,12,178.08,1,Active
+DEV0404,SUB0500,Tablet,Small,India,Delhi,New Delhi,8,143.41,1,Active
+DEV0405,SUB0295,Smart Display,Medium,Canada,Quebec,Montreal,13,182.05,1,Active
+DEV0406,SUB0704,Mobile,Large,USA,California,Los Angeles,13,240.11,1,Active
+DEV0407,SUB0012,Tablet,Medium,Australia,Victoria,Melbourne,9,170.98,1,Active
+DEV0408,SUB0347,Mobile,Extra Large,India,Tamil Nadu,Chennai,11,184.98,1,Active
+DEV0409,SUB0469,Tablet,Large,India,Karnataka,Bengaluru,9,85.97999999999999,1,Active
+DEV0410,SUB0251,Tablet,Extra Large,UK,Scotland,Edinburgh,11,225.04,1,Active
+DEV0411,SUB0601,Smart TV,Extra Large,USA,California,Los Angeles,27,427.55,1,Active
+DEV0412,SUB0690,Smart Display,Large,Canada,Quebec,Montreal,15,211.81,1,Active
+DEV0413,SUB0505,Smart TV,Medium,UK,England,Manchester,10,144.79,1,Active
+DEV0414,SUB0473,Smart Display,Small,UK,England,Manchester,16,152.6,1,Active
+DEV0415,SUB0135,Smart TV,Medium,UK,England,London,8,159.64,1,Active
+DEV0416,SUB0398,Mobile,Large,Canada,Ontario,Toronto,12,217.27,1,Active
+DEV0417,SUB0155,Mobile,Large,Australia,New South Wales,Sydney,12,147.16,1,Active
+DEV0418,SUB0582,Mobile,Large,Australia,Queensland,Brisbane,9,57.05,1,Active
+DEV0419,SUB0500,Smart TV,Small,India,Delhi,New Delhi,13,114.06,1,Active
+DEV0420,SUB0237,Smart TV,Large,Australia,New South Wales,Sydney,9,87.91,1,Active
+DEV0421,SUB0700,Smart Display,Small,India,Maharashtra,Mumbai,14,115.14,1,Active
+DEV0422,SUB0073,Smart TV,Extra Large,Canada,Quebec,Montreal,10,125.3,1,Active
+DEV0423,SUB0817,Smart Display,Large,UK,England,London,9,154.21,1,Active
+DEV0424,SUB0830,Smart Display,Medium,Australia,New South Wales,Sydney,7,126.02,1,Active
+DEV0425,SUB0115,Smart Display,Extra Large,Australia,Queensland,Brisbane,15,148.69,1,Active
+DEV0426,SUB0175,Mobile,Medium,Canada,Ontario,Toronto,9,171.87,1,Active
+DEV0427,SUB0671,Smart TV,Small,UK,England,London,13,249.76,1,Active
+DEV0428,SUB0897,Smart Display,Small,India,Karnataka,Bengaluru,15,203.19,1,Active
+DEV0429,SUB0607,Tablet,Small,USA,New York,New York City,15,227.23000000000002,1,Active
+DEV0430,SUB0924,Tablet,Medium,India,Delhi,New Delhi,13,193.58,1,Active
+DEV0431,SUB0772,Smart Display,Large,UK,Scotland,Edinburgh,5,155.20999999999998,1,Active
+DEV0432,SUB0680,Smart TV,Extra Large,India,Delhi,New Delhi,12,128.20000000000002,1,Active
+DEV0433,SUB0455,Mobile,Large,UK,England,Manchester,14,207.49,1,Active
+DEV0434,SUB0220,Tablet,Medium,Australia,New South Wales,Sydney,10,142.01,1,Active
+DEV0435,SUB0586,Smart TV,Large,USA,Illinois,Chicago,14,230.1,1,Active
+DEV0436,SUB0365,Smart TV,Small,India,Maharashtra,Mumbai,12,165.12,1,Active
+DEV0437,SUB0159,Smart TV,Extra Large,USA,New York,New York City,11,163.20000000000002,1,Active
+DEV0438,SUB0997,Smart TV,Small,India,Delhi,New Delhi,15,260.19,1,Active
+DEV0439,SUB0817,Tablet,Large,UK,England,London,13,219.73,1,Active
+DEV0440,SUB0295,Mobile,Large,Canada,Quebec,Montreal,17,199.22,1,Active
+DEV0441,SUB0391,Tablet,Medium,Canada,Ontario,Toronto,14,185.77,1,Active
+DEV0442,SUB0922,Smart TV,Medium,Canada,British Columbia,Vancouver,9,128.1,1,Active
+DEV0443,SUB0327,Tablet,Large,India,Tamil Nadu,Chennai,18,315.23,1,Active
+DEV0444,SUB0520,Mobile,Extra Large,Australia,Queensland,Brisbane,12,188.9,1,Active
+DEV0445,SUB0490,Tablet,Large,UK,England,Manchester,13,125.75,1,Active
+DEV0446,SUB0616,Tablet,Extra Large,India,Maharashtra,Mumbai,15,290.07,1,Active
+DEV0447,SUB0773,Smart TV,Medium,Canada,British Columbia,Vancouver,11,154.01,1,Active
+DEV0448,SUB0092,Smart Display,Medium,Australia,Queensland,Brisbane,13,206.72,1,Active
+DEV0449,SUB0846,Mobile,Medium,USA,New York,New York City,9,113.74000000000001,1,Active
+DEV0450,SUB0984,Tablet,Medium,UK,England,London,10,140.0,1,Active
+DEV0451,SUB0276,Mobile,Medium,USA,Texas,Houston,13,286.38,1,Active
+DEV0452,SUB0216,Smart Display,Small,UK,England,London,16,306.72,1,Active
+DEV0453,SUB0646,Smart TV,Medium,Australia,Victoria,Melbourne,12,232.32999999999998,1,Active
+DEV0454,SUB0480,Smart TV,Medium,USA,California,Los Angeles,8,154.69,1,Active
+DEV0455,SUB0656,Tablet,Small,India,Maharashtra,Mumbai,18,308.46,1,Active
+DEV0456,SUB0486,Smart TV,Small,Canada,Quebec,Montreal,12,242.68,1,Active
+DEV0457,SUB0791,Smart TV,Large,UK,Scotland,Edinburgh,13,124.24,1,Active
+DEV0458,SUB0872,Tablet,Extra Large,India,Karnataka,Bengaluru,6,85.11,1,Active
+DEV0459,SUB0529,Mobile,Small,UK,Scotland,Edinburgh,11,155.49,1,Active
+DEV0460,SUB0404,Smart Display,Extra Large,UK,Scotland,Edinburgh,9,151.17000000000002,1,Active
+DEV0461,SUB0318,Smart Display,Extra Large,India,Maharashtra,Mumbai,23,320.29,1,Active
+DEV0462,SUB0472,Mobile,Extra Large,USA,New York,New York City,15,226.02,1,Active
+DEV0463,SUB0152,Tablet,Small,USA,New York,New York City,20,325.52,1,Active
+DEV0464,SUB0055,Smart Display,Small,USA,New York,New York City,15,273.4,1,Active
+DEV0465,SUB0507,Smart Display,Extra Large,Australia,New South Wales,Sydney,14,172.98,1,Active
+DEV0466,SUB0171,Smart TV,Small,USA,New York,New York City,12,222.60000000000002,1,Active
+DEV0467,SUB0896,Tablet,Extra Large,India,Karnataka,Bengaluru,11,156.96,1,Active
+DEV0468,SUB0552,Tablet,Medium,UK,Scotland,Edinburgh,15,243.44,1,Active
+DEV0469,SUB0979,Mobile,Large,UK,England,Manchester,9,102.75,1,Active
+DEV0470,SUB0790,Tablet,Large,UK,England,Manchester,15,189.73999999999998,1,Active
+DEV0471,SUB0080,Mobile,Extra Large,UK,England,Manchester,15,147.25,1,Active
+DEV0472,SUB0521,Mobile,Large,India,Tamil Nadu,Chennai,12,158.43,1,Active
+DEV0473,SUB0902,Mobile,Medium,UK,England,London,17,155.13,1,Active
+DEV0474,SUB0644,Smart Display,Large,Australia,Queensland,Brisbane,14,262.89,1,Active
+DEV0475,SUB0478,Mobile,Medium,UK,Scotland,Edinburgh,11,173.66,1,Active
+DEV0476,SUB0255,Tablet,Extra Large,Australia,Queensland,Brisbane,13,197.04,1,Active
+DEV0477,SUB0682,Mobile,Extra Large,Australia,New South Wales,Sydney,7,58.14000000000001,1,Active
+DEV0478,SUB0169,Mobile,Large,Australia,Victoria,Melbourne,17,288.98,1,Active
+DEV0479,SUB0154,Mobile,Medium,Canada,Quebec,Montreal,12,254.54000000000002,1,Active
+DEV0480,SUB0789,Smart TV,Large,UK,England,Manchester,13,130.93,1,Active
+DEV0481,SUB0480,Tablet,Extra Large,USA,California,Los Angeles,14,236.68,1,Active
+DEV0482,SUB0828,Mobile,Large,USA,New York,New York City,21,302.3,1,Active
+DEV0483,SUB0596,Smart Display,Extra Large,Canada,Quebec,Montreal,16,238.4,1,Active
+DEV0484,SUB0539,Smart Display,Medium,UK,England,London,6,180.4,1,Active
+DEV0485,SUB0990,Tablet,Small,USA,New York,New York City,9,124.61,1,Active
+DEV0486,SUB0024,Mobile,Extra Large,UK,Scotland,Edinburgh,10,173.88,1,Active
+DEV0487,SUB0279,Smart TV,Extra Large,USA,California,Los Angeles,12,161.48,1,Active
+DEV0488,SUB0428,Tablet,Small,UK,England,Manchester,11,203.45,1,Active
+DEV0489,SUB0947,Tablet,Medium,USA,New York,New York City,20,277.91,1,Active
+DEV0490,SUB0795,Mobile,Large,Australia,Victoria,Melbourne,10,130.65,1,Active
+DEV0491,SUB0141,Mobile,Large,Australia,New South Wales,Sydney,14,188.81,1,Active
+DEV0492,SUB0545,Tablet,Small,USA,California,Los Angeles,12,103.62,1,Active
+DEV0493,SUB0325,Smart Display,Small,Canada,Quebec,Montreal,18,306.62,1,Active
+DEV0494,SUB0510,Smart TV,Large,UK,England,London,19,283.87,1,Active
+DEV0495,SUB0226,Mobile,Small,Canada,British Columbia,Vancouver,18,219.82,1,Active
+DEV0496,SUB0377,Smart Display,Small,USA,New York,New York City,19,233.29,1,Active
+DEV0497,SUB0594,Mobile,Large,USA,New York,New York City,12,137.85,1,Active
+DEV0498,SUB0652,Smart TV,Medium,USA,California,Los Angeles,13,207.87,1,Active
+DEV0499,SUB0778,Tablet,Small,India,Tamil Nadu,Chennai,8,120.44,1,Active
+DEV0500,SUB0182,Smart TV,Extra Large,India,Telangana,Hyderabad,12,200.77,1,Active
+DEV0501,SUB0894,Mobile,Medium,Canada,Quebec,Montreal,9,138.58,1,Active
+DEV0502,SUB0012,Smart TV,Extra Large,Australia,Victoria,Melbourne,12,213.1,1,Active
+DEV0503,SUB0141,Smart TV,Extra Large,Australia,New South Wales,Sydney,15,225.98,1,Active
+DEV0504,SUB0094,Mobile,Medium,USA,New York,New York City,9,129.09,1,Active
+DEV0505,SUB0927,Smart TV,Extra Large,Canada,Quebec,Montreal,15,250.35,1,Active
+DEV0506,SUB0409,Smart TV,Extra Large,India,Karnataka,Bengaluru,11,154.31,1,Active
+DEV0507,SUB0510,Mobile,Small,UK,England,London,14,164.65,1,Active
+DEV0508,SUB0035,Smart Display,Medium,Canada,Ontario,Toronto,17,218.21,1,Active
+DEV0509,SUB0219,Tablet,Medium,Canada,Quebec,Montreal,10,189.75,1,Active
+DEV0510,SUB0394,Smart Display,Large,UK,England,Manchester,15,246.51,1,Active
+DEV0511,SUB0466,Mobile,Extra Large,Australia,Queensland,Brisbane,14,143.79,1,Active
+DEV0512,SUB0593,Smart Display,Extra Large,UK,England,London,10,121.59,1,Active
+DEV0513,SUB0807,Smart Display,Small,Canada,Quebec,Montreal,16,210.03,1,Active
+DEV0514,SUB0055,Tablet,Medium,USA,New York,New York City,14,162.66,1,Active
+DEV0515,SUB0244,Smart Display,Extra Large,Canada,British Columbia,Vancouver,16,204.43,1,Active
+DEV0516,SUB0420,Mobile,Extra Large,Canada,Ontario,Toronto,14,159.04999999999998,1,Active
+DEV0517,SUB0579,Smart Display,Large,UK,Scotland,Edinburgh,16,214.09,1,Active
+DEV0518,SUB0435,Smart TV,Extra Large,India,Tamil Nadu,Chennai,13,145.48,1,Active
+DEV0519,SUB0604,Smart Display,Medium,India,Telangana,Hyderabad,14,238.20000000000002,1,Active
+DEV0520,SUB0179,Smart TV,Extra Large,Canada,Quebec,Montreal,14,191.53,1,Active
+DEV0521,SUB0146,Smart Display,Small,India,Karnataka,Bengaluru,17,242.35,1,Active
+DEV0522,SUB0849,Mobile,Extra Large,India,Telangana,Hyderabad,14,192.31,1,Active
+DEV0523,SUB0482,Tablet,Small,Canada,British Columbia,Vancouver,13,165.46,1,Active
+DEV0524,SUB0343,Mobile,Small,USA,California,Los Angeles,15,254.51,1,Active
+DEV0525,SUB0024,Smart Display,Small,UK,Scotland,Edinburgh,14,169.16,1,Active
+DEV0526,SUB0545,Smart Display,Medium,USA,California,Los Angeles,11,204.60000000000002,1,Active
+DEV0527,SUB0546,Smart Display,Small,USA,Illinois,Chicago,10,139.81,1,Active
+DEV0528,SUB0172,Smart Display,Large,USA,New York,New York City,12,219.31,1,Active
+DEV0529,SUB0470,Smart TV,Small,Canada,British Columbia,Vancouver,12,173.28,1,Active
+DEV0530,SUB0217,Smart Display,Medium,Canada,Quebec,Montreal,10,163.28,1,Active
+DEV0531,SUB0242,Mobile,Extra Large,Australia,Victoria,Melbourne,13,171.99,1,Active
+DEV0532,SUB0263,Smart TV,Medium,USA,Illinois,Chicago,11,139.69,1,Active
+DEV0533,SUB0504,Tablet,Large,Canada,British Columbia,Vancouver,13,135.54,1,Active
+DEV0534,SUB0941,Tablet,Large,Canada,British Columbia,Vancouver,11,191.7,1,Active
+DEV0535,SUB0583,Tablet,Medium,USA,Illinois,Chicago,13,287.59,1,Active
+DEV0536,SUB0533,Mobile,Large,India,Tamil Nadu,Chennai,17,122.52,1,Active
+DEV0537,SUB0632,Smart TV,Extra Large,Australia,Victoria,Melbourne,8,128.47,1,Active
+DEV0538,SUB0154,Smart TV,Medium,Canada,Quebec,Montreal,12,174.76,1,Active
+DEV0539,SUB0425,Tablet,Large,India,Delhi,New Delhi,12,214.46,1,Active
+DEV0540,SUB0139,Mobile,Small,Australia,Victoria,Melbourne,7,95.8,1,Active
+DEV0541,SUB0613,Mobile,Large,Canada,Quebec,Montreal,12,155.49,1,Active
+DEV0542,SUB0965,Mobile,Extra Large,Australia,Queensland,Brisbane,18,326.44,1,Active
+DEV0543,SUB0099,Mobile,Medium,Canada,British Columbia,Vancouver,13,158.37,1,Active
+DEV0544,SUB0868,Mobile,Large,Australia,New South Wales,Sydney,15,251.59,1,Active
+DEV0545,SUB0786,Smart Display,Small,Canada,British Columbia,Vancouver,12,144.31,1,Active
+DEV0546,SUB0865,Mobile,Medium,Canada,Quebec,Montreal,11,145.59,1,Active
+DEV0547,SUB0621,Mobile,Extra Large,Australia,Victoria,Melbourne,16,228.96,1,Active
+DEV0548,SUB0546,Smart Display,Medium,USA,Illinois,Chicago,21,258.3,1,Active
+DEV0549,SUB0983,Smart TV,Extra Large,Australia,Victoria,Melbourne,15,123.91000000000001,1,Active
+DEV0550,SUB0911,Smart Display,Large,Canada,Quebec,Montreal,7,71.08,1,Active
+DEV0551,SUB0190,Smart Display,Medium,India,Tamil Nadu,Chennai,14,281.1,1,Active
+DEV0552,SUB0039,Tablet,Small,USA,Texas,Houston,21,292.11,1,Active
+DEV0553,SUB0880,Mobile,Small,UK,Scotland,Edinburgh,11,85.28,1,Active
+DEV0554,SUB0508,Tablet,Large,Australia,Victoria,Melbourne,11,152.85,1,Active
+DEV0555,SUB0258,Smart Display,Medium,Australia,New South Wales,Sydney,17,253.85,1,Active
+DEV0556,SUB0254,Smart TV,Small,Australia,New South Wales,Sydney,13,145.48,1,Active
+DEV0557,SUB0132,Smart Display,Large,India,Telangana,Hyderabad,7,89.86,1,Active
+DEV0558,SUB0588,Mobile,Medium,UK,England,Manchester,8,68.57000000000001,1,Active
+DEV0559,SUB0929,Tablet,Large,India,Telangana,Hyderabad,15,215.52,1,Active
+DEV0560,SUB0406,Tablet,Medium,Australia,Victoria,Melbourne,13,162.75,1,Active
+DEV0561,SUB0931,Mobile,Medium,USA,California,Los Angeles,5,46.42,1,Active
+DEV0562,SUB0578,Tablet,Medium,Canada,British Columbia,Vancouver,16,240.47,1,Active
+DEV0563,SUB0971,Smart Display,Small,India,Tamil Nadu,Chennai,12,166.63,1,Active
+DEV0564,SUB0789,Smart TV,Large,UK,England,Manchester,8,68.47,1,Active
+DEV0565,SUB0703,Mobile,Extra Large,Canada,British Columbia,Vancouver,6,103.6,1,Active
+DEV0566,SUB0201,Mobile,Large,India,Karnataka,Bengaluru,15,140.84,1,Active
+DEV0567,SUB0763,Smart Display,Extra Large,India,Telangana,Hyderabad,17,209.28,1,Active
+DEV0568,SUB0275,Smart TV,Small,Australia,Queensland,Brisbane,7,99.14,1,Active
+DEV0569,SUB0195,Smart TV,Small,Australia,New South Wales,Sydney,13,190.28,1,Active
+DEV0570,SUB0404,Tablet,Large,UK,Scotland,Edinburgh,12,210.28,1,Active
+DEV0571,SUB0427,Tablet,Small,USA,California,Los Angeles,13,160.84,1,Active
+DEV0572,SUB0834,Smart TV,Extra Large,India,Karnataka,Bengaluru,8,127.19,1,Active
+DEV0573,SUB0308,Mobile,Medium,USA,Illinois,Chicago,14,278.43,1,Active
+DEV0574,SUB0385,Tablet,Extra Large,India,Tamil Nadu,Chennai,15,204.15,1,Active
+DEV0575,SUB0028,Tablet,Extra Large,UK,England,Manchester,8,116.06,1,Active
+DEV0576,SUB0857,Smart TV,Large,UK,England,London,9,83.53999999999999,1,Active
+DEV0577,SUB0713,Smart Display,Small,India,Maharashtra,Mumbai,11,129.9,1,Active
+DEV0578,SUB0451,Smart TV,Extra Large,UK,Scotland,Edinburgh,17,281.34,1,Active
+DEV0579,SUB0923,Mobile,Large,USA,Illinois,Chicago,9,84.77,1,Active
+DEV0580,SUB0467,Smart TV,Large,India,Tamil Nadu,Chennai,16,181.7,1,Active
+DEV0581,SUB0284,Tablet,Medium,India,Telangana,Hyderabad,13,121.66,1,Active
+DEV0582,SUB0088,Smart TV,Medium,USA,Illinois,Chicago,8,164.89,1,Active
+DEV0583,SUB0538,Tablet,Extra Large,India,Telangana,Hyderabad,11,129.03,1,Active
+DEV0584,SUB0335,Smart Display,Medium,USA,Texas,Houston,12,136.52,1,Active
+DEV0585,SUB0588,Smart TV,Extra Large,UK,England,Manchester,20,286.28,1,Active
+DEV0586,SUB0451,Smart TV,Small,UK,Scotland,Edinburgh,14,196.65,1,Active
+DEV0587,SUB0112,Tablet,Medium,Canada,Quebec,Montreal,21,398.64,1,Active
+DEV0588,SUB0840,Smart TV,Large,Canada,Quebec,Montreal,17,293.48,1,Active
+DEV0589,SUB0926,Tablet,Large,UK,Scotland,Edinburgh,16,226.24,1,Active
+DEV0590,SUB0934,Smart Display,Medium,USA,Texas,Houston,9,95.19,1,Active
+DEV0591,SUB0198,Smart TV,Large,Canada,British Columbia,Vancouver,15,157.92,1,Active
+DEV0592,SUB0168,Mobile,Small,Canada,Quebec,Montreal,19,316.46,1,Active
+DEV0593,SUB0982,Smart TV,Small,USA,New York,New York City,20,278.68,1,Active
+DEV0594,SUB0482,Smart Display,Extra Large,Canada,British Columbia,Vancouver,8,87.64,1,Active
+DEV0595,SUB0678,Tablet,Extra Large,USA,New York,New York City,10,122.59,1,Active
+DEV0596,SUB0327,Smart Display,Small,India,Tamil Nadu,Chennai,15,267.53,1,Active
+DEV0597,SUB0433,Mobile,Large,Australia,Victoria,Melbourne,15,246.25,1,Active
+DEV0598,SUB0082,Smart TV,Small,India,Maharashtra,Mumbai,15,166.89000000000001,1,Active
+DEV0599,SUB0942,Smart Display,Small,Canada,Ontario,Toronto,10,119.97,1,Active
+DEV0600,SUB0575,Mobile,Medium,India,Delhi,New Delhi,19,239.65,1,Active
+DEV0601,SUB0329,Smart Display,Small,Canada,British Columbia,Vancouver,15,165.31,1,Active
+DEV0602,SUB0613,Smart Display,Medium,Canada,Quebec,Montreal,11,160.82,1,Active
+DEV0603,SUB0707,Smart TV,Small,UK,England,London,11,94.22,1,Active
+DEV0604,SUB0488,Tablet,Small,UK,Scotland,Edinburgh,14,238.67,1,Active
+DEV0605,SUB0477,Mobile,Extra Large,UK,England,Manchester,12,154.87,1,Active
+DEV0606,SUB0773,Smart TV,Medium,Canada,British Columbia,Vancouver,8,65.22,1,Active
+DEV0607,SUB0662,Tablet,Small,USA,California,Los Angeles,9,157.34,1,Active
+DEV0608,SUB0347,Mobile,Large,India,Tamil Nadu,Chennai,9,87.28,1,Active
+DEV0609,SUB0496,Mobile,Large,India,Maharashtra,Mumbai,20,242.62,1,Active
+DEV0610,SUB0574,Mobile,Small,UK,Scotland,Edinburgh,13,145.67,1,Active
+DEV0611,SUB0864,Tablet,Large,Canada,Quebec,Montreal,17,362.44,1,Active
+DEV0612,SUB0346,Mobile,Small,UK,Scotland,Edinburgh,17,248.31,1,Active
+DEV0613,SUB0309,Mobile,Large,Australia,New South Wales,Sydney,9,155.99,1,Active
+DEV0614,SUB0748,Smart Display,Medium,Canada,Ontario,Toronto,17,238.0,1,Active
+DEV0615,SUB0588,Tablet,Extra Large,UK,England,Manchester,13,203.97,1,Active
+DEV0616,SUB0285,Mobile,Large,Australia,Victoria,Melbourne,18,147.15,1,Active
+DEV0617,SUB0295,Smart Display,Large,Canada,Quebec,Montreal,11,193.37,1,Active
+DEV0618,SUB0449,Mobile,Small,Canada,British Columbia,Vancouver,15,137.15,1,Active
+DEV0619,SUB0329,Smart Display,Large,Canada,British Columbia,Vancouver,12,211.43,1,Active
+DEV0620,SUB0856,Tablet,Extra Large,Australia,Victoria,Melbourne,11,135.97,1,Active
+DEV0621,SUB0348,Smart TV,Small,India,Delhi,New Delhi,17,136.66,1,Active
+DEV0622,SUB0561,Mobile,Large,India,Maharashtra,Mumbai,11,138.7,1,Active
+DEV0623,SUB0770,Mobile,Medium,Canada,British Columbia,Vancouver,9,114.46000000000001,1,Active
+DEV0624,SUB0776,Mobile,Large,Australia,Queensland,Brisbane,17,252.0,1,Active
+DEV0625,SUB0732,Mobile,Small,Australia,Victoria,Melbourne,17,225.41,1,Active
+DEV0626,SUB0948,Smart Display,Large,UK,England,London,13,231.97000000000003,1,Active
+DEV0627,SUB0067,Tablet,Large,Canada,Ontario,Toronto,15,173.0,1,Active
+DEV0628,SUB0834,Tablet,Large,India,Karnataka,Bengaluru,20,344.12,1,Active
+DEV0629,SUB0645,Smart TV,Medium,UK,Scotland,Edinburgh,23,257.86,1,Active
+DEV0630,SUB0461,Smart Display,Extra Large,Australia,New South Wales,Sydney,16,196.2,1,Active
+DEV0631,SUB0710,Smart TV,Large,India,Karnataka,Bengaluru,6,91.73,1,Active
+DEV0632,SUB0299,Mobile,Extra Large,Australia,Queensland,Brisbane,15,264.28,1,Active
+DEV0633,SUB0904,Mobile,Large,Canada,Quebec,Montreal,22,330.31,1,Active
+DEV0634,SUB0014,Tablet,Medium,USA,Texas,Houston,7,137.03,1,Active
+DEV0635,SUB0141,Smart Display,Large,Australia,New South Wales,Sydney,13,190.86,1,Active
+DEV0636,SUB0987,Smart Display,Extra Large,UK,England,London,14,251.47,1,Active
+DEV0637,SUB0750,Smart TV,Extra Large,Canada,Ontario,Toronto,22,224.10999999999999,1,Active
+DEV0638,SUB0936,Tablet,Large,Australia,Queensland,Brisbane,8,47.58,1,Active
+DEV0639,SUB0295,Smart Display,Medium,Canada,Quebec,Montreal,12,164.95,1,Active
+DEV0640,SUB0684,Mobile,Medium,India,Maharashtra,Mumbai,19,200.4,1,Active
+DEV0641,SUB0140,Smart Display,Extra Large,UK,England,Manchester,19,293.12,1,Active
+DEV0642,SUB0396,Mobile,Extra Large,UK,Scotland,Edinburgh,14,180.45,1,Active
+DEV0643,SUB0273,Smart TV,Medium,Canada,Quebec,Montreal,5,67.37,1,Active
+DEV0644,SUB0484,Smart Display,Large,Canada,Quebec,Montreal,23,365.34,1,Active
+DEV0645,SUB0678,Mobile,Medium,USA,New York,New York City,15,339.53999999999996,1,Active
+DEV0646,SUB0763,Smart Display,Large,India,Telangana,Hyderabad,11,212.8,1,Active
+DEV0647,SUB0291,Smart TV,Small,India,Delhi,New Delhi,8,144.21,1,Active
+DEV0648,SUB0828,Mobile,Medium,USA,New York,New York City,17,308.33,1,Active
+DEV0649,SUB0066,Tablet,Small,India,Telangana,Hyderabad,13,194.51999999999998,1,Active
+DEV0650,SUB0316,Smart Display,Medium,USA,Illinois,Chicago,16,243.97,1,Active
+DEV0651,SUB0558,Tablet,Large,UK,England,London,15,163.27,1,Active
+DEV0652,SUB0986,Smart TV,Small,Canada,Quebec,Montreal,12,136.0,1,Active
+DEV0653,SUB0452,Mobile,Small,Canada,Quebec,Montreal,18,225.67,1,Active
+DEV0654,SUB0700,Smart Display,Large,India,Maharashtra,Mumbai,10,137.82999999999998,1,Active
+DEV0655,SUB0207,Smart TV,Medium,UK,England,Manchester,17,231.69,1,Active
+DEV0656,SUB0504,Tablet,Large,Canada,British Columbia,Vancouver,17,195.44,1,Active
+DEV0657,SUB0724,Smart TV,Extra Large,UK,England,London,9,145.69,1,Active
+DEV0658,SUB0905,Smart Display,Small,UK,England,London,11,140.29999999999998,1,Active
+DEV0659,SUB0133,Tablet,Medium,USA,Texas,Houston,10,112.73,1,Active
+DEV0660,SUB0983,Tablet,Extra Large,Australia,Victoria,Melbourne,16,232.33,1,Active
+DEV0661,SUB0743,Smart Display,Extra Large,Australia,Queensland,Brisbane,18,224.1,1,Active
+DEV0662,SUB0170,Smart TV,Large,India,Tamil Nadu,Chennai,14,238.62,1,Active
+DEV0663,SUB0277,Tablet,Extra Large,Canada,British Columbia,Vancouver,17,225.72,1,Active
+DEV0664,SUB0213,Mobile,Small,USA,Illinois,Chicago,10,164.57,1,Active
+DEV0665,SUB0116,Smart TV,Medium,USA,New York,New York City,16,273.65000000000003,1,Active
+DEV0666,SUB0714,Mobile,Extra Large,USA,Illinois,Chicago,10,75.58,1,Active
+DEV0667,SUB0145,Tablet,Large,USA,New York,New York City,13,239.26999999999998,1,Active
+DEV0668,SUB0555,Smart TV,Large,India,Karnataka,Bengaluru,8,73.83,1,Active
+DEV0669,SUB0819,Tablet,Small,Australia,Victoria,Melbourne,15,204.51,1,Active
+DEV0670,SUB0534,Mobile,Medium,Australia,Victoria,Melbourne,7,96.77,1,Active
+DEV0671,SUB0188,Smart TV,Large,UK,England,London,12,104.41,1,Active
+DEV0672,SUB0418,Smart TV,Medium,Canada,Quebec,Montreal,20,227.85999999999999,1,Active
+DEV0673,SUB0501,Tablet,Extra Large,India,Maharashtra,Mumbai,21,228.51,1,Active
+DEV0674,SUB0173,Tablet,Large,USA,Illinois,Chicago,9,126.1,1,Active
+DEV0675,SUB0305,Smart TV,Extra Large,Australia,Queensland,Brisbane,15,167.57999999999998,1,Active
+DEV0676,SUB0036,Smart TV,Medium,Australia,Victoria,Melbourne,14,180.92000000000002,1,Active
+DEV0677,SUB0496,Tablet,Large,India,Maharashtra,Mumbai,12,127.64,1,Active
+DEV0678,SUB0360,Smart TV,Small,UK,England,Manchester,14,255.85,1,Active
+DEV0679,SUB0103,Tablet,Small,UK,England,London,17,279.98,1,Active
+DEV0680,SUB0504,Smart Display,Large,Canada,British Columbia,Vancouver,14,170.78,1,Active
+DEV0681,SUB0471,Tablet,Extra Large,Australia,Victoria,Melbourne,14,238.21,1,Active
+DEV0682,SUB0475,Tablet,Medium,Australia,New South Wales,Sydney,17,238.36,1,Active
+DEV0683,SUB0518,Smart TV,Extra Large,Australia,Queensland,Brisbane,10,109.85000000000001,1,Active
+DEV0684,SUB0490,Smart TV,Extra Large,UK,England,Manchester,15,244.01999999999998,1,Active
+DEV0685,SUB0546,Mobile,Small,USA,Illinois,Chicago,16,271.73,1,Active
+DEV0686,SUB0940,Tablet,Extra Large,Australia,Queensland,Brisbane,14,156.2,1,Active
+DEV0687,SUB0605,Mobile,Extra Large,Australia,Queensland,Brisbane,10,164.31,1,Active
+DEV0688,SUB0016,Tablet,Large,India,Delhi,New Delhi,12,139.54,1,Active
+DEV0689,SUB0582,Mobile,Large,Australia,Queensland,Brisbane,7,157.79000000000002,1,Active
+DEV0690,SUB0369,Tablet,Extra Large,India,Telangana,Hyderabad,8,54.56,1,Active
+DEV0691,SUB0165,Smart TV,Extra Large,Australia,Queensland,Brisbane,16,233.13,1,Active
+DEV0692,SUB0776,Tablet,Large,Australia,Queensland,Brisbane,13,146.74,1,Active
+DEV0693,SUB0874,Smart TV,Large,Canada,Ontario,Toronto,14,224.08,1,Active
+DEV0694,SUB0448,Smart TV,Medium,UK,England,London,16,216.71,1,Active
+DEV0695,SUB0857,Tablet,Extra Large,UK,England,London,8,90.65,1,Active
+DEV0696,SUB0306,Mobile,Large,USA,California,Los Angeles,13,246.06,1,Active
+DEV0697,SUB0065,Smart TV,Large,USA,New York,New York City,10,165.26000000000002,1,Active
+DEV0698,SUB0764,Mobile,Small,Canada,Quebec,Montreal,12,184.4,1,Active
+DEV0699,SUB0311,Tablet,Small,Canada,British Columbia,Vancouver,11,157.46,1,Active
+DEV0700,SUB0287,Smart Display,Small,Canada,Ontario,Toronto,14,175.05,1,Active
+DEV0701,SUB0734,Smart TV,Extra Large,Australia,Queensland,Brisbane,14,238.64,1,Active
+DEV0702,SUB0437,Tablet,Extra Large,UK,Scotland,Edinburgh,9,165.87,1,Active
+DEV0703,SUB0904,Tablet,Small,Canada,Quebec,Montreal,21,231.85,1,Active
+DEV0704,SUB0463,Tablet,Large,USA,California,Los Angeles,11,96.15,1,Active
+DEV0705,SUB0805,Tablet,Medium,Australia,Victoria,Melbourne,16,198.07999999999998,1,Active
+DEV0706,SUB0152,Tablet,Medium,USA,New York,New York City,16,142.8,1,Active
+DEV0707,SUB0946,Smart TV,Extra Large,USA,New York,New York City,14,215.23000000000002,1,Active
+DEV0708,SUB0313,Smart Display,Small,Canada,British Columbia,Vancouver,10,163.18,1,Active
+DEV0709,SUB0600,Mobile,Large,India,Karnataka,Bengaluru,7,142.32,1,Active
+DEV0710,SUB0395,Tablet,Small,USA,Texas,Houston,14,155.88,1,Active
+DEV0711,SUB0982,Mobile,Small,USA,New York,New York City,10,187.13,1,Active
+DEV0712,SUB0305,Mobile,Large,Australia,Queensland,Brisbane,19,281.06,1,Active
+DEV0713,SUB0961,Mobile,Large,India,Delhi,New Delhi,15,210.6,1,Active
+DEV0714,SUB0859,Mobile,Large,UK,Scotland,Edinburgh,19,175.93,1,Active
+DEV0715,SUB0160,Tablet,Medium,USA,New York,New York City,27,285.89,1,Active
+DEV0716,SUB0648,Tablet,Small,Australia,Queensland,Brisbane,18,429.25,1,Active
+DEV0717,SUB0272,Smart TV,Large,Australia,Queensland,Brisbane,17,240.31,1,Active
+DEV0718,SUB0004,Smart Display,Medium,India,Delhi,New Delhi,13,146.27,1,Active
+DEV0719,SUB0843,Smart TV,Small,India,Karnataka,Bengaluru,12,166.39,1,Active
+DEV0720,SUB0928,Smart Display,Medium,Australia,Queensland,Brisbane,13,190.31,1,Active
+DEV0721,SUB0006,Smart TV,Small,USA,California,Los Angeles,12,118.72,1,Active
+DEV0722,SUB0347,Tablet,Large,India,Tamil Nadu,Chennai,14,183.02,1,Active
+DEV0723,SUB0682,Smart Display,Small,Australia,New South Wales,Sydney,13,165.82,1,Active
+DEV0724,SUB0186,Smart Display,Small,India,Karnataka,Bengaluru,15,238.04,1,Active
+DEV0725,SUB0531,Smart Display,Medium,Australia,Victoria,Melbourne,11,140.65,1,Active
+DEV0726,SUB0625,Smart TV,Medium,UK,England,Manchester,13,156.2,1,Active
+DEV0727,SUB0264,Smart TV,Extra Large,Australia,Queensland,Brisbane,19,173.85,1,Active
+DEV0728,SUB0700,Mobile,Extra Large,India,Maharashtra,Mumbai,14,190.06,1,Active
+DEV0729,SUB0270,Smart Display,Medium,Canada,Ontario,Toronto,11,151.57999999999998,1,Active
+DEV0730,SUB0440,Tablet,Large,UK,England,London,15,170.31,1,Active
+DEV0731,SUB0041,Smart TV,Small,Canada,Quebec,Montreal,19,195.8,1,Active
+DEV0732,SUB0053,Smart TV,Extra Large,UK,Scotland,Edinburgh,14,182.82,1,Active
+DEV0733,SUB0121,Smart Display,Extra Large,Australia,New South Wales,Sydney,15,196.55,1,Active
+DEV0734,SUB0039,Smart TV,Medium,USA,Texas,Houston,12,167.45,1,Active
+DEV0735,SUB0067,Smart TV,Large,Canada,Ontario,Toronto,17,242.52,1,Active
+DEV0736,SUB0867,Mobile,Medium,UK,Scotland,Edinburgh,13,171.72,1,Active
+DEV0737,SUB0175,Smart TV,Extra Large,Canada,Ontario,Toronto,13,129.72,1,Active
+DEV0738,SUB0545,Mobile,Large,USA,California,Los Angeles,18,225.08,1,Active
+DEV0739,SUB0946,Mobile,Large,USA,New York,New York City,15,132.44,1,Active
+DEV0740,SUB0580,Smart Display,Small,USA,California,Los Angeles,7,84.71,1,Active
+DEV0741,SUB0531,Smart Display,Extra Large,Australia,Victoria,Melbourne,18,196.42000000000002,1,Active
+DEV0742,SUB0252,Mobile,Large,Canada,Ontario,Toronto,16,179.03,1,Active
+DEV0743,SUB0396,Tablet,Medium,UK,Scotland,Edinburgh,16,297.41,1,Active
+DEV0744,SUB0674,Smart Display,Small,Canada,Ontario,Toronto,18,205.24,1,Active
+DEV0745,SUB0402,Smart Display,Medium,UK,England,Manchester,13,296.69,1,Active
+DEV0746,SUB0053,Tablet,Medium,UK,Scotland,Edinburgh,14,180.38,1,Active
+DEV0747,SUB0519,Smart TV,Small,India,Maharashtra,Mumbai,11,144.13,1,Active
+DEV0748,SUB0793,Smart Display,Extra Large,Australia,Victoria,Melbourne,20,235.16,1,Active
+DEV0749,SUB0565,Smart Display,Small,Australia,Victoria,Melbourne,8,123.21000000000001,1,Active
+DEV0750,SUB0757,Smart Display,Medium,USA,Illinois,Chicago,8,162.24,1,Active
+DEV0751,SUB0635,Tablet,Extra Large,UK,Scotland,Edinburgh,17,202.29999999999998,1,Active
+DEV0752,SUB0472,Mobile,Medium,USA,New York,New York City,20,258.2,1,Active
+DEV0753,SUB0548,Smart TV,Small,Australia,Victoria,Melbourne,12,122.16,1,Active
+DEV0754,SUB0091,Tablet,Small,UK,England,London,15,176.02,1,Active
+DEV0755,SUB0710,Smart TV,Medium,India,Karnataka,Bengaluru,10,90.6,1,Active
+DEV0756,SUB0345,Smart Display,Medium,UK,Scotland,Edinburgh,12,179.9,1,Active
+DEV0757,SUB0030,Smart Display,Extra Large,UK,England,London,14,268.98,1,Active
+DEV0758,SUB0448,Tablet,Medium,UK,England,London,9,68.61,1,Active
+DEV0759,SUB0558,Mobile,Medium,UK,England,London,14,124.79,1,Active
+DEV0760,SUB0776,Mobile,Medium,Australia,Queensland,Brisbane,12,175.55,1,Active
+DEV0761,SUB0980,Tablet,Medium,UK,England,Manchester,15,196.75,1,Active
+DEV0762,SUB0779,Smart TV,Large,India,Delhi,New Delhi,7,58.2,1,Active
+DEV0763,SUB0882,Smart TV,Extra Large,UK,Scotland,Edinburgh,12,118.29,1,Active
+DEV0764,SUB0043,Smart TV,Extra Large,USA,New York,New York City,14,345.98,1,Active
+DEV0765,SUB0731,Mobile,Small,Australia,New South Wales,Sydney,25,344.84,1,Active
+DEV0766,SUB0753,Tablet,Small,India,Maharashtra,Mumbai,11,132.04,1,Active
+DEV0767,SUB0312,Smart Display,Extra Large,UK,England,London,15,220.39000000000001,1,Active
+DEV0768,SUB0140,Mobile,Small,UK,England,Manchester,20,308.65000000000003,1,Active
+DEV0769,SUB0304,Mobile,Small,Canada,Ontario,Toronto,16,186.09,1,Active
+DEV0770,SUB0255,Smart TV,Medium,Australia,Queensland,Brisbane,14,165.94,1,Active
+DEV0771,SUB0720,Mobile,Extra Large,Australia,Victoria,Melbourne,14,239.96,1,Active
+DEV0772,SUB0631,Smart Display,Large,UK,England,London,8,168.78,1,Active
+DEV0773,SUB0488,Smart Display,Small,UK,Scotland,Edinburgh,9,111.12,1,Active
+DEV0774,SUB0150,Tablet,Extra Large,Canada,Quebec,Montreal,15,201.99,1,Active
+DEV0775,SUB0247,Smart TV,Extra Large,Australia,Victoria,Melbourne,21,289.95,1,Active
+DEV0776,SUB0160,Smart TV,Extra Large,USA,New York,New York City,13,196.52,1,Active
+DEV0777,SUB0138,Smart Display,Small,India,Maharashtra,Mumbai,19,287.53999999999996,1,Active
+DEV0778,SUB0631,Tablet,Extra Large,UK,England,London,14,146.49,1,Active
+DEV0779,SUB0373,Tablet,Medium,Canada,British Columbia,Vancouver,8,179.69,1,Active
+DEV0780,SUB0954,Smart TV,Small,UK,Scotland,Edinburgh,13,190.38,1,Active
+DEV0781,SUB0869,Smart Display,Small,India,Telangana,Hyderabad,9,73.65,1,Active
+DEV0782,SUB0910,Smart TV,Large,UK,Scotland,Edinburgh,14,245.74,1,Active
+DEV0783,SUB0303,Mobile,Medium,India,Delhi,New Delhi,13,142.54,1,Active
+DEV0784,SUB0583,Mobile,Small,USA,Illinois,Chicago,20,286.05,1,Active
+DEV0785,SUB0058,Smart Display,Medium,USA,Texas,Houston,12,125.17,1,Active
+DEV0786,SUB0834,Smart Display,Medium,India,Karnataka,Bengaluru,15,127.17,1,Active
+DEV0787,SUB0874,Tablet,Medium,Canada,Ontario,Toronto,12,175.38,1,Active
+DEV0788,SUB0961,Tablet,Large,India,Delhi,New Delhi,11,191.27,1,Active
+DEV0789,SUB0369,Mobile,Large,India,Telangana,Hyderabad,11,113.00999999999999,1,Active
+DEV0790,SUB0179,Tablet,Extra Large,Canada,Quebec,Montreal,18,222.69,1,Active
+DEV0791,SUB0465,Smart Display,Medium,Canada,British Columbia,Vancouver,13,184.5,1,Active
+DEV0792,SUB0331,Mobile,Medium,Canada,Ontario,Toronto,11,177.92000000000002,1,Active
+DEV0793,SUB0528,Smart Display,Medium,India,Maharashtra,Mumbai,10,206.2,1,Active
+DEV0794,SUB0933,Smart Display,Large,India,Delhi,New Delhi,6,60.35,1,Active
+DEV0795,SUB0402,Smart Display,Large,UK,England,Manchester,13,156.56,1,Active
+DEV0796,SUB0273,Tablet,Medium,Canada,Quebec,Montreal,8,95.7,1,Active
+DEV0797,SUB0447,Smart Display,Large,USA,California,Los Angeles,12,180.21,1,Active
+DEV0798,SUB0887,Smart Display,Extra Large,India,Maharashtra,Mumbai,19,230.85,1,Active
+DEV0799,SUB0551,Mobile,Medium,USA,California,Los Angeles,11,117.35,1,Active
+DEV0800,SUB0125,Smart TV,Large,Canada,British Columbia,Vancouver,16,204.63,1,Active
+DEV0801,SUB0288,Mobile,Extra Large,India,Tamil Nadu,Chennai,11,148.22,1,Active
+DEV0802,SUB0317,Mobile,Extra Large,UK,Scotland,Edinburgh,11,174.31,1,Active
+DEV0803,SUB0459,Smart TV,Medium,Australia,Victoria,Melbourne,11,156.93,1,Active
+DEV0804,SUB0529,Mobile,Extra Large,UK,Scotland,Edinburgh,13,144.25,1,Active
+DEV0805,SUB0756,Tablet,Large,India,Delhi,New Delhi,9,128.27,1,Active
+DEV0806,SUB0668,Smart Display,Medium,USA,Illinois,Chicago,13,225.3,1,Active
+DEV0807,SUB0281,Tablet,Medium,India,Maharashtra,Mumbai,15,114.69,1,Active
+DEV0808,SUB0546,Smart TV,Extra Large,USA,Illinois,Chicago,18,258.24,1,Active
+DEV0809,SUB0720,Tablet,Large,Australia,Victoria,Melbourne,11,133.1,1,Active
+DEV0810,SUB0370,Mobile,Extra Large,Canada,Ontario,Toronto,16,293.03,1,Active
+DEV0811,SUB0590,Tablet,Extra Large,India,Karnataka,Bengaluru,9,125.17999999999999,1,Active
+DEV0812,SUB0350,Tablet,Small,UK,Scotland,Edinburgh,9,84.8,1,Active
+DEV0813,SUB0859,Smart Display,Small,UK,Scotland,Edinburgh,16,288.7,1,Active
+DEV0814,SUB0677,Mobile,Extra Large,UK,England,London,12,103.24,1,Active
+DEV0815,SUB0795,Mobile,Extra Large,Australia,Victoria,Melbourne,14,160.38,1,Active
+DEV0816,SUB0616,Mobile,Medium,India,Maharashtra,Mumbai,16,163.98,1,Active
+DEV0817,SUB0684,Smart TV,Extra Large,India,Maharashtra,Mumbai,13,220.41000000000003,1,Active
+DEV0818,SUB0683,Smart TV,Large,India,Maharashtra,Mumbai,12,99.36,1,Active
+DEV0819,SUB0513,Smart Display,Medium,Australia,Queensland,Brisbane,9,175.2,1,Active
+DEV0820,SUB0850,Tablet,Small,Canada,British Columbia,Vancouver,17,269.64,1,Active
+DEV0821,SUB0968,Smart Display,Medium,Canada,British Columbia,Vancouver,15,179.69,1,Active
+DEV0822,SUB0833,Smart TV,Extra Large,Canada,Quebec,Montreal,13,215.14,1,Active
+DEV0823,SUB0804,Tablet,Extra Large,Canada,Quebec,Montreal,13,144.51999999999998,1,Active
+DEV0824,SUB0914,Mobile,Medium,UK,Scotland,Edinburgh,13,198.92,1,Active
+DEV0825,SUB0678,Smart TV,Medium,USA,New York,New York City,10,173.32,1,Active
+DEV0826,SUB0149,Smart TV,Extra Large,Australia,New South Wales,Sydney,13,216.91,1,Active
+DEV0827,SUB0792,Mobile,Small,USA,Illinois,Chicago,16,220.32999999999998,1,Active
+DEV0828,SUB0053,Tablet,Large,UK,Scotland,Edinburgh,14,222.78,1,Active
+DEV0829,SUB0990,Mobile,Medium,USA,New York,New York City,13,194.17000000000002,1,Active
+DEV0830,SUB0612,Mobile,Medium,Australia,Victoria,Melbourne,9,105.71,1,Active
+DEV0831,SUB0823,Tablet,Large,Canada,Ontario,Toronto,12,222.38,1,Active
+DEV0832,SUB0651,Tablet,Medium,Australia,Queensland,Brisbane,18,259.77,1,Active
+DEV0833,SUB0872,Smart TV,Medium,India,Karnataka,Bengaluru,14,163.79,1,Active
+DEV0834,SUB0803,Smart Display,Extra Large,Australia,Queensland,Brisbane,14,175.9,1,Active
+DEV0835,SUB0431,Smart TV,Medium,Australia,Queensland,Brisbane,12,148.51,1,Active
+DEV0836,SUB0480,Smart TV,Medium,USA,California,Los Angeles,15,198.46,1,Active
+DEV0837,SUB0980,Smart Display,Extra Large,UK,England,Manchester,12,170.76,1,Active
+DEV0838,SUB0264,Smart Display,Small,Australia,Queensland,Brisbane,15,227.7,1,Active
+DEV0839,SUB0935,Tablet,Small,Canada,Ontario,Toronto,14,160.0,1,Active
+DEV0840,SUB0420,Mobile,Large,Canada,Ontario,Toronto,17,197.17000000000002,1,Active
+DEV0841,SUB0728,Smart Display,Medium,Australia,Victoria,Melbourne,15,165.76,1,Active
+DEV0842,SUB0007,Smart Display,Medium,USA,Texas,Houston,14,323.89,1,Active
+DEV0843,SUB0134,Smart TV,Medium,Australia,Victoria,Melbourne,14,201.68,1,Active
+DEV0844,SUB0633,Smart TV,Medium,Australia,New South Wales,Sydney,8,133.96,1,Active
+DEV0845,SUB0686,Smart TV,Medium,India,Maharashtra,Mumbai,15,139.74,1,Active
+DEV0846,SUB0091,Smart TV,Large,UK,England,London,8,188.81,1,Active
+DEV0847,SUB0166,Smart TV,Medium,India,Delhi,New Delhi,9,85.02,1,Active
+DEV0848,SUB0901,Mobile,Extra Large,USA,California,Los Angeles,19,214.12,1,Active
+DEV0849,SUB0219,Mobile,Small,Canada,Quebec,Montreal,17,220.04,1,Active
+DEV0850,SUB0132,Mobile,Extra Large,India,Telangana,Hyderabad,14,230.64,1,Active
+DEV0851,SUB0841,Smart Display,Extra Large,UK,England,London,14,244.74,1,Active
+DEV0852,SUB0138,Smart Display,Medium,India,Maharashtra,Mumbai,11,192.84,1,Active
+DEV0853,SUB0152,Smart Display,Large,USA,New York,New York City,6,91.76,1,Active
+DEV0854,SUB0918,Smart Display,Large,UK,Scotland,Edinburgh,14,162.99,1,Active
+DEV0855,SUB0012,Mobile,Large,Australia,Victoria,Melbourne,12,135.31,1,Active
+DEV0856,SUB0060,Smart TV,Small,Canada,British Columbia,Vancouver,11,168.70999999999998,1,Active
+DEV0857,SUB0761,Mobile,Large,USA,Illinois,Chicago,11,162.6,1,Active
+DEV0858,SUB0801,Smart Display,Small,USA,Illinois,Chicago,15,273.1,1,Active
+DEV0859,SUB0118,Smart TV,Large,USA,California,Los Angeles,16,136.09,1,Active
+DEV0860,SUB0083,Smart TV,Small,India,Delhi,New Delhi,21,318.75,1,Active
+DEV0861,SUB0167,Mobile,Large,USA,New York,New York City,8,123.9,1,Active
+DEV0862,SUB0327,Tablet,Extra Large,India,Tamil Nadu,Chennai,15,109.17,1,Active
+DEV0863,SUB0765,Smart TV,Medium,USA,Texas,Houston,13,162.43,1,Active
+DEV0864,SUB0635,Mobile,Large,UK,Scotland,Edinburgh,8,103.52,1,Active
+DEV0865,SUB0810,Mobile,Medium,Canada,Ontario,Toronto,17,254.1,1,Active
+DEV0866,SUB0723,Smart Display,Small,USA,Texas,Houston,9,129.19,1,Active
+DEV0867,SUB0968,Tablet,Medium,Canada,British Columbia,Vancouver,16,171.0,1,Active
+DEV0868,SUB0245,Smart Display,Medium,UK,England,Manchester,9,115.92,1,Active
+DEV0869,SUB0812,Tablet,Large,India,Telangana,Hyderabad,12,190.98000000000002,1,Active
+DEV0870,SUB0479,Smart TV,Extra Large,UK,Scotland,Edinburgh,8,153.25,1,Active
+DEV0871,SUB0764,Smart Display,Medium,Canada,Quebec,Montreal,20,340.23,1,Active
+DEV0872,SUB0367,Tablet,Medium,Australia,Queensland,Brisbane,8,59.260000000000005,1,Active
+DEV0873,SUB0404,Smart Display,Medium,UK,Scotland,Edinburgh,13,200.57999999999998,1,Active
+DEV0874,SUB0126,Smart TV,Extra Large,USA,California,Los Angeles,16,271.03000000000003,1,Active
+DEV0875,SUB0464,Smart Display,Extra Large,USA,California,Los Angeles,13,136.04,1,Active
+DEV0876,SUB0352,Mobile,Medium,Canada,Ontario,Toronto,13,131.63,1,Active
+DEV0877,SUB0555,Smart TV,Extra Large,India,Karnataka,Bengaluru,8,108.79,1,Active
+DEV0878,SUB0393,Tablet,Large,USA,New York,New York City,8,180.32,1,Active
+DEV0879,SUB0231,Smart Display,Medium,Australia,New South Wales,Sydney,13,236.42000000000002,1,Active
+DEV0880,SUB0190,Smart TV,Extra Large,India,Tamil Nadu,Chennai,11,156.39,1,Active
+DEV0881,SUB0882,Smart Display,Large,UK,Scotland,Edinburgh,16,195.26,1,Active
+DEV0882,SUB0707,Tablet,Large,UK,England,London,17,280.21,1,Active
+DEV0883,SUB0043,Smart Display,Large,USA,New York,New York City,11,117.05,1,Active
+DEV0884,SUB0402,Tablet,Large,UK,England,Manchester,10,237.81,1,Active
+DEV0885,SUB0789,Smart Display,Extra Large,UK,England,Manchester,9,125.32000000000001,1,Active
+DEV0886,SUB0484,Tablet,Large,Canada,Quebec,Montreal,18,233.57,1,Active
+DEV0887,SUB0046,Tablet,Large,UK,England,Manchester,13,206.14,1,Active
+DEV0888,SUB0031,Smart Display,Extra Large,Australia,Queensland,Brisbane,10,109.36,1,Active
+DEV0889,SUB0031,Smart TV,Extra Large,Australia,Queensland,Brisbane,10,136.95,1,Active
+DEV0890,SUB0432,Smart TV,Medium,UK,Scotland,Edinburgh,13,135.45000000000002,1,Active
+DEV0891,SUB0150,Mobile,Medium,Canada,Quebec,Montreal,11,169.41,1,Active
+DEV0892,SUB0414,Tablet,Large,India,Delhi,New Delhi,14,121.77,1,Active
+DEV0893,SUB0307,Smart Display,Large,Canada,Ontario,Toronto,14,149.7,1,Active
+DEV0894,SUB0637,Smart Display,Medium,Canada,Ontario,Toronto,17,212.5,1,Active
+DEV0895,SUB0631,Smart Display,Small,UK,England,London,10,180.02,1,Active
+DEV0896,SUB0164,Smart Display,Large,Canada,Quebec,Montreal,16,208.9,1,Active
+DEV0897,SUB0932,Smart TV,Medium,USA,Illinois,Chicago,9,150.76,1,Active
+DEV0898,SUB0881,Smart TV,Small,Canada,British Columbia,Vancouver,15,200.93,1,Active
+DEV0899,SUB0658,Mobile,Large,UK,Scotland,Edinburgh,9,184.51,1,Active
+DEV0900,SUB0934,Smart TV,Extra Large,USA,Texas,Houston,11,155.63,1,Active
+DEV0901,SUB0659,Smart TV,Extra Large,Australia,Queensland,Brisbane,8,114.08,1,Active
+DEV0902,SUB0285,Smart Display,Small,Australia,Victoria,Melbourne,15,243.95999999999998,1,Active
+DEV0903,SUB0230,Mobile,Small,India,Telangana,Hyderabad,13,159.84,1,Active
+DEV0904,SUB0116,Smart TV,Extra Large,USA,New York,New York City,15,165.61,1,Active
+DEV0905,SUB0593,Smart TV,Extra Large,UK,England,London,11,144.58,1,Active
+DEV0906,SUB0391,Smart TV,Medium,Canada,Ontario,Toronto,10,140.19,1,Active
+DEV0907,SUB0344,Mobile,Small,Canada,Ontario,Toronto,19,261.31,1,Active
+DEV0908,SUB0856,Smart Display,Medium,Australia,Victoria,Melbourne,6,100.05,1,Active
+DEV0909,SUB0840,Tablet,Small,Canada,Quebec,Montreal,13,149.7,1,Active
+DEV0910,SUB0468,Mobile,Large,USA,New York,New York City,17,170.82,1,Active
+DEV0911,SUB0239,Smart Display,Medium,USA,Illinois,Chicago,14,169.32999999999998,1,Active
+DEV0912,SUB0207,Smart Display,Extra Large,UK,England,Manchester,9,132.7,1,Active
+DEV0913,SUB0358,Mobile,Medium,India,Telangana,Hyderabad,9,136.89,1,Active
+DEV0914,SUB0261,Smart Display,Medium,Australia,Queensland,Brisbane,12,213.47000000000003,1,Active
+DEV0915,SUB0414,Smart Display,Small,India,Delhi,New Delhi,14,164.19,1,Active
+DEV0916,SUB0397,Smart Display,Large,USA,New York,New York City,8,156.14,1,Active
+DEV0917,SUB0137,Mobile,Small,Canada,Quebec,Montreal,17,258.74,1,Active
+DEV0918,SUB0681,Smart TV,Small,Australia,Victoria,Melbourne,10,114.96,1,Active
+DEV0919,SUB0203,Mobile,Extra Large,USA,California,Los Angeles,19,374.06,1,Active
+DEV0920,SUB0755,Tablet,Medium,Australia,Queensland,Brisbane,17,278.95,1,Active
+DEV0921,SUB0595,Smart Display,Large,Australia,Victoria,Melbourne,13,197.93,1,Active
+DEV0922,SUB0340,Smart Display,Small,Australia,Victoria,Melbourne,14,188.42,1,Active
+DEV0923,SUB0243,Mobile,Extra Large,USA,New York,New York City,11,84.25,1,Active
+DEV0924,SUB0588,Tablet,Medium,UK,England,Manchester,13,161.5,1,Active
+DEV0925,SUB0154,Mobile,Medium,Canada,Quebec,Montreal,18,146.56,1,Active
+DEV0926,SUB0686,Smart Display,Medium,India,Maharashtra,Mumbai,9,127.44,1,Active
+DEV0927,SUB0370,Smart Display,Extra Large,Canada,Ontario,Toronto,20,359.68,1,Active
+DEV0928,SUB0800,Smart Display,Medium,USA,Illinois,Chicago,13,169.97,1,Active
+DEV0929,SUB0327,Mobile,Small,India,Tamil Nadu,Chennai,14,196.41,1,Active
+DEV0930,SUB0539,Mobile,Small,UK,England,London,13,193.43,1,Active
+DEV0931,SUB0804,Mobile,Medium,Canada,Quebec,Montreal,14,154.60999999999999,1,Active
+DEV0932,SUB0259,Mobile,Large,Australia,New South Wales,Sydney,23,425.03,1,Active
+DEV0933,SUB0014,Tablet,Small,USA,Texas,Houston,13,168.82999999999998,1,Active
+DEV0934,SUB0908,Smart Display,Extra Large,Australia,Queensland,Brisbane,19,185.85,1,Active
+DEV0935,SUB0286,Smart Display,Small,India,Karnataka,Bengaluru,10,162.96,1,Active
+DEV0936,SUB0605,Smart Display,Large,Australia,Queensland,Brisbane,16,197.61,1,Active
+DEV0937,SUB0152,Mobile,Small,USA,New York,New York City,14,211.89,1,Active
+DEV0938,SUB0052,Tablet,Extra Large,Canada,Quebec,Montreal,25,272.5,1,Active
+DEV0939,SUB0321,Tablet,Large,USA,Texas,Houston,19,215.89000000000001,1,Active
+DEV0940,SUB0138,Smart TV,Small,India,Maharashtra,Mumbai,19,232.37,1,Active
+DEV0941,SUB0559,Smart Display,Medium,UK,England,London,15,224.44,1,Active
+DEV0942,SUB0720,Smart TV,Small,Australia,Victoria,Melbourne,19,295.65,1,Active
+DEV0943,SUB0536,Smart TV,Small,USA,New York,New York City,17,264.86,1,Active
+DEV0944,SUB0585,Tablet,Medium,UK,England,London,11,93.25999999999999,1,Active
+DEV0945,SUB0242,Mobile,Small,Australia,Victoria,Melbourne,11,144.42,1,Active
+DEV0946,SUB0858,Mobile,Small,UK,Scotland,Edinburgh,6,62.53,1,Active
+DEV0947,SUB0860,Tablet,Extra Large,USA,Illinois,Chicago,16,237.76,1,Active
+DEV0948,SUB0511,Mobile,Large,Australia,Queensland,Brisbane,15,169.83,1,Active
+DEV0949,SUB0616,Mobile,Small,India,Maharashtra,Mumbai,8,159.57999999999998,1,Active
+DEV0950,SUB0568,Smart Display,Large,Australia,Queensland,Brisbane,19,286.54,1,Active
+DEV0951,SUB0285,Smart TV,Medium,Australia,Victoria,Melbourne,18,318.76,1,Active
+DEV0952,SUB0194,Smart Display,Extra Large,USA,New York,New York City,11,83.67,1,Active
+DEV0953,SUB0202,Mobile,Small,UK,Scotland,Edinburgh,15,247.97,1,Active
+DEV0954,SUB0591,Smart TV,Large,UK,England,Manchester,7,78.56,1,Active
+DEV0955,SUB0161,Tablet,Extra Large,Canada,Ontario,Toronto,11,171.09,1,Active
+DEV0956,SUB0985,Smart TV,Large,UK,Scotland,Edinburgh,22,283.47,1,Active
+DEV0957,SUB0272,Tablet,Extra Large,Australia,Queensland,Brisbane,15,262.48,1,Active
+DEV0958,SUB0713,Smart TV,Medium,India,Maharashtra,Mumbai,13,201.95,1,Active
+DEV0959,SUB0778,Smart Display,Extra Large,India,Tamil Nadu,Chennai,13,200.51000000000002,1,Active
+DEV0960,SUB0340,Smart Display,Large,Australia,Victoria,Melbourne,13,150.52,1,Active
+DEV0961,SUB0810,Mobile,Extra Large,Canada,Ontario,Toronto,13,168.43,1,Active
+DEV0962,SUB0554,Mobile,Medium,UK,England,London,11,141.72,1,Active
+DEV0963,SUB0388,Mobile,Small,USA,Texas,Houston,11,183.39,1,Active
+DEV0964,SUB0882,Smart Display,Small,UK,Scotland,Edinburgh,12,195.46,1,Active
+DEV0965,SUB0146,Smart TV,Extra Large,India,Karnataka,Bengaluru,10,86.39,1,Active
+DEV0966,SUB0499,Tablet,Extra Large,USA,Texas,Houston,13,176.77,1,Active
+DEV0967,SUB0555,Mobile,Medium,India,Karnataka,Bengaluru,11,103.13,1,Active
+DEV0968,SUB0941,Tablet,Small,Canada,British Columbia,Vancouver,12,131.6,1,Active
+DEV0969,SUB0574,Smart Display,Extra Large,UK,Scotland,Edinburgh,10,120.49,1,Active
+DEV0970,SUB0739,Mobile,Medium,Canada,Quebec,Montreal,14,174.34,1,Active
+DEV0971,SUB0957,Mobile,Medium,UK,England,London,8,84.8,1,Active
+DEV0972,SUB0200,Smart TV,Large,Canada,Quebec,Montreal,14,201.19,1,Active
+DEV0973,SUB0102,Smart Display,Small,UK,England,London,7,95.89,1,Active
+DEV0974,SUB0793,Smart Display,Extra Large,Australia,Victoria,Melbourne,14,169.04,1,Active
+DEV0975,SUB0048,Mobile,Large,Australia,New South Wales,Sydney,12,176.8,1,Active
+DEV0976,SUB0675,Mobile,Small,UK,England,Manchester,9,110.9,1,Active
+DEV0977,SUB0578,Smart Display,Medium,Canada,British Columbia,Vancouver,17,267.58,1,Active
+DEV0978,SUB0815,Tablet,Extra Large,Canada,Quebec,Montreal,16,182.63,1,Active
+DEV0979,SUB0290,Mobile,Small,USA,Texas,Houston,17,228.37,1,Active
+DEV0980,SUB0008,Tablet,Medium,Canada,Quebec,Montreal,12,132.14,1,Active
+DEV0981,SUB0780,Smart TV,Extra Large,Australia,New South Wales,Sydney,10,171.92000000000002,1,Active
+DEV0982,SUB0649,Tablet,Large,Australia,New South Wales,Sydney,9,194.28,1,Active
+DEV0983,SUB0104,Smart TV,Extra Large,UK,Scotland,Edinburgh,18,258.43,1,Active
+DEV0984,SUB0329,Tablet,Extra Large,Canada,British Columbia,Vancouver,16,259.83,1,Active
+DEV0985,SUB0995,Mobile,Small,USA,California,Los Angeles,14,157.18,1,Active
+DEV0986,SUB0727,Mobile,Medium,UK,England,London,11,126.89,1,Active
+DEV0987,SUB0764,Mobile,Small,Canada,Quebec,Montreal,8,151.11,1,Active
+DEV0988,SUB0130,Smart TV,Medium,India,Telangana,Hyderabad,12,220.53,1,Active
+DEV0989,SUB0600,Smart TV,Medium,India,Karnataka,Bengaluru,12,162.69,1,Active
+DEV0990,SUB0526,Tablet,Large,UK,England,London,12,178.61,1,Active
+DEV0991,SUB0099,Mobile,Medium,Canada,British Columbia,Vancouver,9,164.38,1,Active
+DEV0992,SUB0459,Smart TV,Medium,Australia,Victoria,Melbourne,16,269.76,1,Active
+DEV0993,SUB0685,Tablet,Extra Large,Canada,British Columbia,Vancouver,14,155.97,1,Active
+DEV0994,SUB0423,Tablet,Large,Australia,Queensland,Brisbane,18,198.38,1,Active
+DEV0995,SUB0929,Mobile,Large,India,Telangana,Hyderabad,17,249.22,1,Active
+DEV0996,SUB0465,Smart TV,Medium,Canada,British Columbia,Vancouver,14,123.92,1,Active
+DEV0997,SUB0135,Smart TV,Extra Large,UK,England,London,15,160.73,1,Active
+DEV0998,SUB0026,Mobile,Large,Australia,Victoria,Melbourne,11,123.2,1,Active
+DEV0999,SUB0297,Smart TV,Small,USA,New York,New York City,17,228.59,1,Active
+DEV1000,SUB0914,Smart Display,Extra Large,UK,Scotland,Edinburgh,19,216.65,1,Active
+DEV1001,SUB0596,Tablet,Medium,Canada,Quebec,Montreal,22,249.89999999999998,1,Active
+DEV1002,SUB0837,Tablet,Extra Large,Australia,Victoria,Melbourne,20,280.2,1,Active
+DEV1003,SUB0048,Smart Display,Small,Australia,New South Wales,Sydney,15,292.19,1,Active
+DEV1004,SUB0361,Smart Display,Medium,Canada,Ontario,Toronto,16,241.63,1,Active
+DEV1005,SUB0535,Tablet,Small,USA,New York,New York City,13,206.71,1,Active
+DEV1006,SUB0566,Smart TV,Large,India,Maharashtra,Mumbai,9,122.5,1,Active
+DEV1007,SUB0506,Smart TV,Extra Large,UK,England,Manchester,10,124.6,1,Active
+DEV1008,SUB0491,Smart TV,Large,UK,England,London,11,146.1,1,Active
+DEV1009,SUB0798,Smart TV,Small,Canada,Quebec,Montreal,18,199.7,1,Active
+DEV1010,SUB0252,Mobile,Extra Large,Canada,Ontario,Toronto,9,70.51,1,Active
+DEV1011,SUB0445,Smart TV,Extra Large,Canada,Ontario,Toronto,13,104.59,1,Active
+DEV1012,SUB0358,Mobile,Small,India,Telangana,Hyderabad,13,198.93,1,Active
+DEV1013,SUB0914,Smart Display,Medium,UK,Scotland,Edinburgh,11,175.68,1,Active
+DEV1014,SUB0930,Mobile,Large,Australia,Queensland,Brisbane,10,129.32,1,Active
+DEV1015,SUB0945,Smart Display,Medium,India,Telangana,Hyderabad,14,198.28,1,Active
+DEV1016,SUB0776,Smart Display,Medium,Australia,Queensland,Brisbane,12,267.64,1,Active
+DEV1017,SUB0481,Smart TV,Extra Large,USA,California,Los Angeles,14,169.42,1,Active
+DEV1018,SUB0791,Smart Display,Large,UK,Scotland,Edinburgh,8,114.92,1,Active
+DEV1019,SUB0698,Mobile,Extra Large,Australia,Queensland,Brisbane,15,253.6,1,Active
+DEV1020,SUB0246,Smart TV,Large,UK,Scotland,Edinburgh,13,202.35999999999999,1,Active
+DEV1021,SUB0157,Smart Display,Large,UK,Scotland,Edinburgh,6,85.6,1,Active
+DEV1022,SUB0439,Tablet,Large,Canada,Quebec,Montreal,10,103.44,1,Active
+DEV1023,SUB0649,Mobile,Small,Australia,New South Wales,Sydney,12,162.44,1,Active
+DEV1024,SUB0455,Tablet,Large,UK,England,Manchester,18,269.44,1,Active
+DEV1025,SUB0954,Mobile,Extra Large,UK,Scotland,Edinburgh,13,132.21,1,Active
+DEV1026,SUB0695,Smart TV,Medium,UK,England,Manchester,17,268.98,1,Active
+DEV1027,SUB0563,Mobile,Small,Canada,Quebec,Montreal,18,302.32,1,Active
+DEV1028,SUB0298,Smart TV,Medium,Australia,New South Wales,Sydney,23,295.25,1,Active
+DEV1029,SUB0356,Mobile,Medium,India,Delhi,New Delhi,11,178.19,1,Active
+DEV1030,SUB0898,Mobile,Small,UK,England,Manchester,15,182.44,1,Active
+DEV1031,SUB0030,Smart TV,Large,UK,England,London,12,157.8,1,Active
+DEV1032,SUB0717,Smart TV,Extra Large,USA,New York,New York City,18,212.21,1,Active
+DEV1033,SUB0082,Mobile,Small,India,Maharashtra,Mumbai,14,131.99,1,Active
+DEV1034,SUB0287,Smart Display,Small,Canada,Ontario,Toronto,14,105.42,1,Active
+DEV1035,SUB0905,Mobile,Medium,UK,England,London,13,178.56,1,Active
+DEV1036,SUB0654,Smart Display,Medium,USA,New York,New York City,8,119.7,1,Active
+DEV1037,SUB0577,Mobile,Extra Large,USA,Texas,Houston,8,95.55,1,Active
+DEV1038,SUB0599,Tablet,Medium,USA,Texas,Houston,15,274.36,1,Active
+DEV1039,SUB0828,Smart TV,Extra Large,USA,New York,New York City,16,173.25,1,Active
+DEV1040,SUB0959,Tablet,Large,India,Maharashtra,Mumbai,9,189.79999999999998,1,Active
+DEV1041,SUB0590,Smart TV,Small,India,Karnataka,Bengaluru,19,222.44,1,Active
+DEV1042,SUB0497,Smart Display,Small,UK,England,London,13,173.03,1,Active
+DEV1043,SUB0116,Smart TV,Medium,USA,New York,New York City,19,295.46,1,Active
+DEV1044,SUB0088,Smart TV,Extra Large,USA,Illinois,Chicago,9,183.29,1,Active
+DEV1045,SUB0601,Smart Display,Small,USA,California,Los Angeles,14,255.26,1,Active
+DEV1046,SUB0843,Smart TV,Medium,India,Karnataka,Bengaluru,10,140.13,1,Active
+DEV1047,SUB0780,Tablet,Extra Large,Australia,New South Wales,Sydney,15,198.95000000000002,1,Active
+DEV1048,SUB0246,Tablet,Medium,UK,Scotland,Edinburgh,10,229.84,1,Active
+DEV1049,SUB0009,Smart TV,Small,India,Delhi,New Delhi,15,171.85,1,Active
+DEV1050,SUB0751,Mobile,Small,Canada,British Columbia,Vancouver,24,354.03,1,Active
+DEV1051,SUB0364,Smart TV,Large,UK,England,London,6,53.980000000000004,1,Active
+DEV1052,SUB0539,Smart TV,Medium,UK,England,London,14,248.22,1,Active
+DEV1053,SUB0731,Smart Display,Small,Australia,New South Wales,Sydney,10,89.31,1,Active
+DEV1054,SUB0828,Mobile,Large,USA,New York,New York City,13,201.92999999999998,1,Active
+DEV1055,SUB0774,Smart TV,Large,USA,New York,New York City,19,256.14,1,Active
+DEV1056,SUB0523,Mobile,Medium,UK,Scotland,Edinburgh,17,213.49,1,Active
+DEV1057,SUB0747,Tablet,Large,Australia,New South Wales,Sydney,14,188.21,1,Active
+DEV1058,SUB0338,Smart Display,Large,UK,England,London,9,127.02000000000001,1,Active
+DEV1059,SUB0165,Smart Display,Large,Australia,Queensland,Brisbane,12,194.07,1,Active
+DEV1060,SUB0898,Smart TV,Extra Large,UK,England,Manchester,12,124.53,1,Active
+DEV1061,SUB0665,Mobile,Medium,Australia,Victoria,Melbourne,15,209.49,1,Active
+DEV1062,SUB0288,Mobile,Extra Large,India,Tamil Nadu,Chennai,11,221.06,1,Active
+DEV1063,SUB0424,Smart TV,Extra Large,Australia,Queensland,Brisbane,16,175.5,1,Active
+DEV1064,SUB0929,Smart Display,Medium,India,Telangana,Hyderabad,10,80.95,1,Active
+DEV1065,SUB0110,Mobile,Extra Large,India,Tamil Nadu,Chennai,7,79.07,1,Active
+DEV1066,SUB0426,Tablet,Medium,UK,Scotland,Edinburgh,13,298.65000000000003,1,Active
+DEV1067,SUB0290,Mobile,Extra Large,USA,Texas,Houston,9,116.41,1,Active
+DEV1068,SUB0309,Smart Display,Medium,Australia,New South Wales,Sydney,10,120.45,1,Active
+DEV1069,SUB0274,Mobile,Medium,Canada,Quebec,Montreal,17,245.91,1,Active
+DEV1070,SUB0619,Mobile,Medium,USA,Illinois,Chicago,15,184.0,1,Active
+DEV1071,SUB0938,Mobile,Small,Canada,Ontario,Toronto,9,156.12,1,Active
+DEV1072,SUB0722,Smart Display,Small,Australia,Victoria,Melbourne,15,197.13,1,Active
+DEV1073,SUB0919,Mobile,Medium,USA,California,Los Angeles,14,143.15,1,Active
+DEV1074,SUB0518,Tablet,Extra Large,Australia,Queensland,Brisbane,16,234.68,1,Active
+DEV1075,SUB0846,Tablet,Medium,USA,New York,New York City,20,303.89,1,Active
+DEV1076,SUB0578,Tablet,Large,Canada,British Columbia,Vancouver,12,189.57999999999998,1,Active
+DEV1077,SUB0151,Smart TV,Large,Canada,British Columbia,Vancouver,20,176.38,1,Active
+DEV1078,SUB0161,Smart Display,Medium,Canada,Ontario,Toronto,9,152.04,1,Active
+DEV1079,SUB0140,Mobile,Small,UK,England,Manchester,12,220.4,1,Active
+DEV1080,SUB0729,Mobile,Small,USA,California,Los Angeles,15,231.13,1,Active
+DEV1081,SUB0631,Smart TV,Large,UK,England,London,13,148.31,1,Active
+DEV1082,SUB0805,Smart TV,Small,Australia,Victoria,Melbourne,15,237.03,1,Active
+DEV1083,SUB0255,Smart TV,Extra Large,Australia,Queensland,Brisbane,13,173.2,1,Active
+DEV1084,SUB0085,Tablet,Extra Large,India,Telangana,Hyderabad,16,281.51,1,Active
+DEV1085,SUB0830,Smart TV,Extra Large,Australia,New South Wales,Sydney,12,160.63,1,Active
+DEV1086,SUB0726,Smart TV,Small,USA,New York,New York City,16,229.27,1,Active
+DEV1087,SUB0209,Mobile,Large,USA,Texas,Houston,16,198.17,1,Active
+DEV1088,SUB0457,Mobile,Large,India,Tamil Nadu,Chennai,13,188.34,1,Active
+DEV1089,SUB0829,Tablet,Extra Large,India,Maharashtra,Mumbai,18,270.65,1,Active
+DEV1090,SUB0325,Smart TV,Large,Canada,Quebec,Montreal,16,199.54,1,Active
+DEV1091,SUB0482,Smart TV,Extra Large,Canada,British Columbia,Vancouver,13,148.33,1,Active
+DEV1092,SUB0915,Mobile,Small,Canada,Quebec,Montreal,8,140.49,1,Active
+DEV1093,SUB0525,Smart Display,Large,Australia,Victoria,Melbourne,9,73.16,1,Active
+DEV1094,SUB0345,Smart Display,Medium,UK,Scotland,Edinburgh,5,52.9,1,Active
+DEV1095,SUB0611,Smart TV,Large,USA,Texas,Houston,10,132.58,1,Active
+DEV1096,SUB0070,Smart Display,Small,USA,Texas,Houston,7,93.98,1,Active
+DEV1097,SUB0685,Tablet,Large,Canada,British Columbia,Vancouver,10,154.29,1,Active
+DEV1098,SUB0794,Tablet,Medium,Australia,Queensland,Brisbane,11,258.77,1,Active
+DEV1099,SUB0958,Mobile,Extra Large,UK,England,Manchester,11,136.28,1,Active
+DEV1100,SUB0563,Smart TV,Medium,Canada,Quebec,Montreal,19,239.79,1,Active
+DEV1101,SUB0297,Mobile,Extra Large,USA,New York,New York City,13,256.49,1,Active
+DEV1102,SUB0605,Mobile,Medium,Australia,Queensland,Brisbane,11,106.33,1,Active
+DEV1103,SUB0061,Smart TV,Large,Australia,Victoria,Melbourne,10,117.73,1,Active
+DEV1104,SUB0290,Tablet,Medium,USA,Texas,Houston,11,127.53,1,Active
+DEV1105,SUB0751,Mobile,Extra Large,Canada,British Columbia,Vancouver,15,192.32999999999998,1,Active
+DEV1106,SUB0256,Smart Display,Small,UK,England,London,11,149.57,1,Active
+DEV1107,SUB0555,Smart TV,Medium,India,Karnataka,Bengaluru,10,104.56,1,Active
+DEV1108,SUB0802,Smart Display,Extra Large,India,Maharashtra,Mumbai,18,282.12,1,Active
+DEV1109,SUB0220,Tablet,Large,Australia,New South Wales,Sydney,16,191.4,1,Active
+DEV1110,SUB0279,Mobile,Medium,USA,California,Los Angeles,20,308.63,1,Active
+DEV1111,SUB0889,Smart Display,Medium,Canada,British Columbia,Vancouver,14,245.72000000000003,1,Active
+DEV1112,SUB0497,Smart TV,Extra Large,UK,England,London,9,231.74,1,Active
+DEV1113,SUB0865,Tablet,Extra Large,Canada,Quebec,Montreal,13,167.39,1,Active
+DEV1114,SUB0839,Tablet,Small,India,Tamil Nadu,Chennai,18,292.7,1,Active
+DEV1115,SUB0893,Tablet,Medium,Canada,Ontario,Toronto,11,235.94,1,Active
+DEV1116,SUB0761,Smart TV,Extra Large,USA,Illinois,Chicago,15,145.44,1,Active
+DEV1117,SUB0094,Smart Display,Small,USA,New York,New York City,14,117.35000000000001,1,Active
+DEV1118,SUB0830,Tablet,Extra Large,Australia,New South Wales,Sydney,11,149.22,1,Active
+DEV1119,SUB0560,Smart Display,Extra Large,India,Delhi,New Delhi,17,279.52,1,Active
+DEV1120,SUB0825,Smart TV,Small,Australia,Victoria,Melbourne,13,244.37,1,Active
+DEV1121,SUB0747,Smart Display,Medium,Australia,New South Wales,Sydney,12,265.87,1,Active
+DEV1122,SUB0199,Smart TV,Extra Large,India,Tamil Nadu,Chennai,14,203.43,1,Active
+DEV1123,SUB0408,Tablet,Large,Australia,Victoria,Melbourne,16,156.35999999999999,1,Active
+DEV1124,SUB0958,Smart Display,Medium,UK,England,Manchester,13,250.62,1,Active
+DEV1125,SUB0399,Mobile,Extra Large,Australia,Queensland,Brisbane,11,148.01,1,Active
+DEV1126,SUB0240,Mobile,Small,USA,Texas,Houston,16,191.9,1,Active
+DEV1127,SUB0714,Smart TV,Small,USA,Illinois,Chicago,17,185.9,1,Active
+DEV1128,SUB0308,Tablet,Small,USA,Illinois,Chicago,15,268.49,1,Active
+DEV1129,SUB0845,Mobile,Extra Large,UK,Scotland,Edinburgh,16,224.58,1,Active
+DEV1130,SUB0541,Smart TV,Small,UK,Scotland,Edinburgh,12,149.36,1,Active
+DEV1131,SUB0745,Mobile,Large,USA,Illinois,Chicago,6,75.73,1,Active
+DEV1132,SUB0720,Smart TV,Large,Australia,Victoria,Melbourne,14,177.81,1,Active
+DEV1133,SUB0842,Tablet,Small,USA,Texas,Houston,19,261.86,1,Active
+DEV1134,SUB0011,Tablet,Large,USA,Texas,Houston,16,224.0,1,Active
+DEV1135,SUB0597,Smart Display,Extra Large,USA,Illinois,Chicago,19,330.91,1,Active
+DEV1136,SUB0256,Smart Display,Extra Large,UK,England,London,11,185.66000000000003,1,Active
+DEV1137,SUB0569,Smart TV,Small,UK,England,Manchester,7,77.55,1,Active
+DEV1138,SUB0647,Smart TV,Large,Australia,New South Wales,Sydney,20,300.36,1,Active
+DEV1139,SUB0225,Smart TV,Medium,UK,Scotland,Edinburgh,13,223.75,1,Active
+DEV1140,SUB0385,Mobile,Medium,India,Tamil Nadu,Chennai,14,154.07,1,Active
+DEV1141,SUB0513,Mobile,Medium,Australia,Queensland,Brisbane,9,103.52,1,Active
+DEV1142,SUB0106,Smart Display,Medium,Canada,British Columbia,Vancouver,22,281.32,1,Active
+DEV1143,SUB0172,Tablet,Large,USA,New York,New York City,14,203.04000000000002,1,Active
+DEV1144,SUB0969,Smart Display,Medium,India,Karnataka,Bengaluru,14,149.91,1,Active
+DEV1145,SUB0359,Tablet,Large,USA,California,Los Angeles,13,197.31,1,Active
+DEV1146,SUB0425,Mobile,Large,India,Delhi,New Delhi,21,329.36,1,Active
+DEV1147,SUB0517,Tablet,Extra Large,Australia,Victoria,Melbourne,10,124.14,1,Active
+DEV1148,SUB0170,Smart TV,Small,India,Tamil Nadu,Chennai,16,179.78,1,Active
+DEV1149,SUB0209,Tablet,Extra Large,USA,Texas,Houston,12,119.91,1,Active
+DEV1150,SUB0188,Tablet,Extra Large,UK,England,London,18,211.82,1,Active
+DEV1151,SUB0337,Smart Display,Extra Large,Canada,Ontario,Toronto,13,199.58,1,Active
+DEV1152,SUB0842,Mobile,Small,USA,Texas,Houston,12,153.63,1,Active
+DEV1153,SUB0566,Mobile,Large,India,Maharashtra,Mumbai,17,244.8,1,Active
+DEV1154,SUB0198,Smart TV,Medium,Canada,British Columbia,Vancouver,15,295.76,1,Active
+DEV1155,SUB0018,Tablet,Small,Australia,New South Wales,Sydney,16,216.19,1,Active
+DEV1156,SUB0145,Tablet,Extra Large,USA,New York,New York City,16,229.89,1,Active
+DEV1157,SUB0891,Smart Display,Small,India,Delhi,New Delhi,16,170.16,1,Active
+DEV1158,SUB0497,Smart TV,Small,UK,England,London,8,126.75,1,Active
+DEV1159,SUB0190,Mobile,Small,India,Tamil Nadu,Chennai,11,181.45000000000002,1,Active
+DEV1160,SUB0222,Smart TV,Large,USA,California,Los Angeles,11,122.45,1,Active
+DEV1161,SUB0709,Tablet,Large,Canada,Ontario,Toronto,8,214.45,1,Active
+DEV1162,SUB0643,Smart Display,Medium,India,Delhi,New Delhi,16,178.6,1,Active
+DEV1163,SUB0419,Smart TV,Medium,India,Karnataka,Bengaluru,13,197.57,1,Active
+DEV1164,SUB0178,Tablet,Extra Large,USA,Illinois,Chicago,14,156.91,1,Active
+DEV1165,SUB0089,Tablet,Small,Australia,Victoria,Melbourne,9,149.85,1,Active
+DEV1166,SUB0165,Smart Display,Medium,Australia,Queensland,Brisbane,19,343.99,1,Active
+DEV1167,SUB0369,Mobile,Medium,India,Telangana,Hyderabad,11,114.35000000000001,1,Active
+DEV1168,SUB0636,Smart Display,Small,India,Karnataka,Bengaluru,14,175.48,1,Active
+DEV1169,SUB0383,Smart TV,Medium,India,Tamil Nadu,Chennai,8,122.27,1,Active
+DEV1170,SUB0593,Mobile,Medium,UK,England,London,15,202.58,1,Active
+DEV1171,SUB0616,Smart Display,Large,India,Maharashtra,Mumbai,15,216.92,1,Active
+DEV1172,SUB0792,Tablet,Small,USA,Illinois,Chicago,13,168.51,1,Active
+DEV1173,SUB0834,Smart Display,Extra Large,India,Karnataka,Bengaluru,19,214.11,1,Active
+DEV1174,SUB0702,Smart Display,Extra Large,UK,Scotland,Edinburgh,15,185.28,1,Active
+DEV1175,SUB0067,Mobile,Small,Canada,Ontario,Toronto,10,205.24,1,Active
+DEV1176,SUB0710,Tablet,Small,India,Karnataka,Bengaluru,12,167.12,1,Active
+DEV1177,SUB0269,Tablet,Large,USA,Texas,Houston,14,172.02,1,Active
+DEV1178,SUB0086,Smart TV,Extra Large,UK,England,Manchester,12,125.83,1,Active
+DEV1179,SUB0403,Smart Display,Small,USA,Texas,Houston,11,176.28,1,Active
+DEV1180,SUB0693,Tablet,Small,USA,California,Los Angeles,8,69.08,1,Active
+DEV1181,SUB0651,Smart TV,Medium,Australia,Queensland,Brisbane,14,190.45,1,Active
+DEV1182,SUB0877,Mobile,Small,Canada,British Columbia,Vancouver,9,98.9,1,Active
+DEV1183,SUB0956,Smart Display,Large,Australia,New South Wales,Sydney,17,304.23,1,Active
+DEV1184,SUB0967,Smart TV,Medium,India,Telangana,Hyderabad,12,258.83,1,Active
+DEV1185,SUB0011,Smart TV,Extra Large,USA,Texas,Houston,13,220.62,1,Active
+DEV1186,SUB0612,Smart TV,Large,Australia,Victoria,Melbourne,18,222.42,1,Active
+DEV1187,SUB0841,Smart Display,Small,UK,England,London,5,74.64,1,Active
+DEV1188,SUB0179,Tablet,Large,Canada,Quebec,Montreal,10,200.23,1,Active
+DEV1189,SUB0726,Smart TV,Medium,USA,New York,New York City,12,151.38,1,Active
+DEV1190,SUB0032,Tablet,Small,India,Karnataka,Bengaluru,13,254.06,1,Active
+DEV1191,SUB0606,Tablet,Small,USA,New York,New York City,12,109.7,1,Active
+DEV1192,SUB0194,Smart TV,Large,USA,New York,New York City,11,190.04,1,Active
+DEV1193,SUB0510,Smart Display,Large,UK,England,London,16,231.19,1,Active
+DEV1194,SUB0611,Mobile,Extra Large,USA,Texas,Houston,15,283.59,1,Active
+DEV1195,SUB0514,Mobile,Small,Australia,Victoria,Melbourne,14,161.63,1,Active
+DEV1196,SUB0590,Mobile,Small,India,Karnataka,Bengaluru,12,256.64,1,Active
+DEV1197,SUB0922,Smart Display,Medium,Canada,British Columbia,Vancouver,18,272.17,1,Active
+DEV1198,SUB0510,Mobile,Medium,UK,England,London,14,176.34,1,Active
+DEV1199,SUB0549,Smart Display,Small,Canada,British Columbia,Vancouver,13,182.56,1,Active
+DEV1200,SUB0855,Tablet,Small,Canada,Ontario,Toronto,10,101.38000000000001,1,Active
+DEV1201,SUB0438,Mobile,Medium,Canada,Quebec,Montreal,17,247.67000000000002,1,Active
+DEV1202,SUB0031,Tablet,Large,Australia,Queensland,Brisbane,10,102.25,1,Active
+DEV1203,SUB0314,Smart TV,Small,USA,Texas,Houston,10,194.9,1,Active
+DEV1204,SUB0377,Smart TV,Large,USA,New York,New York City,15,286.18,1,Active
+DEV1205,SUB0862,Smart Display,Small,UK,Scotland,Edinburgh,16,254.7,1,Active
+DEV1206,SUB0270,Smart Display,Medium,Canada,Ontario,Toronto,17,246.98000000000002,1,Active
+DEV1207,SUB0523,Mobile,Small,UK,Scotland,Edinburgh,11,166.38,1,Active
+DEV1208,SUB0078,Tablet,Small,Canada,Quebec,Montreal,20,306.07,1,Active
+DEV1209,SUB0215,Tablet,Large,USA,Illinois,Chicago,9,116.69,1,Active
+DEV1210,SUB0982,Smart Display,Large,USA,New York,New York City,16,202.22,1,Active
+DEV1211,SUB0143,Mobile,Extra Large,Canada,Quebec,Montreal,12,179.04999999999998,1,Active
+DEV1212,SUB0937,Smart Display,Small,USA,Texas,Houston,15,144.4,1,Active
+DEV1213,SUB0065,Mobile,Large,USA,New York,New York City,13,212.14000000000001,1,Active
+DEV1214,SUB0105,Tablet,Medium,USA,New York,New York City,10,121.71,1,Active
+DEV1215,SUB0495,Smart TV,Medium,USA,Texas,Houston,13,261.88,1,Active
+DEV1216,SUB0337,Tablet,Extra Large,Canada,Ontario,Toronto,13,197.55,1,Active
+DEV1217,SUB0829,Tablet,Large,India,Maharashtra,Mumbai,12,147.08,1,Active
+DEV1218,SUB0642,Smart Display,Extra Large,Canada,British Columbia,Vancouver,10,101.06,1,Active
+DEV1219,SUB0341,Smart TV,Medium,India,Tamil Nadu,Chennai,15,145.19,1,Active
+DEV1220,SUB0740,Smart Display,Extra Large,Australia,Queensland,Brisbane,17,194.32,1,Active
+DEV1221,SUB0864,Mobile,Medium,Canada,Quebec,Montreal,9,127.32000000000001,1,Active
+DEV1222,SUB0562,Tablet,Extra Large,Canada,Ontario,Toronto,13,144.15,1,Active
+DEV1223,SUB0067,Tablet,Small,Canada,Ontario,Toronto,14,167.81,1,Active
+DEV1224,SUB0773,Smart Display,Medium,Canada,British Columbia,Vancouver,12,116.67,1,Active
+DEV1225,SUB0570,Smart TV,Small,UK,Scotland,Edinburgh,19,255.67000000000002,1,Active
+DEV1226,SUB0469,Smart TV,Extra Large,India,Karnataka,Bengaluru,8,77.6,1,Active
+DEV1227,SUB0965,Mobile,Large,Australia,Queensland,Brisbane,7,221.24,1,Active
+DEV1228,SUB0607,Mobile,Medium,USA,New York,New York City,17,214.54,1,Active
+DEV1229,SUB0386,Mobile,Extra Large,Australia,Victoria,Melbourne,10,124.4,1,Active
+DEV1230,SUB0443,Smart Display,Extra Large,USA,Texas,Houston,15,171.86,1,Active
+DEV1231,SUB0760,Mobile,Extra Large,UK,England,London,14,190.9,1,Active
+DEV1232,SUB0043,Smart Display,Small,USA,New York,New York City,7,38.480000000000004,1,Active
+DEV1233,SUB0282,Tablet,Medium,USA,Illinois,Chicago,22,364.73,1,Active
+DEV1234,SUB0362,Smart Display,Medium,Canada,Ontario,Toronto,15,255.54999999999998,1,Active
+DEV1235,SUB0975,Smart Display,Small,Canada,Ontario,Toronto,18,207.13,1,Active
+DEV1236,SUB0595,Mobile,Extra Large,Australia,Victoria,Melbourne,15,146.94,1,Active
+DEV1237,SUB0716,Mobile,Large,USA,Texas,Houston,14,175.94,1,Active
+DEV1238,SUB0445,Tablet,Medium,Canada,Ontario,Toronto,14,233.29,1,Active
+DEV1239,SUB0538,Mobile,Small,India,Telangana,Hyderabad,17,228.15,1,Active
+DEV1240,SUB0532,Tablet,Small,India,Telangana,Hyderabad,12,149.77,1,Active
+DEV1241,SUB0818,Smart TV,Extra Large,India,Karnataka,Bengaluru,14,202.21,1,Active
+DEV1242,SUB0279,Tablet,Small,USA,California,Los Angeles,17,207.62,1,Active
+DEV1243,SUB0858,Smart Display,Extra Large,UK,Scotland,Edinburgh,16,298.39,1,Active
+DEV1244,SUB0442,Smart Display,Large,USA,New York,New York City,7,122.24000000000001,1,Active
+DEV1245,SUB0776,Smart TV,Large,Australia,Queensland,Brisbane,17,209.89000000000001,1,Active
+DEV1246,SUB0654,Smart Display,Small,USA,New York,New York City,10,147.84,1,Active
+DEV1247,SUB0529,Mobile,Extra Large,UK,Scotland,Edinburgh,10,103.33,1,Active
+DEV1248,SUB0100,Mobile,Medium,India,Karnataka,Bengaluru,12,137.37,1,Active
+DEV1249,SUB0895,Mobile,Small,UK,England,Manchester,14,193.07999999999998,1,Active
+DEV1250,SUB0389,Mobile,Large,Australia,New South Wales,Sydney,12,132.9,1,Active
+DEV1251,SUB0989,Smart TV,Large,Australia,New South Wales,Sydney,11,162.32999999999998,1,Active
+DEV1252,SUB0808,Smart Display,Small,USA,Illinois,Chicago,16,220.26,1,Active
+DEV1253,SUB0738,Mobile,Medium,Australia,Victoria,Melbourne,12,291.9,1,Active
+DEV1254,SUB0449,Smart Display,Large,Canada,British Columbia,Vancouver,15,261.61,1,Active
+DEV1255,SUB0974,Smart TV,Small,Australia,Queensland,Brisbane,12,126.62,1,Active
+DEV1256,SUB0168,Smart TV,Small,Canada,Quebec,Montreal,19,236.69,1,Active
+DEV1257,SUB0868,Tablet,Large,Australia,New South Wales,Sydney,14,179.75,1,Active
+DEV1258,SUB0480,Mobile,Large,USA,California,Los Angeles,8,119.63,1,Active
+DEV1259,SUB0327,Smart TV,Large,India,Tamil Nadu,Chennai,12,126.28,1,Active
+DEV1260,SUB0986,Smart Display,Medium,Canada,Quebec,Montreal,15,190.07,1,Active
+DEV1261,SUB0148,Smart TV,Small,India,Telangana,Hyderabad,9,119.69,1,Active
+DEV1262,SUB0390,Mobile,Extra Large,USA,California,Los Angeles,11,222.34,1,Active
+DEV1263,SUB0653,Tablet,Extra Large,USA,Texas,Houston,12,199.6,1,Active
+DEV1264,SUB0065,Smart TV,Medium,USA,New York,New York City,13,130.94,1,Active
+DEV1265,SUB0338,Smart Display,Extra Large,UK,England,London,17,192.47,1,Active
+DEV1266,SUB0230,Tablet,Extra Large,India,Telangana,Hyderabad,14,294.15,1,Active
+DEV1267,SUB0411,Mobile,Large,India,Telangana,Hyderabad,12,170.98,1,Active
+DEV1268,SUB0423,Smart TV,Large,Australia,Queensland,Brisbane,11,94.4,1,Active
+DEV1269,SUB0995,Smart TV,Extra Large,USA,California,Los Angeles,7,67.78999999999999,1,Active
+DEV1270,SUB0214,Mobile,Large,Canada,Ontario,Toronto,8,107.12,1,Active
+DEV1271,SUB0076,Smart TV,Small,Australia,New South Wales,Sydney,10,77.4,1,Active
+DEV1272,SUB0861,Tablet,Medium,UK,England,Manchester,9,88.47,1,Active
+DEV1273,SUB0978,Smart TV,Extra Large,India,Telangana,Hyderabad,17,208.91,1,Active
+DEV1274,SUB0784,Tablet,Medium,USA,California,Los Angeles,11,149.49,1,Active
+DEV1275,SUB0200,Smart TV,Large,Canada,Quebec,Montreal,11,155.69,1,Active
+DEV1276,SUB0691,Smart Display,Small,USA,Texas,Houston,14,208.7,1,Active
+DEV1277,SUB0524,Smart TV,Small,UK,England,London,14,183.3,1,Active
+DEV1278,SUB0323,Smart Display,Large,India,Telangana,Hyderabad,19,256.02,1,Active
+DEV1279,SUB0489,Smart Display,Large,India,Karnataka,Bengaluru,17,185.05,1,Active
+DEV1280,SUB0416,Smart Display,Extra Large,Canada,Quebec,Montreal,8,126.47,1,Active
+DEV1281,SUB0768,Smart TV,Medium,Canada,British Columbia,Vancouver,14,151.91,1,Active
+DEV1282,SUB0333,Tablet,Small,UK,England,Manchester,18,285.18,1,Active
+DEV1283,SUB0754,Smart Display,Medium,Australia,New South Wales,Sydney,9,152.74,1,Active
+DEV1284,SUB0794,Tablet,Extra Large,Australia,Queensland,Brisbane,19,274.24,1,Active
+DEV1285,SUB0961,Tablet,Medium,India,Delhi,New Delhi,13,246.65,1,Active
+DEV1286,SUB0628,Tablet,Medium,USA,Illinois,Chicago,21,248.62,1,Active
+DEV1287,SUB0543,Smart Display,Extra Large,Australia,New South Wales,Sydney,17,239.2,1,Active
+DEV1288,SUB0982,Smart TV,Medium,USA,New York,New York City,12,150.1,1,Active
+DEV1289,SUB0663,Smart Display,Large,India,Tamil Nadu,Chennai,22,261.52,1,Active
+DEV1290,SUB0979,Mobile,Extra Large,UK,England,Manchester,13,144.85999999999999,1,Active
+DEV1291,SUB0478,Smart Display,Extra Large,UK,Scotland,Edinburgh,13,187.29,1,Active
+DEV1292,SUB0973,Mobile,Small,USA,Illinois,Chicago,21,269.54,1,Active
+DEV1293,SUB0823,Smart TV,Medium,Canada,Ontario,Toronto,16,239.51999999999998,1,Active
+DEV1294,SUB0043,Smart Display,Medium,USA,New York,New York City,22,352.18,1,Active
+DEV1295,SUB0861,Mobile,Medium,UK,England,Manchester,12,152.09,1,Active
+DEV1296,SUB0948,Smart Display,Extra Large,UK,England,London,12,169.64,1,Active
+DEV1297,SUB0029,Smart TV,Small,Canada,British Columbia,Vancouver,12,154.19,1,Active
+DEV1298,SUB0358,Smart TV,Large,India,Telangana,Hyderabad,10,108.57,1,Active
+DEV1299,SUB0850,Tablet,Small,Canada,British Columbia,Vancouver,7,89.37,1,Active
+DEV1300,SUB0709,Mobile,Large,Canada,Ontario,Toronto,23,315.91,1,Active
+DEV1301,SUB0681,Mobile,Large,Australia,Victoria,Melbourne,12,189.14,1,Active
+DEV1302,SUB0910,Tablet,Extra Large,UK,Scotland,Edinburgh,15,178.15,1,Active
+DEV1303,SUB0194,Smart TV,Extra Large,USA,New York,New York City,6,119.43,1,Active
+DEV1304,SUB0786,Tablet,Large,Canada,British Columbia,Vancouver,19,349.54,1,Active
+DEV1305,SUB0603,Smart TV,Small,UK,England,Manchester,13,237.85999999999999,1,Active
+DEV1306,SUB0611,Mobile,Small,USA,Texas,Houston,12,108.3,1,Active
+DEV1307,SUB0562,Smart Display,Medium,Canada,Ontario,Toronto,16,154.22,1,Active
+DEV1308,SUB0782,Smart TV,Large,India,Maharashtra,Mumbai,11,185.66,1,Active
+DEV1309,SUB0669,Smart Display,Extra Large,USA,California,Los Angeles,14,146.1,1,Active
+DEV1310,SUB0765,Tablet,Extra Large,USA,Texas,Houston,9,189.36,1,Active
+DEV1311,SUB0632,Tablet,Extra Large,Australia,Victoria,Melbourne,18,228.18,1,Active
+DEV1312,SUB0862,Mobile,Large,UK,Scotland,Edinburgh,12,114.14999999999999,1,Active
+DEV1313,SUB0670,Smart TV,Medium,UK,England,Manchester,13,212.38,1,Active
+DEV1314,SUB0866,Smart Display,Extra Large,India,Karnataka,Bengaluru,21,371.33,1,Active
+DEV1315,SUB0643,Tablet,Small,India,Delhi,New Delhi,18,233.82,1,Active
+DEV1316,SUB0329,Smart TV,Extra Large,Canada,British Columbia,Vancouver,17,216.12,1,Active
+DEV1317,SUB0676,Tablet,Extra Large,UK,England,London,14,155.06,1,Active
+DEV1318,SUB0169,Smart TV,Small,Australia,Victoria,Melbourne,14,184.79,1,Active
+DEV1319,SUB0872,Tablet,Large,India,Karnataka,Bengaluru,12,181.92000000000002,1,Active
+DEV1320,SUB0093,Smart TV,Large,Canada,Quebec,Montreal,21,267.31,1,Active
+DEV1321,SUB0477,Tablet,Large,UK,England,Manchester,16,215.54,1,Active
+DEV1322,SUB0360,Mobile,Medium,UK,England,Manchester,9,104.84,1,Active
+DEV1323,SUB0391,Mobile,Small,Canada,Ontario,Toronto,11,135.94,1,Active
+DEV1324,SUB0200,Smart Display,Medium,Canada,Quebec,Montreal,11,110.92,1,Active
+DEV1325,SUB0663,Smart Display,Extra Large,India,Tamil Nadu,Chennai,13,202.57,1,Active
+DEV1326,SUB0882,Tablet,Medium,UK,Scotland,Edinburgh,15,139.88,1,Active
+DEV1327,SUB0889,Tablet,Large,Canada,British Columbia,Vancouver,21,279.85,1,Active
+DEV1328,SUB0828,Smart TV,Extra Large,USA,New York,New York City,18,172.25,1,Active
+DEV1329,SUB0060,Tablet,Medium,Canada,British Columbia,Vancouver,11,169.89,1,Active
+DEV1330,SUB0098,Smart TV,Medium,India,Delhi,New Delhi,12,187.73,1,Active
+DEV1331,SUB0696,Smart TV,Medium,Canada,Ontario,Toronto,16,254.84,1,Active
+DEV1332,SUB0344,Tablet,Medium,Canada,Ontario,Toronto,13,161.21,1,Active
+DEV1333,SUB0364,Smart TV,Medium,UK,England,London,10,125.32,1,Active
+DEV1334,SUB0680,Smart Display,Medium,India,Delhi,New Delhi,20,287.42,1,Active
+DEV1335,SUB0127,Mobile,Small,UK,England,London,13,253.81,1,Active
+DEV1336,SUB0289,Mobile,Small,India,Karnataka,Bengaluru,9,84.59,1,Active
+DEV1337,SUB0515,Smart Display,Small,India,Delhi,New Delhi,19,215.02,1,Active
+DEV1338,SUB0102,Tablet,Large,UK,England,London,11,165.36,1,Active
+DEV1339,SUB0477,Mobile,Medium,UK,England,Manchester,11,128.5,1,Active
+DEV1340,SUB0545,Smart TV,Large,USA,California,Los Angeles,11,215.32,1,Active
+DEV1341,SUB0368,Mobile,Medium,UK,England,London,12,143.67,1,Active
+DEV1342,SUB0392,Mobile,Extra Large,USA,Texas,Houston,11,223.14,1,Active
+DEV1343,SUB0715,Smart Display,Medium,Canada,Ontario,Toronto,10,142.31,1,Active
+DEV1344,SUB0079,Smart Display,Medium,India,Delhi,New Delhi,17,258.79,1,Active
+DEV1345,SUB0559,Smart Display,Large,UK,England,London,18,199.98,1,Active
+DEV1346,SUB0355,Mobile,Large,UK,England,London,12,115.94,1,Active
+DEV1347,SUB0674,Smart Display,Extra Large,Canada,Ontario,Toronto,16,227.0,1,Active
+DEV1348,SUB0336,Smart Display,Extra Large,USA,California,Los Angeles,24,286.35,1,Active
+DEV1349,SUB0728,Mobile,Small,Australia,Victoria,Melbourne,15,140.32,1,Active
+DEV1350,SUB0251,Smart Display,Medium,UK,Scotland,Edinburgh,12,261.47,1,Active
+DEV1351,SUB0266,Tablet,Medium,Canada,Ontario,Toronto,16,253.32,1,Active
+DEV1352,SUB0568,Smart Display,Large,Australia,Queensland,Brisbane,11,124.63,1,Active
+DEV1353,SUB0318,Tablet,Medium,India,Maharashtra,Mumbai,11,121.0,1,Active
+DEV1354,SUB0018,Tablet,Large,Australia,New South Wales,Sydney,9,69.23,1,Active
+DEV1355,SUB0841,Smart TV,Large,UK,England,London,7,79.53,1,Active
+DEV1356,SUB0274,Mobile,Small,Canada,Quebec,Montreal,9,98.27,1,Active
+DEV1357,SUB0678,Tablet,Extra Large,USA,New York,New York City,11,137.95,1,Active
+DEV1358,SUB0061,Mobile,Extra Large,Australia,Victoria,Melbourne,15,134.33,1,Active
+DEV1359,SUB0472,Smart TV,Medium,USA,New York,New York City,9,69.65,1,Active
+DEV1360,SUB0445,Mobile,Small,Canada,Ontario,Toronto,10,132.01,1,Active
+DEV1361,SUB0691,Smart TV,Large,USA,Texas,Houston,10,217.56,1,Active
+DEV1362,SUB0100,Mobile,Medium,India,Karnataka,Bengaluru,13,212.35999999999999,1,Active
+DEV1363,SUB0506,Smart Display,Extra Large,UK,England,Manchester,11,166.73,1,Active
+DEV1364,SUB0083,Mobile,Large,India,Delhi,New Delhi,10,89.53999999999999,1,Active
+DEV1365,SUB0915,Smart TV,Extra Large,Canada,Quebec,Montreal,14,135.58,1,Active
+DEV1366,SUB0594,Smart Display,Extra Large,USA,New York,New York City,13,208.57,1,Active
+DEV1367,SUB0850,Smart TV,Extra Large,Canada,British Columbia,Vancouver,12,192.87,1,Active
+DEV1368,SUB0256,Tablet,Large,UK,England,London,13,174.22,1,Active
+DEV1369,SUB0856,Smart Display,Medium,Australia,Victoria,Melbourne,17,244.92,1,Active
+DEV1370,SUB0448,Mobile,Large,UK,England,London,12,212.01,1,Active
+DEV1371,SUB0401,Tablet,Medium,Australia,Victoria,Melbourne,11,128.70000000000002,1,Active
+DEV1372,SUB0952,Smart Display,Medium,UK,England,London,17,175.63,1,Active
+DEV1373,SUB0146,Smart TV,Medium,India,Karnataka,Bengaluru,13,185.25,1,Active
+DEV1374,SUB0017,Tablet,Extra Large,Canada,Ontario,Toronto,11,122.03,1,Active
+DEV1375,SUB0801,Mobile,Large,USA,Illinois,Chicago,13,104.4,1,Active
+DEV1376,SUB0700,Tablet,Large,India,Maharashtra,Mumbai,19,213.22,1,Active
+DEV1377,SUB0240,Smart TV,Large,USA,Texas,Houston,15,267.48,1,Active
+DEV1378,SUB0025,Smart Display,Medium,India,Maharashtra,Mumbai,17,247.35,1,Active
+DEV1379,SUB0492,Tablet,Large,Australia,Queensland,Brisbane,10,119.87,1,Active
+DEV1380,SUB0366,Mobile,Large,Australia,Queensland,Brisbane,13,128.92000000000002,1,Active
+DEV1381,SUB0632,Smart TV,Extra Large,Australia,Victoria,Melbourne,13,169.9,1,Active
+DEV1382,SUB0357,Tablet,Large,USA,New York,New York City,12,249.03,1,Active
+DEV1383,SUB0985,Mobile,Medium,UK,Scotland,Edinburgh,12,86.74,1,Active
+DEV1384,SUB0605,Smart TV,Medium,Australia,Queensland,Brisbane,10,113.19,1,Active
+DEV1385,SUB0908,Smart Display,Extra Large,Australia,Queensland,Brisbane,14,253.63,1,Active
+DEV1386,SUB0199,Mobile,Medium,India,Tamil Nadu,Chennai,12,122.30000000000001,1,Active
+DEV1387,SUB0147,Mobile,Extra Large,UK,Scotland,Edinburgh,17,273.48,1,Active
+DEV1388,SUB0603,Tablet,Large,UK,England,Manchester,10,87.94,1,Active
+DEV1389,SUB0837,Tablet,Small,Australia,Victoria,Melbourne,14,263.63,1,Active
+DEV1390,SUB0805,Smart Display,Extra Large,Australia,Victoria,Melbourne,11,199.34,1,Active
+DEV1391,SUB0594,Tablet,Extra Large,USA,New York,New York City,9,101.32000000000001,1,Active
+DEV1392,SUB0704,Smart TV,Large,USA,California,Los Angeles,15,162.21,1,Active
+DEV1393,SUB0911,Tablet,Extra Large,Canada,Quebec,Montreal,16,229.72,1,Active
+DEV1394,SUB0544,Mobile,Medium,India,Telangana,Hyderabad,14,212.25,1,Active
+DEV1395,SUB0220,Mobile,Extra Large,Australia,New South Wales,Sydney,13,246.45,1,Active
+DEV1396,SUB0748,Tablet,Small,Canada,Ontario,Toronto,19,302.77,1,Active
+DEV1397,SUB0208,Mobile,Extra Large,Canada,British Columbia,Vancouver,15,176.58,1,Active
+DEV1398,SUB0247,Tablet,Medium,Australia,Victoria,Melbourne,12,166.47,1,Active
+DEV1399,SUB0760,Tablet,Medium,UK,England,London,12,151.09,1,Active
+DEV1400,SUB0633,Smart TV,Medium,Australia,New South Wales,Sydney,12,238.79999999999998,1,Active
+DEV1401,SUB0817,Tablet,Small,UK,England,London,12,195.12,1,Active
+DEV1402,SUB0686,Mobile,Large,India,Maharashtra,Mumbai,12,146.75,1,Active
+DEV1403,SUB0820,Mobile,Medium,UK,Scotland,Edinburgh,16,174.35999999999999,1,Active
+DEV1404,SUB0105,Mobile,Large,USA,New York,New York City,13,152.4,1,Active
+DEV1405,SUB0304,Tablet,Extra Large,Canada,Ontario,Toronto,11,80.24,1,Active
+DEV1406,SUB0118,Smart TV,Small,USA,California,Los Angeles,8,136.74,1,Active
+DEV1407,SUB0946,Smart TV,Extra Large,USA,New York,New York City,10,124.5,1,Active
+DEV1408,SUB0812,Mobile,Large,India,Telangana,Hyderabad,10,126.67,1,Active
+DEV1409,SUB0194,Tablet,Small,USA,New York,New York City,13,140.27,1,Active
+DEV1410,SUB0670,Tablet,Small,UK,England,Manchester,13,113.82000000000001,1,Active
+DEV1411,SUB0030,Smart TV,Small,UK,England,London,14,185.89,1,Active
+DEV1412,SUB0690,Tablet,Extra Large,Canada,Quebec,Montreal,12,169.71,1,Active
+DEV1413,SUB0869,Smart TV,Extra Large,India,Telangana,Hyderabad,8,76.66,1,Active
+DEV1414,SUB0959,Smart TV,Small,India,Maharashtra,Mumbai,7,93.56,1,Active
+DEV1415,SUB0718,Smart TV,Extra Large,Australia,New South Wales,Sydney,17,220.28,1,Active
+DEV1416,SUB0331,Smart Display,Medium,Canada,Ontario,Toronto,20,194.62,1,Active
+DEV1417,SUB0592,Mobile,Large,UK,Scotland,Edinburgh,15,135.41,1,Active
+DEV1418,SUB0694,Smart TV,Extra Large,India,Karnataka,Bengaluru,12,152.45,1,Active
+DEV1419,SUB0567,Mobile,Medium,Canada,Quebec,Montreal,12,166.13,1,Active
+DEV1420,SUB0210,Tablet,Small,India,Tamil Nadu,Chennai,6,66.28999999999999,1,Active
+DEV1421,SUB0232,Smart TV,Extra Large,USA,California,Los Angeles,17,313.83,1,Active
+DEV1422,SUB0707,Mobile,Small,UK,England,London,9,43.01,1,Active
+DEV1423,SUB0857,Smart Display,Large,UK,England,London,22,395.34000000000003,1,Active
+DEV1424,SUB0080,Smart TV,Small,UK,England,Manchester,12,204.26,1,Active
+DEV1425,SUB0271,Smart TV,Medium,USA,California,Los Angeles,14,195.09,1,Active
+DEV1426,SUB0306,Smart TV,Extra Large,USA,California,Los Angeles,9,90.75,1,Active
+DEV1427,SUB0346,Smart TV,Large,UK,Scotland,Edinburgh,14,232.35,1,Active
+DEV1428,SUB0888,Mobile,Extra Large,USA,New York,New York City,10,124.0,1,Active
+DEV1429,SUB0685,Smart TV,Large,Canada,British Columbia,Vancouver,11,120.61,1,Active
+DEV1430,SUB0163,Tablet,Extra Large,Canada,Ontario,Toronto,7,116.6,1,Active
+DEV1431,SUB0308,Tablet,Medium,USA,Illinois,Chicago,16,316.0,1,Active
+DEV1432,SUB0424,Mobile,Extra Large,Australia,Queensland,Brisbane,14,184.17,1,Active
+DEV1433,SUB0811,Mobile,Large,UK,Scotland,Edinburgh,12,120.11,1,Active
+DEV1434,SUB0387,Smart TV,Medium,Canada,British Columbia,Vancouver,6,76.78,1,Active
+DEV1435,SUB0899,Mobile,Large,Canada,Quebec,Montreal,17,274.38,1,Active
+DEV1436,SUB0268,Smart Display,Small,UK,England,Manchester,16,221.39000000000001,1,Active
+DEV1437,SUB0754,Tablet,Small,Australia,New South Wales,Sydney,14,184.56,1,Active
+DEV1438,SUB0683,Smart TV,Large,India,Maharashtra,Mumbai,14,200.94,1,Active
+DEV1439,SUB0717,Mobile,Extra Large,USA,New York,New York City,14,205.5,1,Active
+DEV1440,SUB0710,Smart TV,Large,India,Karnataka,Bengaluru,13,154.5,1,Active
+DEV1441,SUB0090,Smart TV,Large,UK,England,Manchester,12,156.22,1,Active
+DEV1442,SUB0896,Smart Display,Large,India,Karnataka,Bengaluru,11,151.39,1,Active
+DEV1443,SUB0812,Mobile,Extra Large,India,Telangana,Hyderabad,8,142.39,1,Active
+DEV1444,SUB0814,Smart Display,Extra Large,Australia,New South Wales,Sydney,10,159.59,1,Active
+DEV1445,SUB0546,Tablet,Large,USA,Illinois,Chicago,12,137.27,1,Active
+DEV1446,SUB0215,Smart Display,Medium,USA,Illinois,Chicago,14,173.35,1,Active
+DEV1447,SUB0982,Smart Display,Extra Large,USA,New York,New York City,15,313.67,1,Active
+DEV1448,SUB0050,Smart TV,Large,India,Telangana,Hyderabad,15,145.25,1,Active
+DEV1449,SUB0758,Mobile,Small,India,Maharashtra,Mumbai,15,189.29,1,Active
+DEV1450,SUB0661,Smart Display,Large,Australia,New South Wales,Sydney,17,184.04,1,Active
+DEV1451,SUB0079,Smart Display,Large,India,Delhi,New Delhi,18,304.0,1,Active
+DEV1452,SUB0914,Smart Display,Large,UK,Scotland,Edinburgh,15,259.43,1,Active
+DEV1453,SUB0405,Smart TV,Large,UK,Scotland,Edinburgh,19,273.89,1,Active
+DEV1454,SUB0310,Smart Display,Extra Large,India,Tamil Nadu,Chennai,8,111.71,1,Active
+DEV1455,SUB0715,Mobile,Large,Canada,Ontario,Toronto,18,172.41,1,Active
+DEV1456,SUB0851,Mobile,Extra Large,Canada,British Columbia,Vancouver,9,207.85,1,Active
+DEV1457,SUB0496,Smart Display,Medium,India,Maharashtra,Mumbai,13,193.84,1,Active
+DEV1458,SUB0700,Mobile,Medium,India,Maharashtra,Mumbai,13,124.9,1,Active
+DEV1459,SUB0672,Smart Display,Large,USA,Texas,Houston,14,95.19,1,Active
+DEV1460,SUB0996,Mobile,Small,Canada,Quebec,Montreal,9,123.36,1,Active
+DEV1461,SUB0349,Smart Display,Extra Large,India,Karnataka,Bengaluru,15,168.79,1,Active
+DEV1462,SUB0522,Smart TV,Extra Large,USA,California,Los Angeles,14,163.9,1,Active
+DEV1463,SUB0443,Smart TV,Medium,USA,Texas,Houston,19,241.32999999999998,1,Active
+DEV1464,SUB0015,Smart TV,Large,Australia,New South Wales,Sydney,16,219.55,1,Active
+DEV1465,SUB0948,Tablet,Large,UK,England,London,24,291.85,1,Active
+DEV1466,SUB0397,Smart TV,Medium,USA,New York,New York City,13,247.56,1,Active
+DEV1467,SUB0545,Tablet,Large,USA,California,Los Angeles,14,240.31,1,Active
+DEV1468,SUB0918,Smart TV,Extra Large,UK,Scotland,Edinburgh,19,211.45,1,Active
+DEV1469,SUB0508,Tablet,Medium,Australia,Victoria,Melbourne,15,229.68,1,Active
+DEV1470,SUB0352,Smart Display,Extra Large,Canada,Ontario,Toronto,10,118.73,1,Active
+DEV1471,SUB0732,Smart TV,Medium,Australia,Victoria,Melbourne,13,169.61,1,Active
+DEV1472,SUB0633,Tablet,Large,Australia,New South Wales,Sydney,11,98.88,1,Active
+DEV1473,SUB0214,Smart Display,Large,Canada,Ontario,Toronto,12,170.47,1,Active
+DEV1474,SUB0832,Smart Display,Small,UK,England,Manchester,16,249.39,1,Active
+DEV1475,SUB0352,Mobile,Small,Canada,Ontario,Toronto,12,168.2,1,Active
+DEV1476,SUB0926,Smart Display,Medium,UK,Scotland,Edinburgh,15,146.81,1,Active
+DEV1477,SUB0119,Smart Display,Large,USA,Illinois,Chicago,16,173.72,1,Active
+DEV1478,SUB0467,Mobile,Small,India,Tamil Nadu,Chennai,12,195.53,1,Active
+DEV1479,SUB0113,Smart TV,Small,Canada,Quebec,Montreal,11,102.95,1,Active
+DEV1480,SUB0096,Tablet,Extra Large,Australia,Queensland,Brisbane,13,279.75,1,Active
+DEV1481,SUB0209,Tablet,Medium,USA,Texas,Houston,25,314.43,1,Active
+DEV1482,SUB0874,Mobile,Medium,Canada,Ontario,Toronto,10,95.35,1,Active
+DEV1483,SUB0476,Smart TV,Extra Large,Canada,Ontario,Toronto,9,103.31,1,Active
+DEV1484,SUB0644,Smart TV,Extra Large,Australia,Queensland,Brisbane,10,104.59,1,Active
+DEV1485,SUB0141,Tablet,Medium,Australia,New South Wales,Sydney,12,139.74,1,Active
+DEV1486,SUB0297,Mobile,Medium,USA,New York,New York City,10,88.12,1,Active
+DEV1487,SUB0186,Smart Display,Extra Large,India,Karnataka,Bengaluru,10,98.00999999999999,1,Active
+DEV1488,SUB0696,Smart Display,Large,Canada,Ontario,Toronto,17,222.03,1,Active
+DEV1489,SUB0041,Smart TV,Extra Large,Canada,Quebec,Montreal,13,157.75,1,Active
+DEV1490,SUB0907,Tablet,Extra Large,UK,England,Manchester,12,153.24,1,Active
+DEV1491,SUB0005,Mobile,Medium,UK,England,Manchester,22,297.09000000000003,1,Active
+DEV1492,SUB0707,Tablet,Large,UK,England,London,11,95.96,1,Active
+DEV1493,SUB0837,Smart Display,Extra Large,Australia,Victoria,Melbourne,11,118.54,1,Active
+DEV1494,SUB0355,Mobile,Large,UK,England,London,17,271.57,1,Active
+DEV1495,SUB0542,Tablet,Medium,Australia,New South Wales,Sydney,13,171.95,1,Active
+DEV1496,SUB0457,Tablet,Large,India,Tamil Nadu,Chennai,17,220.46,1,Active
+DEV1497,SUB0621,Mobile,Large,Australia,Victoria,Melbourne,12,231.44,1,Active
+DEV1498,SUB0767,Mobile,Extra Large,UK,England,Manchester,16,334.65,1,Active
+DEV1499,SUB0883,Smart TV,Medium,UK,Scotland,Edinburgh,17,212.10999999999999,1,Active
+DEV1500,SUB0977,Smart TV,Extra Large,USA,Texas,Houston,12,108.87,1,Active
