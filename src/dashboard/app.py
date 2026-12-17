@@ -1,4 +1,3 @@
-
 import streamlit as st
 import pandas as pd
 import plotly.express as px
@@ -55,6 +54,126 @@ else:
 
 px.defaults.template = chart_template
 
+
+# --------------------------------------------------
+# DARK MODE FIX: CHART RENDER HELPER
+# --------------------------------------------------
+# Streamlit's default plotly theme ("streamlit") overrides the plotly
+# template colours with Streamlit's own (light) theme, which makes chart
+# titles, axis labels and tick labels dark-on-dark. In dark mode we switch
+# that override off (theme=None) and apply explicit text/grid colours.
+# In light mode behaviour is unchanged.
+
+def render_chart(fig):  # DARK MODE FIX
+    if is_dark:
+        fig.update_layout(
+            template=chart_template,
+            font=dict(color=text_color),
+            title_font=dict(color=text_color),
+            legend=dict(font=dict(color=text_color)),
+            paper_bgcolor=page_bg,
+            plot_bgcolor=card_bg
+        )
+        fig.update_xaxes(
+            color=text_color,
+            gridcolor=border_color,
+            linecolor=border_color,
+            zerolinecolor=border_color,
+            tickfont=dict(color=text_color),
+            title_font=dict(color=text_color)
+        )
+        fig.update_yaxes(
+            color=text_color,
+            gridcolor=border_color,
+            linecolor=border_color,
+            zerolinecolor=border_color,
+            tickfont=dict(color=text_color),
+            title_font=dict(color=text_color)
+        )
+        st.plotly_chart(fig, use_container_width=True, theme=None)
+    else:
+        st.plotly_chart(fig, use_container_width=True)
+
+
+# --------------------------------------------------
+# DARK MODE FIX: EXTRA CSS (DARK MODE ONLY)
+# --------------------------------------------------
+# - st.info / st.warning / st.success / st.error boxes keep Streamlit's
+#   light backgrounds while their text is light -> unreadable.
+# - Text input wrapper and placeholder are dark-on-dark.
+
+dark_extra_css = ""
+
+if is_dark:
+    dark_extra_css = f"""
+    /* ---------- Alerts (info / warning / success / error) ---------- */
+    [data-testid="stAlert"],
+    [data-testid="stAlert"] > div,
+    [data-testid="stAlert"] [data-baseweb="notification"],
+    [data-testid="stAlertContainer"] {{
+        background-color: {card_bg} !important;
+        border: 1px solid {border_color} !important;
+        border-radius: 10px;
+    }}
+
+    [data-testid="stAlert"] *,
+    [data-testid="stAlertContainer"] * {{
+        color: {text_color} !important;
+    }}
+
+    /* Info */
+    [data-testid="stAlert"]:has([data-testid="stAlertContentInfo"]),
+    [data-testid="stAlert"]:has([data-testid="stAlertContentInfo"]) > div,
+    [data-testid="stAlert"]:has([data-testid="stAlertContentInfo"]) [data-baseweb="notification"] {{
+        background-color: #12304d !important;
+        border: 1px solid #1c6ea4 !important;
+    }}
+
+    /* Warning */
+    [data-testid="stAlert"]:has([data-testid="stAlertContentWarning"]),
+    [data-testid="stAlert"]:has([data-testid="stAlertContentWarning"]) > div,
+    [data-testid="stAlert"]:has([data-testid="stAlertContentWarning"]) [data-baseweb="notification"] {{
+        background-color: #3d3213 !important;
+        border: 1px solid #a8861f !important;
+    }}
+
+    /* Success */
+    [data-testid="stAlert"]:has([data-testid="stAlertContentSuccess"]),
+    [data-testid="stAlert"]:has([data-testid="stAlertContentSuccess"]) > div,
+    [data-testid="stAlert"]:has([data-testid="stAlertContentSuccess"]) [data-baseweb="notification"] {{
+        background-color: #12351f !important;
+        border: 1px solid #2e8b4f !important;
+    }}
+
+    /* Error */
+    [data-testid="stAlert"]:has([data-testid="stAlertContentError"]),
+    [data-testid="stAlert"]:has([data-testid="stAlertContentError"]) > div,
+    [data-testid="stAlert"]:has([data-testid="stAlertContentError"]) [data-baseweb="notification"] {{
+        background-color: #3d1a1a !important;
+        border: 1px solid #b03a3a !important;
+    }}
+
+    /* ---------- Text input ---------- */
+    [data-testid="stTextInput"] [data-baseweb="input"],
+    [data-testid="stTextInput"] [data-baseweb="base-input"] {{
+        background-color: {card_bg} !important;
+        border-color: {border_color} !important;
+    }}
+
+    [data-testid="stTextInput"] input {{
+        color: {text_color} !important;
+        -webkit-text-fill-color: {text_color} !important;
+        caret-color: {text_color} !important;
+    }}
+
+    [data-testid="stTextInput"] input::placeholder {{
+        color: #9aa3b5 !important;
+        -webkit-text-fill-color: #9aa3b5 !important;
+        opacity: 1 !important;
+    }}
+    """
+
+
 # --------------------------------------------------
 # DYNAMIC THEME STYLING
 # --------------------------------------------------
@@ -62,6 +181,7 @@ px.defaults.template = chart_template
 st.markdown(f"""
 <style>
 
+    /* Main application */
     .stApp {{
         background-color: {page_bg};
         color: {text_color};
@@ -71,10 +191,36 @@ st.markdown(f"""
         background-color: {page_bg};
     }}
 
-    [data-testid="stSidebar"] {{
-        background-color: {sidebar_bg};
+    .block-container {{
+        padding-top: 1.5rem;
+        padding-bottom: 2rem;
     }}
 
+    /* Sidebar */
+    [data-testid="stSidebar"] {{
+        background-color: {sidebar_bg} !important;
+    }}
+
+    [data-testid="stSidebar"] p,
+    [data-testid="stSidebar"] label,
+    [data-testid="stSidebar"] span,
+    [data-testid="stSidebar"] [data-testid="stMarkdownContainer"] {{
+        color: {text_color} !important;
+    }}
+
+    /* Main content text */
+    .stApp h1,
+    .stApp h2,
+    .stApp h3,
+    .stApp h4,
+    .stApp p,
+    .stApp li,
+    .stApp label,
+    .stApp [data-testid="stMarkdownContainer"] {{
+        color: {text_color};
+    }}
+
+    /* Metric cards */
     [data-testid="stMetric"] {{
         background-color: {card_bg};
         padding: 18px;
@@ -85,25 +231,105 @@ st.markdown(f"""
     [data-testid="stMetricLabel"],
     [data-testid="stMetricValue"],
     [data-testid="stMetricDelta"] {{
+        color: {text_color} !important;
+    }}
+
+    /* Text inputs and text areas */
+    [data-testid="stTextInput"] input,
+    [data-testid="stTextArea"] textarea,
+    [data-testid="stNumberInput"] input {{
+        background-color: {card_bg};
+        color: {text_color} !important;
+        border: 1px solid {border_color};
+    }}
+
+    /* Dropdowns and select boxes */
+    [data-baseweb="select"] > div {{
+        background-color: {card_bg};
         color: {text_color};
+        border-color: {border_color};
     }}
 
-    h1, h2, h3, h4, p, label {{
-        color: {text_color};
+    [data-baseweb="select"] span,
+    [data-baseweb="select"] input {{
+        color: {text_color} !important;
     }}
 
-    .block-container {{
-        padding-top: 1.5rem;
-        padding-bottom: 2rem;
+    [data-baseweb="popover"],
+    [data-baseweb="menu"] {{
+        background-color: {card_bg};
     }}
 
-    [data-testid="stDataFrame"] {{
+    [role="option"] {{
+        color: {text_color} !important;
+        background-color: {card_bg};
+    }}
+
+    /* Buttons */
+    [data-testid="stButton"] button {{
+        background-color: {card_bg};
+        color: {text_color} !important;
+        border: 1px solid {border_color};
+        border-radius: 8px;
+    }}
+
+    [data-testid="stButton"] button:hover {{
+        border-color: {text_color};
+    }}
+
+    /* Tabs */
+    [data-testid="stTabs"] button {{
+        color: {text_color} !important;
+    }}
+
+    /* Expanders */
+    [data-testid="stExpander"] {{
+        background-color: {card_bg};
         border: 1px solid {border_color};
         border-radius: 10px;
     }}
 
+    [data-testid="stExpander"] summary,
+    [data-testid="stExpander"] summary p {{
+        color: {text_color} !important;
+    }}
+
+    /* Radio buttons and checkboxes */
+    [data-testid="stRadio"] label,
+    [data-testid="stCheckbox"] label,
+    [data-testid="stToggle"] label {{
+        color: {text_color} !important;
+    }}
+
+    /* Data tables */
+    [data-testid="stDataFrame"],
+    [data-testid="stTable"] {{
+        border: 1px solid {border_color};
+        border-radius: 10px;
+    }}
+
+    /* Alerts and information messages */
+    [data-testid="stAlert"] {{
+        border-radius: 10px;
+    }}
+
+    [data-testid="stAlert"] [data-testid="stMarkdownContainer"],
+    [data-testid="stAlert"] [data-testid="stMarkdownContainer"] p {{
+        color: {text_color} !important;
+    }}
+
+    /* Form labels and help text */
+    [data-testid="stWidgetLabel"],
+    [data-testid="stHelp"],
+    .stTooltipIcon {{
+        color: {text_color} !important;
+    }}
+
+    {dark_extra_css}
+
 </style>
 """, unsafe_allow_html=True)
+
 
 
 # --------------------------------------------------
@@ -329,12 +555,12 @@ if page == "Executive Overview":
         )
 
         fig.update_layout(
-            template="plotly_white",
+            template=chart_template,  # DARK MODE FIX (was hard-coded "plotly_white")
             xaxis_title="Month",
             yaxis_title="Revenue"
         )
 
-        st.plotly_chart(fig, use_container_width=True)
+        render_chart(fig)  # DARK MODE FIX
 
     else:
         st.info("Monthly revenue data is unavailable.")
@@ -357,7 +583,7 @@ if page == "Executive Overview":
             title="Subscribers by Subscription Plan"
         )
 
-        st.plotly_chart(fig, use_container_width=True)
+        render_chart(fig)  # DARK MODE FIX
 
     # Category revenue
 
@@ -392,9 +618,7 @@ if page == "Executive Overview":
                     title="Revenue by Artwork Category"
                 )
 
-                st.plotly_chart(
-                    fig, use_container_width=True
-                )
+                render_chart(fig)  # DARK MODE FIX
 
 
 # --------------------------------------------------
@@ -447,7 +671,7 @@ elif page == "Subscriber Intelligence":
                 title="Subscriber Engagement level"
             )
 
-            st.plotly_chart(fig, use_container_width=True)
+            render_chart(fig)  # DARK MODE FIX
 
         st.subheader("Subscriber Activity")
 
@@ -518,7 +742,7 @@ elif page == "Artwork Owner Intelligence":
                 title="Top 10 Artwork Owners by Earnings"
             )
 
-            st.plotly_chart(fig, use_container_width=True)
+            render_chart(fig)  # DARK MODE FIX
 
         st.subheader("Owner Performance")
 
@@ -609,7 +833,7 @@ elif page == "Platform Administration":
             hole=0.4
         )
 
-        st.plotly_chart(fig, use_container_width=True)
+        render_chart(fig)  # DARK MODE FIX
 
         st.dataframe(
             churn.head(100),
@@ -633,7 +857,7 @@ elif page == "Platform Administration":
             title="Device Activity Status"
         )
 
-        st.plotly_chart(fig, use_container_width=True)
+        render_chart(fig)  # DARK MODE FIX
 
     if not anomalies.empty:
 
@@ -695,7 +919,7 @@ elif page == "Revenue Intelligence":
                 title="Historical Monthly Playback Revenue"
             )
 
-            st.plotly_chart(fig, use_container_width=True)
+            render_chart(fig)  # DARK MODE FIX
 
     if not forecast.empty:
 
@@ -714,7 +938,7 @@ elif page == "Revenue Intelligence":
             title="Forecast Platform Revenue"
         )
 
-        st.plotly_chart(fig, use_container_width=True)
+        render_chart(fig)  # DARK MODE FIX
 
     if not regional.empty:
 
@@ -738,7 +962,7 @@ elif page == "Revenue Intelligence":
                 title="Top 10 Countries by Gross Revenuey"
             )
 
-            st.plotly_chart(fig, use_container_width=True)
+            render_chart(fig)  # DARK MODE FIX
 
 
 
@@ -934,12 +1158,15 @@ elif page == "ML Prediction Centre":
             )
 
             fig.update_layout(
-                template="plotly_white",
+                template=chart_template,
                 xaxis_title="Feature Importance",
-                yaxis_title="Model Feature"
+                yaxis_title="Model Feature",
+                font=dict(color=text_color),
+                paper_bgcolor=page_bg,
+                plot_bgcolor=card_bg
             )
 
-            st.plotly_chart(fig, use_container_width=True)
+            render_chart(fig)  # DARK MODE FIX
 
         else:
             st.info("Feature importance data is unavailable.")
@@ -971,7 +1198,14 @@ elif page == "ML Prediction Centre":
                 y="Precision (%)",
                 title="Precision at Top Ranking Segments"
             )
-            st.plotly_chart(fig, use_container_width=True)
+            
+            fig.update_layout(
+                template=chart_template,
+                font=dict(color=text_color),
+                paper_bgcolor=page_bg,
+                plot_bgcolor=card_bg
+            )
+            render_chart(fig)  # DARK MODE FIX
 
         with col2:
             fig = px.line(
@@ -981,7 +1215,16 @@ elif page == "ML Prediction Centre":
                 markers=True,
                 title="Ranking Lift Analysis"
             )
-            st.plotly_chart(fig, use_container_width=True)
+            
+            
+            fig.update_layout(
+                template=chart_template,
+                font=dict(color=text_color),
+                paper_bgcolor=page_bg,
+                plot_bgcolor=card_bg
+            )
+            
+            render_chart(fig)  # DARK MODE FIX
 
         # MODEL LIMITATIONS
 
@@ -1351,3 +1594,4 @@ elif page == "Conversational Analytics":
         "This is a rule-based analytics interface, not a generative "
         "AI chatbot. Platform activity and financial data are simulated."
     )
+    
