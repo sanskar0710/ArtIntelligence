@@ -1,7 +1,18 @@
+import sys
+from pathlib import Path
+
+PROJECT_ROOT = Path(__file__).resolve().parents[2]
+SRC_DIR = PROJECT_ROOT / "src"
+
+if str(SRC_DIR) not in sys.path:
+    sys.path.insert(0, str(SRC_DIR))
+
+
 import streamlit as st
 import pandas as pd
 import plotly.express as px
 from pathlib import Path
+from analytics.conversational_analytics_engine import ask_analytics
 
 # --------------------------------------------------
 # PROJECT CONFIGURATION
@@ -1249,349 +1260,298 @@ elif page == "ML Prediction Centre":
 
 
 
+
+
 # --------------------------------------------------
-# CONVERSATIONAL ANALYTICS
+# CONVERSATIONAL ANALYTICS - OLLAMA AI
 # --------------------------------------------------
 
 elif page == "Conversational Analytics":
 
     st.title("Conversational Analytics")
+
     st.caption(
-        "Ask questions about subscribers, artwork, revenue "
-        "and platform performance."
+        "AI-powered analytics assistant for subscribers, "
+        "artworks, revenue, owners and platform performance."
     )
 
     st.info(
-        "This analytics assistant uses a rule-based query engine "
-        "to calculate answers from the available project datasets."
-    )
+    "Powered by hybrid analytics: Python-based deterministic "
+    "analytics for supported questions and local Qwen 2.5 AI "
+    "for flexible natural-language interpretation when Ollama "
+    "is available. All calculations use actual project datasets."
+)
 
-    question = st.text_input(
-        "Ask a question about your platform",
-        placeholder="Example: How many active subscribers do we have?"
-    )
+    # --------------------------------------------------
+    # SESSION STATE
+    # --------------------------------------------------
 
-    ask_button = st.button("Analyze Question", type="primary")
+    if "analytics_history" not in st.session_state:
+        st.session_state.analytics_history = []
 
-    if ask_button:
+    # --------------------------------------------------
+    # QUESTION INPUT
+    # --------------------------------------------------
+
+    st.subheader("Ask Your Analytics Assistant")
+
+    with st.form("analytics_question_form"):
+
+        question = st.text_input(
+            "Enter your question",
+            placeholder=(
+                "Example: What percentage of subscribers "
+                "have high churn risk?"
+            )
+        )
+
+        submitted = st.form_submit_button(
+            "Analyze Question",
+            type="primary",
+            use_container_width=True
+        )
+
+    # --------------------------------------------------
+    # PROCESS QUESTION
+    # --------------------------------------------------
+
+    if submitted:
 
         if not question.strip():
-            st.warning("Please enter a question.")
+
+            st.warning("Please enter an analytics question.")
 
         else:
-            q = question.lower().strip()
-            answered = False
 
-            subscribers = data["subscribers"]
-            admin_metrics = data["admin_metrics"]
-            churn = data["churn"]
-
-            # CHURN ANALYTICS
-
-            if "churn" in q or (
-                "risk" in q and "subscriber" in q
+            with st.spinner(
+                "AI is interpreting your question and "
+                "analyzing the platform data..."
             ):
 
-                if (
-                    not churn.empty
-                    and "churn_risk_level" in churn.columns
-                ):
+                response = ask_analytics(question)
 
-                    high_risk = (
-                        churn["churn_risk_level"]
-                        .astype(str)
-                        .str.strip()
-                        .str.lower()
-                        .eq("high")
-                        .sum()
-                    )
+            st.session_state.analytics_history.append({
+                "question": question,
+                "response": response
+            })
 
-                    st.success(
-                        f"There are {high_risk:,} subscribers "
-                        f"classified as high churn risk."
-                    )
+    # --------------------------------------------------
+    # DISPLAY LATEST ANSWER
+    # --------------------------------------------------
 
-                    answered = True
+    if st.session_state.analytics_history:
 
-                else:
-                    st.warning("Churn risk data is unavailable.")
-                    answered = True
+        latest = st.session_state.analytics_history[-1]
 
-            # ACTIVE SUBSCRIBER ANALYTICS
+        st.divider()
 
-            if not answered and (
-                "active subscriber" in q
-                or "active user" in q
-            ):
+        st.subheader("Analytics Result")
 
-                if not admin_metrics.empty:
+        st.markdown(
+            f"**Your question:** {latest['question']}"
+        )
 
-                    value = metric_value(
-                        admin_metrics,
-                        "active_subscribers",
-                        0
-                    )
+        response = latest["response"]
 
-                    st.success(
-                        f"The platform currently has "
-                        f"{int(value):,} active subscribers."
-                    )
+        if response.get("success"):
 
-                    answered = True
+            st.success("Analysis completed successfully.")
 
-            # HIGHLY ENGAGED SUBSCRIBER ANALYTICS
+            st.markdown("### AI Answer")
 
-            if not answered and (
-                "highly engaged" in q
-                or "high engagement" in q
-            ):
+            st.markdown(response.get("answer", ""))
 
-                activity = data["subscriber_activity"]
+            # --------------------------------------------------
+            # DISPLAY STRUCTURED RESULTS
+            # --------------------------------------------------
 
-                if (
-                    not activity.empty
-                    and "engagement_level" in activity.columns
-                ):
+            execution = response.get("execution", {})
+            result = execution.get("result", {})
 
-                    highly_engaged = (
-                        activity["engagement_level"]
-                        .astype(str)
-                        .str.strip()
-                        .str.lower()
-                        .eq("high")
-                        .sum()
-                    )
+            if isinstance(result, dict):
 
-                    st.success(
-                        f"The platform has {highly_engaged:,} "
-                        f"highly engaged subscribers."
-                    )
+                groups = result.get("groups")
 
-                    answered = True
+                if groups:
 
-                else:
-                    st.warning(
-                        "Subscriber engagement data is unavailable."
-                    )
-                    answered = True
+                    st.markdown("### Detailed Results")
 
-            # GENERAL SUBSCRIBER ANALYTICS
-
-            if not answered and (
-                "subscriber" in q or "user" in q
-            ):
-
-                if not subscribers.empty:
-
-                    count = subscribers["subscriber_id"].nunique()
-
-                    st.success(
-                        f"The platform has {count:,} "
-                        f"registered subscribers."
-                    )
-
-                    answered = True
-
-            # ARTWORK ANALYTICS
-
-            artworks = data["artworks"]
-            predictions = data["ml_predictions"]
-
-            if not answered and (
-                "artwork" in q
-                and (
-                    "total" in q
-                    or "how many" in q
-                    or "count" in q
-                    or "catalogue" in q
-                )
-            ):
-
-                if not artworks.empty:
-
-                    count = artworks["artwork_id"].nunique()
-
-                    st.success(
-                        f"The artwork catalogue contains "
-                        f"{count:,} unique artworks."
-                    )
-
-                    answered = True
-
-            # TOP ARTWORK ANALYTICS
-
-            if not answered and (
-                "top artwork" in q
-                or "popular artwork" in q
-                or "highest ranked artwork" in q
-            ):
-
-                if not predictions.empty:
-
-                    top = predictions.sort_values(
-                        "ranking_position"
-                    ).head(10)
-
-                    st.subheader("Top 10 Ranked Artworks")
+                    results_df = pd.DataFrame(groups)
 
                     st.dataframe(
-                        top[
-                            [
-                                "ranking_position",
-                                "artwork_title",
-                                "artist_name",
-                                "probability_of_play",
-                                "predicted_class"
-                            ]
-                        ],
+                        results_df,
                         use_container_width=True,
                         hide_index=True
                     )
 
-                    st.caption(
-                        "Rankings are experimental out-of-fold "
-                        "model predictions, not guaranteed popularity."
-                    )
+                    if "percentage" in results_df.columns:
 
-                    answered = True
+                        percentage_columns = [
+                            column
+                            for column in results_df.columns
+                            if column == "percentage"
+                        ]
 
-            # CATEGORY ANALYTICS
-
-            category = data["category_revenue"]
-
-            if not answered and (
-                "categor" in q or "genre" in q
-            ):
-
-                if not category.empty:
-
-                    category_column = next(
-                        (
-                            c for c in [
-                                "platform_category",
-                                "category"
-                            ] if c in category.columns
-                        ),
-                        None
-                    )
-
-                    value_column = next(
-                        (
-                            c for c in [
-                                "gross_revenue",
-                                "platform_revenue"
-                            ] if c in category.columns
-                        ),
-                        None
-                    )
-
-                    if category_column and value_column:
-
-                        top_categories = category.sort_values(
-                            value_column,
-                            ascending=False
-                        ).head(10)
-
-                        st.subheader("Category Revenue Analysis")
-
-                        st.dataframe(
-                            top_categories[
-                                [category_column, value_column]
-                            ],
-                            use_container_width=True,
-                            hide_index=True
+                        st.caption(
+                            "Percentages are calculated from "
+                            "the filtered dataset."
                         )
 
-                        answered = True
+                elif result:
 
-            # REVENUE ANALYTICS
+                    st.json(result)
 
-            monthly = data["monthly_revenue"]
+            elif isinstance(result, list) and result:
 
-            if not answered and (
-                "revenue" in q or "earnings" in q
-            ):
-
-                if not monthly.empty:
-
-                    if "gross_revenue" in monthly.columns:
-
-                        gross = monthly["gross_revenue"].sum()
-
-                        st.metric(
-                            "Total Gross Playback Revenue",
-                            f"₹{gross:,.2f}"
-                        )
-
-                    if "platform_revenue" in monthly.columns:
-
-                        platform = monthly["platform_revenue"].sum()
-
-                        st.metric(
-                            "Platform Playback Revenue",
-                            f"₹{platform:,.2f}"
-                        )
-
-                    if "owner_earnings" in monthly.columns:
-
-                        owner = monthly["owner_earnings"].sum()
-
-                        st.metric(
-                            "Artwork Owner Earnings",
-                            f"₹{owner:,.2f}"
-                        )
-
-                    answered = True
-
-            # PLAYBACK ANALYTICS
-
-            playbacks = data["playbacks"]
-
-            if not answered and (
-                "total subscriber" in q
-                or "registered subscriber" in q
-                or "total user" in q
-                or "registered user" in q
-            ):
-
-                st.success(
-                    f"The platform has {len(playbacks):,} "
-                    f"simulated playback records."
+                st.dataframe(
+                    pd.DataFrame(result),
+                    use_container_width=True,
+                    hide_index=True
                 )
 
-                answered = True
+            # --------------------------------------------------
+            # QUERY DETAILS
+            # --------------------------------------------------
 
-            # FALLBACK
+            with st.expander("View AI Query Interpretation"):
 
-            if not answered:
+                st.json(response.get("query", {}))
 
-                st.warning(
-                    "I couldn't identify that question. "
-                    "Try one of the supported questions below."
+            # --------------------------------------------------
+            # EXECUTION DETAILS
+            # --------------------------------------------------
+
+            with st.expander("View Calculation Details"):
+
+                st.json(execution)
+
+        elif response.get("needs_clarification"):
+
+            st.warning(
+                response.get(
+                    "message",
+                    "Please clarify your question."
                 )
+            )
+
+        else:
+
+            st.error(
+                response.get(
+                    "message",
+                    "Unable to process your question."
+                )
+            )
+
+    # --------------------------------------------------
+    # CONVERSATION HISTORY
+    # --------------------------------------------------
+
+    if st.session_state.analytics_history:
+
+        st.divider()
+
+        st.subheader("Conversation History")
+
+        for index, item in enumerate(
+            reversed(st.session_state.analytics_history)
+        ):
+
+            with st.expander(
+                f"Q{len(st.session_state.analytics_history) - index}: "
+                f"{item['question']}"
+            ):
+
+                historical_response = item["response"]
+
+                if historical_response.get("success"):
+
+                    st.markdown(
+                        historical_response.get("answer", "")
+                    )
+
+                else:
+
+                    st.warning(
+                        historical_response.get(
+                            "message",
+                            "No answer available."
+                        )
+                    )
+
+        if st.button(
+            "Clear Conversation History",
+            use_container_width=True
+        ):
+
+            st.session_state.analytics_history = []
+            st.rerun()
+
+    # --------------------------------------------------
+    # EXAMPLE QUESTIONS
+    # --------------------------------------------------
 
     st.divider()
 
-    st.subheader("Example Questions")
+    st.subheader("Explore Example Questions")
 
-    examples = [
-        "How many total subscribers are there?",
-        "How many active subscribers do we have?",
-        "How many highly engaged subscribers do we have?",
-        "How many artworks are in the catalogue?",
-        "How many playback records are available?",
-        "Show me the top 10 popular artworks.",
-        "How much total playback revenue was generated?",
-        "Which categories generate the most revenue?",
-        "How many subscribers are at high churn risk?"
-    ]
+    st.markdown("**Subscriber Intelligence**")
 
-    for example in examples:
-        st.markdown(f"- {example}")
+    st.markdown(
+        """
+        - How many active subscribers do we have?
+        - What percentage of subscribers are highly engaged?
+        - Which categories are most preferred?
+        - Show subscriber engagement distribution.
+        """
+    )
+
+    st.markdown("**Artwork and Owner Intelligence**")
+
+    st.markdown(
+        """
+        - Show the top 10 performing artworks.
+        - Which artwork owners generate the most earnings?
+        - How many artworks are underperforming?
+        - Which artists have the highest subscriber affinity?
+        """
+    )
+
+    st.markdown("**Revenue Intelligence**")
+
+    st.markdown(
+        """
+        - What is the total playback revenue?
+        - Which categories generate the most revenue?
+        - Show monthly playback revenue trends.
+        - Which regions generate the highest revenue?
+        """
+    )
+
+    st.markdown("**Platform Administration**")
+
+    st.markdown(
+        """
+        - What percentage of subscribers have high churn risk?
+        - Show the complete churn risk distribution.
+        - How many playback anomalies were detected?
+        - What is the platform's monthly recurring revenue?
+        """
+    )
+
+    st.markdown("**Machine Learning Intelligence**")
+
+    st.markdown(
+        """
+        - Which features are most important for artwork popularity?
+        - Compare the artwork popularity models.
+        - What is the ranking lift in the top 10%?
+        - Show the model evaluation metrics.
+        """
+    )
 
     st.caption(
-        "Note: Answers are calculated from available datasets. "
-        "This is a rule-based analytics interface, not a generative "
-        "AI chatbot. Platform activity and financial data are simulated."
+        "Platform activity and financial figures are simulated. "
+        "Artwork metadata is sourced from WikiArt. "
+        "AI-generated explanations use calculated dataset results."
     )
-    
