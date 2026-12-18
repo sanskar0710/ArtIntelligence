@@ -2,16 +2,17 @@
 import json
 import re
 import requests
+import streamlit as st
 
 from analytics.dataset_registry import get_dataset_catalog
 
 
 # --------------------------------------------------
-# OLLAMA CONFIGURATION
+# OPENROUTER CONFIGURATION
 # --------------------------------------------------
 
-OLLAMA_URL = "http://localhost:11434/api/chat"
-MODEL_NAME = "qwen2.5:3b"
+OPENROUTER_URL = "https://openrouter.ai/api/v1/chat/completions"
+MODEL_NAME = "openrouter/free"
 
 
 # --------------------------------------------------
@@ -483,15 +484,21 @@ def apply_known_intent_corrections(question, query, catalog):
     # --------------------------------------------------
 
     preference_patterns = [
-        r"most preferred categor",
-        r"most popular categor.*prefer",
-        r"which categor.*prefer",
-        r"preferred categor",
-        r"category preference",
-        r"category preferences",
-        r"subscriber.*prefer.*categor",
-        r"categor.*subscriber.*prefer",
-    ]
+    r"most preferred categor",
+    r"most popular categor.*prefer",
+    r"which categor.*prefer",
+    r"preferred categor",
+    r"category preference",
+    r"category preferences",
+    r"subscriber.*prefer.*categor",
+    r"categor.*subscriber.*prefer",
+    r"highest subscriber preference",
+    r"highest.*preference.*categor",
+    r"why.*categor.*highest.*prefer",
+    r"why.*highest.*subscriber.*prefer",
+    r"explain.*categor.*prefer",
+    r"subscriber preference.*categor",
+]
 
     is_preference_question = any(
         re.search(pattern, normalized)
@@ -585,7 +592,62 @@ def apply_known_intent_corrections(question, query, catalog):
 
             return query
 
+    # --------------------------------------------------
+    # ARTWORK RECOMMENDATION PERFORMANCE
+    # --------------------------------------------------
+
+    recommendation_patterns = [
+        r"recommendation system",
+        r"artwork recommendations?",
+        r"personalized recommendations?",
+        r"recommendation performance",
+        r"recommendation scores?",
+    ]
+
+    is_recommendation_question = any(
+        re.search(pattern, normalized)
+        for pattern in recommendation_patterns
+    )
+
+    if is_recommendation_question:
+
+        dataset = find_dataset(
+            catalog,
+            required_columns=[
+                "platform_category",
+                "recommendation_score",
+            ],
+            preferred_name="personalized_recommendations"
+        )
+
+        if dataset:
+
+            query.update({
+                "dataset_id": dataset["dataset_id"],
+                "operation": "group_by",
+                "metric_column": "recommendation_score",
+                "aggregation": "mean",
+                "group_by_columns": ["platform_category"],
+                "filters": [],
+                "order_by": "recommendation_score",
+                "ascending": False,
+                "limit": 10,
+                "needs_clarification": False,
+                "clarification_question": None,
+                "reasoning": (
+                    "Compare average recommendation scores "
+                    "across artwork categories to identify "
+                    "which categories receive the highest "
+                    "recommendation scores."
+                ),
+            })
+
+            return query
+
     return query
+
+
+
 
 
 # --------------------------------------------------
@@ -1299,10 +1361,10 @@ def interpret_question(question):
         return fast_query
 
     # --------------------------------------------------
-    # STEP 2: FALL BACK TO OLLAMA
+    # STEP 2: FALL BACK TO OPENROUTER
     # --------------------------------------------------
 
-    print("\nINTERPRETATION METHOD: OLLAMA")
+    print("\nINTERPRETATION METHOD: OPENROUTER")
 
     system_prompt = build_system_prompt()
 
@@ -1328,8 +1390,40 @@ def interpret_question(question):
 
     try:
 
+        api_key = st.secrets.get("OPENROUTER_API_KEY")
+
+        if not api_key:
+            raise RuntimeError(
+                "OPENROUTER_API_KEY is missing from Streamlit Secrets."
+            )
+
+        payload = {
+            "model": MODEL_NAME,
+            "messages": [
+                {
+                    "role": "system",
+                    "content": system_prompt,
+                },
+                {
+                    "role": "user",
+                    "content": question,
+                },
+            ],
+            "temperature": 0,
+            "max_tokens": 4096,
+            "response_format": {
+                "type": "json_object"
+            },
+        }
+
         response = requests.post(
-            OLLAMA_URL,
+            OPENROUTER_URL,
+            headers={
+                "Authorization": f"Bearer {api_key}",
+                "Content-Type": "application/json",
+                "HTTP-Referer": "https://artintelligence-skre3e9tb7uycwtgyfaam5.streamlit.app",
+                "X-Title": "ArtIntelligence",
+            },
             json=payload,
             timeout=180,
         )
@@ -1338,9 +1432,36 @@ def interpret_question(question):
 
         response_data = response.json()
 
-        content = response_data["message"]["content"]
+        choices = response_data.get("choices", [])
+
+        if not choices:
+            raise RuntimeError(
+                "OpenRouter returned no response choices."
+            )
+
+        message = choices[0].get("message", {})
+        content = message.get("content")
+        finish_reason = choices[0].get("finish_reason")
+
+        print("OPENROUTER FINISH REASON:", finish_reason)
+        print(
+            "OPENROUTER RESPONSE LENGTH:",
+            len(content) if isinstance(content, str) else 0
+        )
+
+        if not content:
+            raise RuntimeError(
+                "OpenRouter returned an empty response."
+            )
+
+        if finish_reason == "length":
+            raise RuntimeError(
+                "OpenRouter response was truncated because it reached "
+                "the token limit. Please retry the query."
+            )
 
         query = json.loads(content)
+
 
         print("\nRAW AI RESPONSE:")
         print(json.dumps(query, indent=2))
@@ -1365,30 +1486,26 @@ def interpret_question(question):
     except requests.exceptions.ConnectionError:
 
         raise RuntimeError(
-            "The Qwen 2.5 AI service (Ollama) is unavailable. "
-            "Supported analytics questions can still be answered "
-            "using the built-in Python fast paths. "
-            "For flexible natural-language questions, run Ollama "
-            "locally with the Qwen 2.5 model. "
-            "Note: Streamlit Cloud cannot access Ollama running "
-            "on your personal computer."
+            "Unable to connect to OpenRouter. "
+            "Check your internet connection and API configuration. "
+            "Supported analytics questions can still use Python fast paths."
         )
 
     except requests.exceptions.Timeout:
 
         raise RuntimeError(
-            "Ollama request timed out. "
-            "Try again or check whether the model is responding."
+            "OpenRouter request timed out. Please try again."
         )
+
 
     except requests.exceptions.RequestException as error:
 
         raise RuntimeError(
-            f"Ollama API request failed: {error}"
+            f"OpenRouter API request failed: {error}"
         )
 
     except json.JSONDecodeError as error:
 
         raise RuntimeError(
-            f"Ollama returned invalid JSON: {error}"
+            f"OpenRouter returned invalid JSON: {error}"
         )

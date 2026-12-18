@@ -1276,11 +1276,12 @@ elif page == "Conversational Analytics":
     )
 
     st.info(
-    "Powered by hybrid analytics: Python-based deterministic "
-    "analytics for supported questions and local Qwen 2.5 AI "
-    "for flexible natural-language interpretation when Ollama "
-    "is available. All calculations use actual project datasets."
-)
+        "Powered by hybrid analytics: Python-based deterministic "
+        "calculations combined with OpenRouter-powered AI explanations "
+        "for flexible natural-language analytics. If AI generation is "
+        "unavailable, the system falls back to Python-generated answers. "
+        "All calculations use actual project datasets."
+    )
 
     # --------------------------------------------------
     # SESSION STATE

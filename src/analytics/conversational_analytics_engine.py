@@ -2,13 +2,14 @@
 import json
 import time
 import requests
+import streamlit as st
 
 from analytics.query_interpreter import interpret_question
 from analytics.query_executor import execute_query
 
 
-OLLAMA_URL = "http://localhost:11434/api/chat"
-MODEL_NAME = "qwen2.5:3b"
+OPENROUTER_URL = "https://openrouter.ai/api/v1/chat/completions"
+MODEL_NAME = "openrouter/free"
 
 
 # --------------------------------------------------
@@ -49,8 +50,9 @@ def generate_deterministic_answer(question, query, execution):
     """
     Generate answers directly from verified Python results.
 
-    Avoids unnecessary Ollama requests for straightforward
+    Avoids unnecessary OpenRouter requests for straightforward
     analytical queries.
+
     """
 
     if not execution.get("success"):
@@ -248,9 +250,19 @@ def generate_deterministic_answer(question, query, execution):
             for column in group_columns
         )
 
+        if metric_column == "recommendation_score":
+            opening_line = (
+                "Here is a category-wise breakdown "
+                "of the recommendation scores:"
+            )
+        else:
+            opening_line = (
+                f"Here are the results for "
+                f"{question.lower().rstrip('?')}:"
+            )
+
         lines = [
-            f"Here are the results for "
-            f"{question.lower().rstrip('?')}:",
+            opening_line,
             "",
             f"| {group_label} | {metric_label} |",
             "|---|---:|"
@@ -271,6 +283,41 @@ def generate_deterministic_answer(question, query, execution):
                 f"| {group_value} | {value} |"
             )
 
+        numeric_rows = [
+            row for row in results
+            if isinstance(row.get(value_column), (int, float))
+            and not isinstance(row.get(value_column), bool)
+        ]
+
+        if numeric_rows:
+
+            highest_row = max(
+                numeric_rows,
+                key=lambda row: float(row[value_column])
+            )
+
+            highest_group = " / ".join(
+                str(highest_row.get(column, "N/A"))
+                for column in group_columns
+            )
+
+            highest_value = format_value(
+                highest_row[value_column]
+            )
+
+            lines.extend([
+                "",
+                f"**Highest {metric_label.lower()}:** "
+                f"{highest_group} ({highest_value})."
+            ])
+
+            if metric_column == "recommendation_score":
+                lines.append(
+                    "This identifies the highest average "
+                    "recommendation score, not recommendation "
+                    "accuracy or user satisfaction."
+                )
+
         return "\n".join(lines)
 
     return None
@@ -288,38 +335,64 @@ def generate_answer(question, query, execution):
             "I could not execute this analytics query."
         )
 
-    # First try deterministic Python-based formatting.
+    # Identify questions that require an AI-generated explanation.
 
-    deterministic_answer = generate_deterministic_answer(
-        question,
-        query,
-        execution
+    question_lower = question.lower()
+
+    explanatory_keywords = [
+        "why",
+        "explain",
+        "insight",
+        "recommend",
+        "interpret",
+        "what does this mean",
+        "what can we learn"
+    ]
+
+    requires_explanation = any(
+        keyword in question_lower
+        for keyword in explanatory_keywords
     )
 
-    if deterministic_answer is not None:
-        return deterministic_answer, "python"
+    # Use deterministic Python formatting for factual questions.
 
-    # Use Ollama only when a flexible explanation is required.
+    if not requires_explanation:
+
+        deterministic_answer = generate_deterministic_answer(
+            question,
+            query,
+            execution
+        )
+
+        if deterministic_answer is not None:
+            return deterministic_answer, "python"
+
+    # Use OpenRouter for explanatory questions.
+
 
     system_prompt = """
-You are the reporting assistant for ArtIntelligence.
+You are the analytics assistant for ArtIntelligence.
 
-Your task is to explain analytics results in clear,
-professional, easy-to-understand language.
+Explain analytical results in concise, professional language.
 
 STRICT RULES:
 
-1. Use ONLY the supplied execution results.
-2. Never invent, estimate, or change numerical values.
-3. Do not claim that a prediction is an actual outcome.
-4. Clearly distinguish simulated platform data from real-world facts.
-5. Explain percentages using the supplied values.
-6. If the result is empty, say that no matching records were found.
-7. Keep answers concise but informative.
-8. Use readable bullet points or a small table when appropriate.
-9. Never mention internal Python code or implementation details.
+1. Use ONLY the supplied Python execution results.
+2. Never invent or modify numerical values.
+3. Never present predictions as actual outcomes.
+4. Distinguish simulated platform data from real-world facts.
+5. Answer the user's exact question.
+6. Explain WHY only when the supplied data supports the explanation.
+7. If causation cannot be established, explicitly say so.
+8. Treat recommendation scores as internal algorithmic ranking scores, not actual user ratings, satisfaction, engagement, or recommendation accuracy. Never infer user interest or satisfaction from these scores alone.
+9. Do not repeat the entire dataset.
+10. Use at most 3 key observations.
+11. Use a small table only when it improves clarity.
+12. Keep the complete answer under 120 words.
+13. Never mention internal Python code or implementation details.
 
 The execution results are authoritative.
+Always finish your answer with a complete sentence.
 """
 
     user_prompt = f"""
@@ -335,6 +408,17 @@ ACTUAL PYTHON EXECUTION RESULTS:
 Write the answer to the user's question using only these results.
 """
 
+
+    api_key = st.secrets.get("OPENROUTER_API_KEY")
+
+    if not api_key:
+        return (
+            "The calculation was successful, but the OpenRouter API key "
+            "is not configured. The structured execution results "
+            "are available below.",
+            "python_fallback"
+        )
+
     payload = {
         "model": MODEL_NAME,
         "messages": [
@@ -347,39 +431,89 @@ Write the answer to the user's question using only these results.
                 "content": user_prompt
             }
         ],
-        "stream": False,
-        "options": {
-            "temperature": 0,
-            "num_predict": 400
-        }
+        "temperature": 0,
+        "max_tokens": 1200
     }
 
     try:
 
         response = requests.post(
-            OLLAMA_URL,
+            OPENROUTER_URL,
+            headers={
+                "Authorization": f"Bearer {api_key}",
+                "Content-Type": "application/json",
+                "HTTP-Referer": "https://artintelligence-skre3e9tb7uycwtgyfaam5.streamlit.app",
+                "X-Title": "ArtIntelligence",
+            },
             json=payload,
             timeout=180
         )
 
         response.raise_for_status()
 
-        answer = response.json()["message"]["content"]
+        response_data = response.json()
+        choices = response_data.get("choices", [])
 
-        return answer.strip(), "ollama"
+        if not choices:
+            raise ValueError("OpenRouter returned no response choices.")
+
+        message = choices[0].get("message", {})
+        content = message.get("content")
+        finish_reason = choices[0].get("finish_reason")
+
+        print("ANSWER FINISH REASON:", finish_reason)
+        print(
+            "ANSWER RESPONSE LENGTH:",
+            len(content) if isinstance(content, str) else 0
+        )
+        if finish_reason == "length":
+            raise ValueError(
+                "OpenRouter answer was truncated because it reached "
+                "the token limit."
+            )
+
+        if not content or not isinstance(content, str):
+            raise ValueError("OpenRouter returned empty answer content.")
+
+        return content.strip(), "openrouter"
 
     except (
         requests.exceptions.RequestException,
         KeyError,
-        ValueError
+        ValueError,
+        TypeError
     ) as error:
 
+        print(
+            "OPENROUTER ANSWER ERROR:",
+            type(error).__name__,
+            str(error)
+        )
+
+        if isinstance(error, requests.exceptions.HTTPError):
+            print(
+                "HTTP STATUS:",
+                error.response.status_code
+                if error.response is not None
+                else "Unknown"
+            )
+
+        deterministic_answer = generate_deterministic_answer(
+            question,
+            query,
+            execution
+        )
+
+        if deterministic_answer is not None:
+            return deterministic_answer, "python_fallback"
+
         return (
-            "The calculation was successful, but the AI explanation "
-            "service is unavailable. The structured execution results "
-            "are available below.",
+            "The calculation was successful, but an explanation "
+            "could not be generated. The structured execution "
+            "results are available below.",
             "python_fallback"
         )
+
 
 # --------------------------------------------------
 # MAIN CONVERSATIONAL ANALYTICS ENGINE
@@ -443,26 +577,13 @@ def ask_analytics(question):
 
         answer_start = time.perf_counter()
 
-        deterministic_answer = generate_deterministic_answer(
+        answer, answer_method = generate_answer(
             question,
             query,
             execution
         )
 
-        if deterministic_answer is not None:
 
-            answer = deterministic_answer
-            answer_method = "python"
-
-        else:
-
-            answer, answer_method = generate_answer(
-                question,
-                query,
-                execution
-            )
-
-            answer_method = "ollama"
 
         answer_time = (
             time.perf_counter() - answer_start
